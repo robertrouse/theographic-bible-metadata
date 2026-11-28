@@ -5485,56 +5485,103 @@
 
 - id: DQ-0111
   title: "45 KJV place-name mentions in 43 verses have no place tag (Bethlehem John 7:42, Galilee Luke 4:44, Jerusalem 2 Chr 32, Charran Acts 7, …)"
-  status: open
+  status: fixed
   type: missing-link
   severity: low
   table: verses
   records:
-    - { id: recrZ3Logptrzcets, key: "John.7.42 (Bethlehem)" }
-    - { id: recVTjtHdzXEoNby4, key: "Luke.4.44 (Galilee)" }
-    - { id: recHqUU7kBjso1IGC, key: "2Chr.32.2 (Jerusalem; one of 7 in 2 Chr 30-32)" }
-    - { id: rech9JoYI4KHU7c39, key: "Acts.7.2 (Charran)" }
+    - { id: recvpfJ7iI3ovU6FM, key: "Ezra.2.59 (Addan → addon_25)" }
+    - { id: rec6HYQAncgLQF3St, key: "2Kgs.19.37 (Armenia → ararat_86)" }
+    - { id: recPgmZlWJmebbbPN, key: "Isa.37.38 (Armenia → ararat_86)" }
+    - { id: recnGeWHBsB7nkb5D, key: "Acts.20.4 (Asia, two mentions → asia_108)" }
+    - { id: recPs5iURWMiCpwFb, key: "Amos.8.14 (Beer-sheba → beersheba_170; Samaria → samaria_1022)" }
+    - { id: recrZ3Logptrzcets, key: "John.7.42 (Bethlehem → bethlehem_218)" }
+    - { id: recRG2qrSAbGEUJS3, key: "Gen.4.16 (Eden → eden_354)" }
+    - { id: recwYewrUK7xEcEA6, key: "Luke.23.6 (Galilee → galilee_433)" }
+    - { id: recVTjtHdzXEoNby4, key: "Luke.4.44 (Galilee → galilee_433)" }
+    - { id: recjrdaBc359C23V6, key: "Deut.2.23 (Azzah → gaza_446)" }
+    - { id: recwHWPQFICRbP5iW, key: "1Sam.13.16 (Gibeah of Benjamin → gibeah_466)" }
+    - { id: recmGTzRfOSruYt4s, key: "Mark.6.11 (Sodom → sodom_1107; Gomorrha → gomorrah_489)" }
+    - { id: rech9JoYI4KHU7c39, key: "Acts.7.2 (Charran → haran_527)" }
+    - { id: recBWRtrRxNDvEA2T, key: "Acts.7.4 (Charran → haran_527)" }
+    - { id: rec5YIFTuyU4icuBl, key: "Josh.13.18 (Jahazah → jahzah_618)" }
+    - { id: recDYsCfUcDFFhpEP, key: "Josh.21.36 (Jahazah → jahzah_618)" }
+    - { id: reclrpZdaUkPAxx2m, key: "2Chr.30.26 (Jerusalem, two mentions → jerusalem_636)" }
+    - { id: recLjnVp9fcn0kH4T, key: "2Chr.31.4 (Jerusalem → jerusalem_636)" }
+    - { id: recHqUU7kBjso1IGC, key: "2Chr.32.2 (Jerusalem → jerusalem_636)" }
+    - { id: recA6xDL89x5UzAkZ, key: "2Chr.32.9 (Jerusalem, two mentions → jerusalem_636)" }
+    - { id: recNGnU7U8n4Pbz08, key: "2Chr.32.10 (Jerusalem → jerusalem_636)" }
+    - { id: reczHM59XWLpIEUT1, key: "2Chr.32.12 (Jerusalem → jerusalem_636)" }
+    - { id: rec4uyT9HH3PADaVP, key: "2Chr.32.18 (Jerusalem → jerusalem_636)" }
+    - { id: recitzaJw1G8lCM3H, key: "Jer.8.5 (Jerusalem → jerusalem_636)" }
+    - { id: recvzioQaUo5RZqqO, key: "Luke.24.49 (Jerusalem → jerusalem_636)" }
+    - { id: recaFVPAEw83g70aK, key: "2Kgs.10.1 (Jezreel → jezreel_643)" }
+    - { id: rec39m4K0V7wpvAhU, key: "Jer.48.41 (Kerioth → kerioth_683)" }
+    - { id: recBnGrfekopTD7N8, key: "Mark.14.67 (Nazareth → nazareth_878)" }
+    - { id: recBXneL1HpCyYuw4, key: "Luke.11.32 (Nineve → nineveh_899)" }
+    - { id: recMkmxvL38RFJKKw, key: "Matt.2.18 (Rama → ramah_972)" }
+    - { id: recpUFtPJpeGDPQiO, key: "1Sam.17.1 (Shochoh, two mentions → socoh_1105)" }
+    - { id: recifABbGjPjsatOV, key: "2Chr.28.18 (Shocho → socoh_1105)" }
+    - { id: recZyJcPCjFFDQUha, key: "Jer.2.16 (Tahapanes → tahpanhes_1133)" }
+    - { id: recFZ9W6PVNN6vntK, key: "Josh.19.43 (Thimnathah → timnah_1164)" }
+    - { id: rechfIAUHadyMw87E, key: "Isa.30.33 (Tophet → topheth_1176)" }
+    - { id: recmrGfsA7Cm7P7Om, key: "Hos.9.13 (Tyrus → tyre_1184)" }
+    - { id: recM64z1Ics4LWMCZ, key: "1Kgs.7.46 (Zarthan → zarethan_1243)" }
+    - { id: recleizcDEd40xh10, key: "Neh.11.29 (Zareah → zorah_1275)" }
   field: places, mdText, richText
   current: >-
-    45 place names in 43 KJV verses have no tag for that place, although a
-    matching place record exists. Examples: John 7:42 Bethlehem; Luke 4:44 and
-    23:6 Galilee; 2 Chr 30:26, 31:4, 32:2, 32:9, 32:10, 32:12, 32:18,
+    45 place names in 43 KJV verses had no tag for that place, although a
+    matching place record exists. Examples: John 7:42 Bethlehem; Luke 4:44
+    and 23:6 Galilee; 2 Chr 30:26, 31:4, 32:2, 32:9, 32:10, 32:12, 32:18,
     Jer 8:5 and Luke 24:49 Jerusalem; Mark 14:67 Nazareth; Matt 2:18 Rama;
     Luke 11:32 Nineve; Mark 6:11 Sodom and Gomorrha; Acts 7:2 and 7:4
-    Charran; Gen 4:16 Eden; Gen 13:18 Mamre; 1 Sam 17:1, 2 Chr 28:18 and
-    1 Kgs 4:10 Socoh; Jer 2:16 Tahapanes; Isa 30:33 Tophet; 1 Kgs 7:46
-    Zarthan; Neh 11:29 Zareah; Josh 19:43 Thimnathah; Ezra 2:59 Addan;
-    2 Kgs 19:37 and Isa 37:38 Armenia; Amos 8:14 Samaria and Beersheba;
-    Hos 9:13 Tyrus; Acts 20:4 Asia; 2 Kgs 10:1 Jezreel.
+    Charran; Gen 4:16 Eden; 1 Sam 17:1, 2 Chr 28:18 and 1 Kgs 4:10 Socoh;
+    Jer 2:16 Tahapanes; Isa 30:33 Tophet; 1 Kgs 7:46 Zarthan; Neh 11:29
+    Zareah; Josh 19:43 Thimnathah; Ezra 2:59 Addan; 2 Kgs 19:37 and
+    Isa 37:38 Armenia; Amos 8:14 Samaria and Beersheba; Hos 9:13 Tyrus;
+    Acts 20:4 Asia; 2 Kgs 10:1 Jezreel.
   proposed: >-
     Add the place tag to the places array and the inline link in mdText and
-    richText for each row of the CSV (column theo_group gives the candidate
-    records; pick the right one where there are several). Add an automated
-    rule: a place name, or a KJV spelling of one, appears in a verse with no
-    tag for that place.
+    richText for each confident mention. Use the canonical record unless the
+    verse's KJV spelling already has an established alias-link pattern
+    (Jahazah → jahzah_618, Tophet → topheth_1176). Leave ambiguous
+    namesakes and eponyms to DQ-0128.
   evidence: >-
-    The KJV verse text names each place (column kjv in the CSV). The record
-    for each place already exists in json/places.json.
+    The KJV verse text names each place (column kjv in
+    /workspace/tipnr-revised/out/N3_named_places_untagged_clean.csv). The
+    record for each place already exists in json/places.json. Neighboring
+    verses with the same spelling show the target used here (for example
+    Jer 31:15 already tags the Matt 2:18 Rama quote as ramah_972; 1 Sam
+    13:15 already tags "Gibeah of Benjamin" as gibeah_466; Jer 48:21 already
+    tags "Jahazah" as jahzah_618).
   checks:
     - { record: recrZ3Logptrzcets, field: places, contains: rec81f3wE4gATsRRE }
     - { record: rech9JoYI4KHU7c39, field: mdText, matches: "/place/haran_527" }
+    - { record: recVTjtHdzXEoNby4, field: mdText, matches: "/place/galilee_433" }
+    - { record: recPs5iURWMiCpwFb, field: mdText, matches: "/place/beersheba_170" }
   rule: kjv-place-name-untagged (proposed)
   found: { date: 2026-11-23, by: "Revised TIPNR cross-check (pre-publication TIPNR shared by David Instone-Brewer after STEPBible-Data #81)", sha: 95c381d }
-  fixed: { date: null, sha: null }
+  fixed: { date: 2026-11-28, sha: null }
   github: null
   affects: [theographic-web]
   notes: >-
-    The places counterpart of DQ-0101.
-    /workspace/tipnr-revised/out/N3_named_places_untagged_clean.csv (45
-    rows). How found: TIPNR place references missing from Theographic
-    (P5_tipnr_verse_missing_in_theo_place.csv, 698 rows), kept only where
-    the KJV verse contains the place name or its KJV spelling. National and
-    collective uses ("children of Ammon", Israel/Judah as a nation) are out
-    of scope here; they're DQ-0024. Gen 12:5 Canaan-as-person is DQ-0028.
-    Gen 18:1, Acts 7:16, Deut 34:1 and Amos 8:14 Dan are mislinks, not gaps
-    (DQ-0110). Circularity caveat: this rests on the KJV text, not TIPNR.
-    Effort: Small.
-
+    Fixed in Airtable 28 Nov 2026 (America/Chicago). Robert authorized
+    DQ-0111 (t521u). 40 of the 45 mentions in 38 verses were tagged in
+    the places array, mdText, and richText. Original fields were backed
+    up to /workspace/dq0111/backup.csv and all 38 records were re-read
+    after the write. mdText keeps punctuation inside the link; richText
+    keeps it outside, matching neighboring verses. Amos 8:14 uses the
+    hyphenated mdText/richText spelling Beer-sheba. Alias-pattern
+    exceptions: Josh 13:18 and 21:36 Jahazah → jahzah_618 (same as
+    Jer 48:21), not canonical jahaz_617; Isa 30:33 Tophet →
+    topheth_1176, not canonical valley_of_hinnom_1207. 1 Sam 13:16
+    "Gibeah of Benjamin" was tagged gibeah_466, following 13:15 and
+    14:16, not Geba as TIPNR had grouped it. Josh 12:16 was already
+    tagged bethel_203 (Bethel of Judah) in the places array and as
+    "Beth-el" in the text, so it was not a gap; if that namesake is
+    wrong it belongs with DQ-0110. Four mentions were left untagged
+    and moved to DQ-0128: 1 Chr 2:54 Bethlehem, 1 Sam 14:5 Gibeah,
+    Gen 13:18 Mamre, and 1 Kgs 4:10 Sochoh.
 - id: DQ-0112
   title: "No place records for Bajith, Bithron, Hazerim, the great stone of Abel, or the Upper Pool, though the KJV names them"
   status: needs-research
@@ -6694,3 +6741,59 @@
     rollups at those helpers, then paste the new source formulas.
     Related: DQ-0126 (judean_658 was already retired and was not in
     this set of 65).
+
+- id: DQ-0128
+  title: "Four untagged place mentions left from DQ-0111 need an identification decision (1 Chr 2:54 Bethlehem, 1 Sam 14:5 Gibeah, Gen 13:18 Mamre, 1 Kgs 4:10 Sochoh)"
+  status: open
+  type: missing-link
+  severity: low
+  table: verses
+  records:
+    - { id: recA3vf9ZqLp4uEJ2, key: "1Chr.2.54 (Bethlehem, genealogical eponym)" }
+    - { id: rec4BhPukzd0sNmFI, key: "1Sam.14.5 (Gibeah vs Geba)" }
+    - { id: receHo7jWypCwCweE, key: "Gen.13.18 (plain of Mamre, person vs place)" }
+    - { id: rec1BEihgswlOmOTD, key: "1Kgs.4.10 (Sochoh with Arubboth and Hepher)" }
+  field: places, mdText, richText
+  current: >-
+    These four KJV place-name mentions from the DQ-0111 list are still
+    untagged. Each has more than one plausible record, or Theographic's
+    own tagging of the same formula points two ways, so they were not
+    written with the confident DQ-0111 fixes.
+    1 Chr 2:54 "The sons of Salma; Bethlehem, and the Netophathites…"
+    lists Bethlehem among clans; the same "father of Beth-lehem" formula
+    is also untagged in 1 Chr 2:51 and 4:4, and there is no person record
+    named Bethlehem. The Judah town is bethlehem_218 (not Zebulun
+    bethlehem_219).
+    1 Sam 14:5 "southward over against Gibeah" sits in the Michmash pass.
+    KJV says Gibeah, and 14:2 and 14:16 tag "Gibeah" as gibeah_466, but
+    the geography and modern versions (and TIPNR) identify the southern
+    crag as Geba (geba_447).
+    Gen 13:18 "the plain of Mamre, which is in Hebron" is locative, and
+    from Gen 23 on Mamre is tagged as the place mamre_762, but Gen 14:13
+    "plain of Mamre the Amorite" and Gen 18:1 "plains of Mamre" are tagged
+    as the person mamre_1923.
+    1 Kgs 4:10 "Sochoh, and all the land of Hepher" is in Solomon's
+    Arubboth district. Theographic has socoh_1105 (Judah Shephelah, Josh
+    15:35, with alias soco_1104) and a separate hill-country socoh_1106
+    (Josh 15:48). Hepher and Arubboth are usually placed in the Sharon,
+    so this may be a third Socoh with no record of its own.
+  proposed: >-
+    Decide each identification, then add the chosen place (or person, for
+    Mamre) to the verse arrays and the matching inline link in mdText and
+    richText. Do not invent a new Socoh record without review.
+  evidence: >-
+    Split from DQ-0111 on 28 Nov 2026. Source list:
+    /workspace/tipnr-revised/out/N3_named_places_untagged_clean.csv.
+    Context is in current, from the KJV and from existing Theographic
+    tags on neighboring verses.
+  checks: []
+  rule: null
+  found: { date: 2026-11-28, by: "DQ-0111 review (leftover ambiguous mentions)", sha: null }
+  fixed: { date: null, sha: null }
+  github: null
+  affects: [theographic-web]
+  notes: >-
+    Leftover from DQ-0111. Josh 12:16 "the king of Bethel" was on the
+    original list but is already tagged bethel_203 (Bethel of Judah, an
+    alias of bethuel_240) and is not included here; if that namesake is
+    wrong it belongs with DQ-0110. Effort: Small.
