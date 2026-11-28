@@ -10627,7 +10627,7 @@
             ],
             "verseNum": "2",
             "verseText": "That these made war with Bera king of Sodom, and with Birsha king of Gomorrah, Shinab king of Admah, and Shemeber king of Zeboiim, and the king of Bela, which is Zoar.",
-            "mdText": "_That_ _these_ made war with [Bera](/person/bera_467) king of [Sodom,](/place/sodom_1107) and with [Birsha](/person/birsha_513) king of [Gomorrah,](/place/gomorrah_489) [Shinab](/person/shinab_2708) king of [Admah,](/place/admah_27) and [Shemeber](/person/shemeber_2648) king of [Zeboiim,](/place/zeboiim_1244) and the king of [Bela,](/place/bela_172) which is [Zoar.](/person/zoar_3099)",
+            "mdText": "_That_ _these_ made war with [Bera](/person/bera_467) king of [Sodom,](/place/sodom_1107) and with [Birsha](/person/birsha_513) king of [Gomorrah,](/place/gomorrah_489) [Shinab](/person/shinab_2708) king of [Admah,](/place/admah_27) and [Shemeber](/person/shemeber_2648) king of [Zeboiim,](/place/zeboiim_1244) and the king of [Bela,](/place/bela_172) which is [Zoar.](/place/zoar_1271)",
             "people": [
                 "recN0zIRz9yMn1ELa",
                 "recfUfN1DZAUfbMSB",
@@ -10645,9 +10645,9 @@
             ],
             "placesCount": 6,
             "yearNum": -1912,
-            "richText": "_That_ _these_ made war with [Bera](/person/bera_467) king of [Sodom](/place/sodom_1107), and with [Birsha](/person/birsha_513) king of [Gomorrah](/place/gomorrah_489), [Shinab](/person/shinab_2708) king of [Admah](/place/admah_27), and [Shemeber](/person/shemeber_2648) king of [Zeboiim](/place/zeboiim_1244), and the king of [Bela](/place/bela_172), which is [Zoar](http:///place/zoar_1271).\n",
+            "richText": "_That_ _these_ made war with [Bera](/person/bera_467) king of [Sodom](/place/sodom_1107), and with [Birsha](/person/birsha_513) king of [Gomorrah](/place/gomorrah_489), [Shinab](/person/shinab_2708) king of [Admah](/place/admah_27), and [Shemeber](/person/shemeber_2648) king of [Zeboiim](/place/zeboiim_1244), and the king of [Bela](/place/bela_172), which is [Zoar](/place/zoar_1271).\n",
             "verseID": "01014002",
-            "modified": "2026-11-17T23:55:27.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recTDq3VUPznTsUWL",
                 "recxl3P75OKmAjpAy",
@@ -10832,7 +10832,7 @@
             ],
             "verseNum": "8",
             "verseText": "And there went out the king of Sodom, and the king of Gomorrah, and the king of Admah, and the king of Zeboiim, and the king of Bela (the same is Zoar;) and they joined battle with them in the vale of Siddim;",
-            "mdText": "And there went out the king of [Sodom,](/place/sodom_1107) and the king of [Gomorrah,](/place/gomorrah_489) and the king of [Admah,](/place/admah_27) and the king of [Zeboiim,](/place/zeboiim_1244) and the king of [Bela](/place/bela_172) (the same _is_ [Zoar;](/person/zoar_3099)) and they joined battle with them in the vale of [Siddim;](/place/vale_of_siddim_1218)",
+            "mdText": "And there went out the king of [Sodom,](/place/sodom_1107) and the king of [Gomorrah,](/place/gomorrah_489) and the king of [Admah,](/place/admah_27) and the king of [Zeboiim,](/place/zeboiim_1244) and the king of [Bela](/place/bela_172) (the same _is_ [Zoar;](/place/zoar_1271)) and they joined battle with them in the vale of [Siddim;](/place/vale_of_siddim_1218)",
             "peopleCount": 0,
             "places": [
                 "rec4vcolAuZ1BVvOs",
@@ -10845,9 +10845,9 @@
             ],
             "placesCount": 7,
             "yearNum": -1912,
-            "richText": "And there went out the king of [Sodom](/place/sodom_1107), and the king of [Gomorrah](/place/gomorrah_489), and the king of [Admah](/place/admah_27), and the king of [Zeboiim](/place/zeboiim_1244), and the king of [Bela](/place/bela_172) (the same _is_ [Zoar](http:///place/zoar_1271)); and they joined battle with them in the vale of [Siddim](/place/vale_of_siddim_1218);\n",
+            "richText": "And there went out the king of [Sodom](/place/sodom_1107), and the king of [Gomorrah](/place/gomorrah_489), and the king of [Admah](/place/admah_27), and the king of [Zeboiim](/place/zeboiim_1244), and the king of [Bela](/place/bela_172) (the same _is_ [Zoar](/place/zoar_1271)); and they joined battle with them in the vale of [Siddim](/place/vale_of_siddim_1218);\n",
             "verseID": "01014008",
-            "modified": "2026-11-18T00:05:29.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recTDq3VUPznTsUWL",
                 "recxl3P75OKmAjpAy",
@@ -14136,15 +14136,15 @@
             ],
             "verseNum": "8",
             "verseText": "Behold now, I have two daughters which have not known man; let me, I pray you, bring them out unto you, and do ye to them as is good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.",
-            "mdText": "Behold now, I have two [daughters](/person/daughter_of_lot_-_younger_984) which have not known man; let me, I pray you, bring them out unto you, and do ye to them as _is_ good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.",
+            "mdText": "Behold now, I have two [daughters](/person/daughter_of_lot_younger_984) which have not known man; let me, I pray you, bring them out unto you, and do ye to them as _is_ good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.",
             "people": [
                 "recAUww9E4eLGpZRV"
             ],
             "peopleCount": 1,
             "placesCount": 0,
-            "richText": "Behold now, I have two [daughters](/person/daughter_of_lot_-_younger_984) which have not known man; let me, I pray you, bring them out unto you, and do ye to them as _is_ good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.\n",
+            "richText": "Behold now, I have two [daughters](/person/daughter_of_lot_younger_984) which have not known man; let me, I pray you, bring them out unto you, and do ye to them as _is_ good in your eyes: only unto these men do nothing; for therefore came they under the shadow of my roof.\n",
             "verseID": "01019008",
-            "modified": "2026-11-18T00:05:04.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "event": [
                 "recITDSS0o4dApwQg"
             ],
@@ -14250,16 +14250,16 @@
             ],
             "verseNum": "12",
             "verseText": "And the men said unto Lot, Hast thou here any besides? son in law, and thy sons, and thy daughters, and whatsoever thou hast in the city, bring them out of this place:",
-            "mdText": "And the men said unto [Lot,](/person/lot_1830) Hast thou here any besides? son in law, and thy sons, and thy [daughters,](/person/daughter_of_lot_-_younger_984) and whatsoever thou hast in the city, bring _them_ out of this place:",
+            "mdText": "And the men said unto [Lot,](/person/lot_1830) Hast thou here any besides? son in law, and thy sons, and thy [daughters,](/person/daughter_of_lot_younger_984) and whatsoever thou hast in the city, bring _them_ out of this place:",
             "people": [
                 "recH5aFqTzpwfDSRi",
                 "recAUww9E4eLGpZRV"
             ],
             "peopleCount": 2,
             "placesCount": 0,
-            "richText": "And the men said unto [Lot](/person/lot_1830), Hast thou here any besides? son in law, and thy sons, and thy [daughters](/person/daughter_of_lot_-_younger_984), and whatsoever thou hast in the city, bring _them_ out of this place:\n",
+            "richText": "And the men said unto [Lot](/person/lot_1830), Hast thou here any besides? son in law, and thy sons, and thy [daughters](/person/daughter_of_lot_younger_984), and whatsoever thou hast in the city, bring _them_ out of this place:\n",
             "verseID": "01019012",
-            "modified": "2026-11-17T23:56:23.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "event": [
                 "recITDSS0o4dApwQg"
             ],
@@ -14308,7 +14308,7 @@
             ],
             "verseNum": "14",
             "verseText": "And Lot went out, and spake unto his sons in law, which married his daughters, and said, Up, get you out of this place; for the LORD will destroy this city. But he seemed as one that mocked unto his sons in law.",
-            "mdText": "And [Lot](/person/lot_1830) went out, and spake unto his sons in law, which married his [daughters,](/person/daughter_of_lot_-_younger_984) and said, Up, get you out of this place; for the [LORD](/person/god_1324) will destroy this city. But he seemed as one that mocked unto his sons in law.",
+            "mdText": "And [Lot](/person/lot_1830) went out, and spake unto his sons in law, which married his [daughters,](/person/daughter_of_lot_younger_984) and said, Up, get you out of this place; for the [LORD](/person/god_1324) will destroy this city. But he seemed as one that mocked unto his sons in law.",
             "people": [
                 "recH5aFqTzpwfDSRi",
                 "recAUww9E4eLGpZRV",
@@ -14316,9 +14316,9 @@
             ],
             "peopleCount": 3,
             "placesCount": 0,
-            "richText": "And [Lot](/person/lot_1830) went out, and spake unto his sons in law, which married his [daughters](/person/daughter_of_lot_-_younger_984), and said, Up, get you out of this place; for the [LORD](/person/god_1324) will destroy this city. But he seemed as one that mocked unto his sons in law.\n",
+            "richText": "And [Lot](/person/lot_1830) went out, and spake unto his sons in law, which married his [daughters](/person/daughter_of_lot_younger_984), and said, Up, get you out of this place; for the [LORD](/person/god_1324) will destroy this city. But he seemed as one that mocked unto his sons in law.\n",
             "verseID": "01019014",
-            "modified": "2026-11-18T00:05:44.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "event": [
                 "recITDSS0o4dApwQg"
             ],
@@ -14341,16 +14341,16 @@
             ],
             "verseNum": "15",
             "verseText": "And when the morning arose, then the angels hastened Lot, saying, Arise, take thy wife, and thy two daughters, which are here; lest thou be consumed in the iniquity of the city.",
-            "mdText": "And when the morning arose, then the angels hastened [Lot,](/person/lot_1830) saying, Arise, take thy wife, and thy two [daughters,](/person/daughter_of_lot_-_younger_984) which are here; lest thou be consumed in the iniquity of the city.",
+            "mdText": "And when the morning arose, then the angels hastened [Lot,](/person/lot_1830) saying, Arise, take thy wife, and thy two [daughters,](/person/daughter_of_lot_younger_984) which are here; lest thou be consumed in the iniquity of the city.",
             "people": [
                 "recH5aFqTzpwfDSRi",
                 "recAUww9E4eLGpZRV"
             ],
             "peopleCount": 2,
             "placesCount": 0,
-            "richText": "And when the morning arose, then the angels hastened [Lot](/person/lot_1830), saying, Arise, take thy wife, and thy two [daughters](/person/daughter_of_lot_-_younger_984), which are here; lest thou be consumed in the iniquity of the city.\n",
+            "richText": "And when the morning arose, then the angels hastened [Lot](/person/lot_1830), saying, Arise, take thy wife, and thy two [daughters](/person/daughter_of_lot_younger_984), which are here; lest thou be consumed in the iniquity of the city.\n",
             "verseID": "01019015",
-            "modified": "2026-11-18T00:05:58.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "event": [
                 "recITDSS0o4dApwQg"
             ],
@@ -14373,16 +14373,16 @@
             ],
             "verseNum": "16",
             "verseText": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; the LORD being merciful unto him: and they brought him forth, and set him without the city.",
-            "mdText": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two [daughters;](/person/daughter_of_lot_-_younger_984) the [LORD](/person/god_1324) being merciful unto him: and they brought him forth, and set him without the city.",
+            "mdText": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two [daughters;](/person/daughter_of_lot_younger_984) the [LORD](/person/god_1324) being merciful unto him: and they brought him forth, and set him without the city.",
             "people": [
                 "recAUww9E4eLGpZRV",
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 2,
             "placesCount": 0,
-            "richText": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two [daughters](/person/daughter_of_lot_-_younger_984); the [LORD](/person/god_1324) being merciful unto him: and they brought him forth, and set him without the city.\n",
+            "richText": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two [daughters](/person/daughter_of_lot_younger_984); the [LORD](/person/god_1324) being merciful unto him: and they brought him forth, and set him without the city.\n",
             "verseID": "01019016",
-            "modified": "2026-11-17T23:54:58.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "event": [
                 "recITDSS0o4dApwQg"
             ],
@@ -14779,7 +14779,7 @@
             ],
             "verseNum": "30",
             "verseText": "And Lot went up out of Zoar, and dwelt in the mountain, and his two daughters with him; for he feared to dwell in Zoar: and he dwelt in a cave, he and his two daughters.",
-            "mdText": "And [Lot](/person/lot_1830) went up out of [Zoar,](/place/zoar_1271) and dwelt in the mountain, and his two [daughters](/person/daughter_of_lot_-_younger_984) with him; for he feared to dwell in [Zoar:](/place/zoar_1271) and he dwelt in a cave, he and his two [daughters.](/person/daughter_of_lot_-_younger_984)",
+            "mdText": "And [Lot](/person/lot_1830) went up out of [Zoar,](/place/zoar_1271) and dwelt in the mountain, and his two [daughters](/person/daughter_of_lot_younger_984) with him; for he feared to dwell in [Zoar:](/place/zoar_1271) and he dwelt in a cave, he and his two [daughters.](/person/daughter_of_lot_younger_984)",
             "people": [
                 "recH5aFqTzpwfDSRi",
                 "recAUww9E4eLGpZRV"
@@ -14789,9 +14789,9 @@
                 "reciwuMXIVWYdwnZw"
             ],
             "placesCount": 1,
-            "richText": "And [Lot](/person/lot_1830) went up out of [Zoar](/place/zoar_1271), and dwelt in the mountain, and his two [daughters](/person/daughter_of_lot_-_younger_984) with him; for he feared to dwell in [Zoar](/place/zoar_1271): and he dwelt in a cave, he and his two [daughters](/person/daughter_of_lot_-_younger_984).\n",
+            "richText": "And [Lot](/person/lot_1830) went up out of [Zoar](/place/zoar_1271), and dwelt in the mountain, and his two [daughters](/person/daughter_of_lot_younger_984) with him; for he feared to dwell in [Zoar](/place/zoar_1271): and he dwelt in a cave, he and his two [daughters](/person/daughter_of_lot_younger_984).\n",
             "verseID": "01019030",
-            "modified": "2026-11-17T23:58:00.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recXcOvL3uDNfdAgu",
                 "recspyLy4aFen3iKl",
@@ -14812,15 +14812,15 @@
             ],
             "verseNum": "31",
             "verseText": "And the firstborn said unto the younger, Our father is old, and there is not a man in the earth to come in unto us after the manner of all the earth:",
-            "mdText": "And the [firstborn](/person/daughter_of_lot_-_older_985) said unto the younger, Our father _is_ old, and _there_ _is_ not a man in the earth to come in unto us after the manner of all the earth:",
+            "mdText": "And the [firstborn](/person/daughter_of_lot_older_985) said unto the younger, Our father _is_ old, and _there_ _is_ not a man in the earth to come in unto us after the manner of all the earth:",
             "people": [
                 "recTIFScdQ1oAXVlB"
             ],
             "peopleCount": 1,
             "placesCount": 0,
-            "richText": "And the [firstborn](/person/daughter_of_lot_-_older_985) said unto the younger, Our father _is_ old, and _there_ _is_ not a man in the earth to come in unto us after the manner of all the earth:\n",
+            "richText": "And the [firstborn](/person/daughter_of_lot_older_985) said unto the younger, Our father _is_ old, and _there_ _is_ not a man in the earth to come in unto us after the manner of all the earth:\n",
             "verseID": "01019031",
-            "modified": "2026-11-18T00:01:12.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recw961v6VfSQ90Df"
             ]
@@ -14860,15 +14860,15 @@
             ],
             "verseNum": "33",
             "verseText": "And they made their father drink wine that night: and the firstborn went in, and lay with her father; and he perceived not when she lay down, nor when she arose.",
-            "mdText": "And they made their father drink wine that night: and the [firstborn](/person/daughter_of_lot_-_older_985) went in, and lay with her father; and he perceived not when she lay down, nor when she arose.",
+            "mdText": "And they made their father drink wine that night: and the [firstborn](/person/daughter_of_lot_older_985) went in, and lay with her father; and he perceived not when she lay down, nor when she arose.",
             "people": [
                 "recTIFScdQ1oAXVlB"
             ],
             "peopleCount": 1,
             "placesCount": 0,
-            "richText": "And they made their father drink wine that night: and the [firstborn](/person/daughter_of_lot_-_older_985) went in, and lay with her father; and he perceived not when she lay down, nor when she arose.\n",
+            "richText": "And they made their father drink wine that night: and the [firstborn](/person/daughter_of_lot_older_985) went in, and lay with her father; and he perceived not when she lay down, nor when she arose.\n",
             "verseID": "01019033",
-            "modified": "2026-11-18T00:04:08.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recw961v6VfSQ90Df"
             ]
@@ -14887,15 +14887,15 @@
             ],
             "verseNum": "34",
             "verseText": "And it came to pass on the morrow, that the firstborn said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, and lie with him, that we may preserve seed of our father.",
-            "mdText": "And it came to pass on the morrow, that the [firstborn](/person/daughter_of_lot_-_older_985) said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, _and_ lie with him, that we may preserve seed of our father.",
+            "mdText": "And it came to pass on the morrow, that the [firstborn](/person/daughter_of_lot_older_985) said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, _and_ lie with him, that we may preserve seed of our father.",
             "people": [
                 "recTIFScdQ1oAXVlB"
             ],
             "peopleCount": 1,
             "placesCount": 0,
-            "richText": "And it came to pass on the morrow, that the [firstborn](/person/daughter_of_lot_-_older_985) said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, _and_ lie with him, that we may preserve seed of our father.\n",
+            "richText": "And it came to pass on the morrow, that the [firstborn](/person/daughter_of_lot_older_985) said unto the younger, Behold, I lay yesternight with my father: let us make him drink wine this night also; and go thou in, _and_ lie with him, that we may preserve seed of our father.\n",
             "verseID": "01019034",
-            "modified": "2026-11-17T23:56:59.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recw961v6VfSQ90Df"
             ]
@@ -14935,16 +14935,16 @@
             ],
             "verseNum": "36",
             "verseText": "Thus were both the daughters of Lot with child by their father.",
-            "mdText": "Thus were both the [daughters](/person/daughter_of_lot_-_younger_984) of [Lot](/person/lot_1830) with child by their father.",
+            "mdText": "Thus were both the [daughters](/person/daughter_of_lot_younger_984) of [Lot](/person/lot_1830) with child by their father.",
             "people": [
                 "recAUww9E4eLGpZRV",
                 "recH5aFqTzpwfDSRi"
             ],
             "peopleCount": 2,
             "placesCount": 0,
-            "richText": "Thus were both the [daughters](/person/daughter_of_lot_-_younger_984) of [Lot](/person/lot_1830) with child by their father.\n",
+            "richText": "Thus were both the [daughters](/person/daughter_of_lot_younger_984) of [Lot](/person/lot_1830) with child by their father.\n",
             "verseID": "01019036",
-            "modified": "2026-11-18T00:00:17.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recXcOvL3uDNfdAgu",
                 "recspyLy4aFen3iKl"
@@ -14964,7 +14964,7 @@
             ],
             "verseNum": "37",
             "verseText": "And the firstborn bare a son, and called his name Moab: the same is the father of the Moabites unto this day.",
-            "mdText": "And the [firstborn](/person/daughter_of_lot_-_older_985) bare a son, and called his name [Moab:](/person/moab_2103) the same _is_ the father of the Moabites unto this day.",
+            "mdText": "And the [firstborn](/person/daughter_of_lot_older_985) bare a son, and called his name [Moab:](/person/moab_2103) the same _is_ the father of the Moabites unto this day.",
             "people": [
                 "recTIFScdQ1oAXVlB",
                 "rec3qiPi8JN2h86Mj"
@@ -14972,9 +14972,9 @@
             "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1895,
-            "richText": "And the [firstborn](/person/daughter_of_lot_-_older_985) bare a son, and called his name [Moab](/person/moab_2103): the same _is_ the father of the Moabites unto this day.\n",
+            "richText": "And the [firstborn](/person/daughter_of_lot_older_985) bare a son, and called his name [Moab](/person/moab_2103): the same _is_ the father of the Moabites unto this day.\n",
             "verseID": "01019037",
-            "modified": "2026-11-17T23:59:38.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recw961v6VfSQ90Df",
                 "recdYCb2DEr14hQn6"
@@ -30086,7 +30086,7 @@
             ],
             "verseNum": "12",
             "verseText": "And Timna was concubine to Eliphaz Esau\u2019s son; and she bare to Eliphaz Amalek: these were the sons of Adah Esau\u2019s wife.",
-            "mdText": "And [Timna](/person/timna_2859) was concubine to [Eliphaz](/person/eliphaz_1144) [Esau\u2019s](/person/esau_1216) son; and she bare to [Eliphaz](/person/eliphaz_1144) [Amalek:](/person/amalek_197) these _were_ the sons of [Adah](/person/adah_414) [Esau\u2019s](/person/esau_1216) wife.",
+            "mdText": "And [Timna](/person/timna_2860) was concubine to [Eliphaz](/person/eliphaz_1144) [Esau\u2019s](/person/esau_1216) son; and she bare to [Eliphaz](/person/eliphaz_1144) [Amalek:](/person/amalek_197) these _were_ the sons of [Adah](/person/adah_414) [Esau\u2019s](/person/esau_1216) wife.",
             "people": [
                 "rec5NX8uW1K4csGEj",
                 "recUQWSZuOecG4z1Q",
@@ -30097,9 +30097,9 @@
             "peopleCount": 5,
             "placesCount": 0,
             "yearNum": -1733,
-            "richText": "And [Timna](/person/timna_2859) was concubine to [Eliphaz](/person/eliphaz_1144) [Esau\u2019s](/person/esau_1216) son; and she bare to [Eliphaz](/person/eliphaz_1144) [Amalek](/person/amalek_197): these _were_ the sons of [Adah](/person/adah_414) [Esau\u2019s](/person/esau_1216) wife.\n",
+            "richText": "And [Timna](/person/timna_2860) was concubine to [Eliphaz](/person/eliphaz_1144) [Esau\u2019s](/person/esau_1216) son; and she bare to [Eliphaz](/person/eliphaz_1144) [Amalek](/person/amalek_197): these _were_ the sons of [Adah](/person/adah_414) [Esau\u2019s](/person/esau_1216) wife.\n",
             "verseID": "01036012",
-            "modified": "2026-11-17T23:58:00.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "rec57USUZEsfiqEUA",
                 "recTL0DsKeHZHWzQX",
@@ -288790,7 +288790,7 @@
             ],
             "verseNum": "36",
             "verseText": "The sons of Eliphaz; Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek.",
-            "mdText": "The sons of [Eliphaz;](/person/eliphaz_1144) [Teman,](/person/teman_2838) and [Omar,](/person/omar_2242) [Zephi,](/person/zepho_3042) and [Gatam,](/person/gatam_1281) [Kenaz,](/person/kenaz_1776) and [Timna,](/person/timna_2859) and [Amalek.](/person/amalek_197)",
+            "mdText": "The sons of [Eliphaz;](/person/eliphaz_1144) [Teman,](/person/teman_2838) and [Omar,](/person/omar_2242) [Zephi,](/person/zepho_3042) and [Gatam,](/person/gatam_1281) [Kenaz,](/person/kenaz_1776) and [Timna,](/person/timna_2860) and [Amalek.](/person/amalek_197)",
             "people": [
                 "rec5NX8uW1K4csGEj",
                 "recDAmjcERkBwkg8Q",
@@ -288804,9 +288804,9 @@
             "peopleCount": 8,
             "placesCount": 0,
             "yearNum": -1852,
-            "richText": "The sons of [Eliphaz](/person/eliphaz_1144); [Teman](/person/teman_2838), and [Omar](/person/omar_2242), [Zephi](/person/zepho_3042), and [Gatam](/person/gatam_1281), [Kenaz](/person/kenaz_1776), and [Timna](/person/timna_2859), and [Amalek](/person/amalek_197).\n",
+            "richText": "The sons of [Eliphaz](/person/eliphaz_1144); [Teman](/person/teman_2838), and [Omar](/person/omar_2242), [Zephi](/person/zepho_3042), and [Gatam](/person/gatam_1281), [Kenaz](/person/kenaz_1776), and [Timna](/person/timna_2860), and [Amalek](/person/amalek_197).\n",
             "verseID": "13001036",
-            "modified": "2026-11-17T23:56:06.000Z",
+            "modified": "2026-11-28T18:26:15.000Z",
             "definitions": [
                 "recTL0DsKeHZHWzQX",
                 "reclJJ974ZOkg1j0R",
@@ -715450,26 +715450,24 @@
             ],
             "verseNum": "22",
             "verseText": "After these things came Jesus and his disciples into the land of Judaea; and there he tarried with them, and baptized.",
-            "mdText": "After these things came [Jesus](/person/jesus_905) and his disciples into the land of [Judaea;](/place/judean_658) and there he tarried with them, and baptized.",
+            "mdText": "After these things came [Jesus](/person/jesus_905) and his disciples into the land of [Judaea;](/place/judea_657) and there he tarried with them, and baptized.",
             "people": [
                 "recgkFqZovgbr3pAi"
             ],
             "peopleCount": 1,
             "places": [
-                "recfyDMmdJqC0a3vI",
                 "recAalC2QoLT7cJKN"
             ],
-            "placesCount": 2,
+            "placesCount": 1,
             "yearNum": 30,
-            "richText": "After these things came [Jesus](/person/jesus_905) and his disciples into the land of [Judaea](/place/judean_658); and there he tarried with them, and baptized.\n",
+            "richText": "After these things came [Jesus](/person/jesus_905) and his disciples into the land of [Judaea](/place/judea_657); and there he tarried with them, and baptized.\n",
             "verseID": "43003022",
-            "modified": "2026-11-18T00:02:20.000Z",
+            "modified": "2026-11-26T03:24:56.000Z",
             "event": [
                 "recj0lpW2pEiRfASU"
             ],
             "definitions": [
-                "recWhQ2OGsjYtzQiY",
-                "recJuMvuJS1lDtMhG"
+                "recWhQ2OGsjYtzQiY"
             ]
         }
     },
