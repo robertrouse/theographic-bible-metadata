@@ -20,9 +20,13 @@ Book writers
 - `books.writers` is a rollup, not a link. It rolls up `chapters.writerLookup`, a lookup of each
   chapter's `writer` links that returns the writers' `personLookup` slugs as a list, with the
   formula ARRAYUNIQUE(ARRAYCOMPACT(ARRAYFLATTEN(values))). Each book therefore gets one slug per
-  writer, once each, and this script exports the value unchanged (a list in JSON, joined by ", "
-  in CSV). Rolling up the `writer` links directly instead joins a chapter's several writers into
-  one string (DQ-0012, fixed Nov 2026), so keep the rollup pointed at the lookup.
+  writer, once each, and this script exports that list in JSON (joined by ", " in CSV). If an
+  element still contains ", ", it is split and de-duplicated so a joined leftover cannot reappear.
+  Rolling up the `writer` links directly instead joins a chapter's several writers into one string
+  (DQ-0012, fixed Nov 2026), so keep the rollup pointed at the lookup.
+- Fields whose names contain `(delete)` are omitted from JSON. Deprecated leftovers such as
+  `writersOld (delete)` are therefore not published; they stay in the CSV only if they are already
+  in that file's header.
 - `chapters.writerLookup` exists only to feed that rollup. It appears in json/chapters.json but is
   not in the CSV header, so CSV/Chapters.csv does not export it.
 
@@ -101,6 +105,22 @@ def fetch(table_id, **params):
             return records
 
 
+
+def split_joined_list(value):
+    """Split list elements that were joined with ', ', keeping order and dropping duplicates."""
+    if not isinstance(value, list):
+        return value
+    out, seen = [], set()
+    for item in value:
+        parts = item.split(', ') if isinstance(item, str) and ', ' in item else [item]
+        for part in parts:
+            if part in seen or part == '':
+                continue
+            seen.add(part)
+            out.append(part)
+    return out
+
+
 def main():
     tables = get(f'meta/bases/{BASE_ID}/tables')['tables']
     raw, text = {}, {}
@@ -124,8 +144,12 @@ def main():
         order = list(fields)
         records = raw[t['id']]
 
+        json_order = [k for k in order if '(delete)' not in k]
         for r in records:
-            r['fields'] = {k: r['fields'][k] for k in order if k in r['fields']}
+            fields_out = {k: r['fields'][k] for k in json_order if k in r['fields']}
+            if t['name'] == 'books' and 'writers' in fields_out:
+                fields_out['writers'] = split_joined_list(fields_out['writers'])
+            r['fields'] = fields_out
         with open(os.path.join(OUT, 'json', t['name'] + '.json'), 'w', encoding='utf-8') as f:
             json.dump(records, f, indent=4)
 
@@ -134,7 +158,7 @@ def main():
         existing = os.path.join(ROOT, 'CSV', csv_name + '.csv')
         if os.path.exists(existing):
             with open(existing, encoding='utf-8-sig', newline='') as f:
-                header = next(csv.reader(f))
+                header = [h.lstrip('\ufeff') for h in next(csv.reader(f))]
             dropped = [h for h in header if h not in fields]
             header = [h for h in header if h in fields]
             unexported = [k for k in order if k not in header]

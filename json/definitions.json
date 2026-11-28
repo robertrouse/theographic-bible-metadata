@@ -70409,28 +70409,6 @@
         }
     },
     {
-        "id": "recJuMvuJS1lDtMhG",
-        "createdTime": "2026-10-23T04:47:41.000Z",
-        "fields": {
-            "slug": "judean_658",
-            "place": [
-                "recfyDMmdJqC0a3vI"
-            ],
-            "text": "Judea was the southern region of the land of Israel, centered on Jerusalem, and in the time of Jesus it was the southernmost of the three divisions of Palestine, alongside Samaria and Galilee. In John 3:22, after his conversation with Nicodemus in Jerusalem, Jesus and his disciples went out into the Judean countryside, where he stayed with them for a time and baptized. Easton's Bible Dictionary notes that after the Babylonian exile the name could refer to the whole country west of the Jordan. Under Roman rule it covered the former territories of Judah, Benjamin, Dan, Simeon and part of Ephraim, and was governed by a procurator as part of the province of Syria. The location shown here is a representative point at Jerusalem, standing for the surrounding region rather than a single site.",
-            "citations": [
-                "rechP0tUkRzQ5ydTO"
-            ],
-            "status": "draft",
-            "confidence": "medium",
-            "model": "claude-opus-5-5",
-            "generatedAt": "2026-10-23",
-            "batchId": "msgbatch_013kqCrVdfspKcQQtBnWUCjc",
-            "sources": [
-                "Easton"
-            ]
-        }
-    },
-    {
         "id": "recGn7UHfG8RvL53x",
         "createdTime": "2026-10-23T04:47:41.000Z",
         "fields": {

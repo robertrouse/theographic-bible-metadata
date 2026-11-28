@@ -367,7 +367,7 @@
 
 - id: DQ-0012
   title: books.writers on 1 and 2 Samuel holds a comma-joined string
-  status: open
+  status: fixed
   type: schema
   severity: low
   table: books
@@ -387,9 +387,17 @@
     - { record: recMYdxLC2GjLRomD, field: writers, not_matches: ", " }
   rule: null
   found: { date: 2026-09-15, by: "theographic-web CP-01 normalizer", sha: cfb1c48 }
-  fixed: { date: null, sha: null }
+  fixed: { date: 2026-11-28, sha: null }
   github: 49
   affects: [theographic-web]
+  notes: >-
+    Airtable was not changed. The live writers rollup on 1Sam and 2Sam is already
+    the correct unique list [samuel_2469, gad_1263, nathan_2153]. The comma-joined
+    strings in `current` lived only in the deprecated writersOld (delete) field, a
+    leftover of rolling up chapter writer links directly. The November 28 export
+    omits fields whose names contain (delete) from JSON, and the export script
+    splits any writers element that still contains ", " so the joined form cannot
+    reappear. Closed with the full Airtable export PR.
 
 - id: DQ-0013
   title: verses.mdText links are malformed in 16,519 verses
