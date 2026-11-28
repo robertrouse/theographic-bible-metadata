@@ -5407,7 +5407,7 @@
 
 - id: DQ-0110
   title: "Verses tagged to the wrong namesake: Jezreel (1 Sam 29), Achaia linked to Asia, Mamre/Sychem/Dan linked to persons, Meshech-Tubal, Aroer (1 Chr 5:8)"
-  status: open
+  status: fixed
   type: bad-link
   severity: medium
   table: verses
@@ -5423,44 +5423,59 @@
     - { id: reci0FnmbnpprHc9T, key: "Ezek.32.26 (meshech-tubal_789)" }
     - { id: recGzPEuXfGcFiFlE, key: "1Chr.5.8 (aroer_94)" }
     - { id: recbCUdlemxNGIKfQ, key: "jezreel_644 (stray record; only 2Sam.4.4)" }
+    - { id: receHo7jWypCwCweE, key: "Gen.13.18 (plain of Mamre; folded from DQ-0128)" }
+    - { id: recnwtoQVgmyzMCfa, key: "Gen.14.13 (plain of Mamre the Amorite)" }
   field: places, people, mdText, richText
   current: >-
     1 Sam 29:1 ("pitched by a fountain which is in Jezreel") and 29:11 are
     tagged jezreel_642, the Judah town of Josh 15:56. 2 Sam 4:4 is on
-    jezreel_644, a one-verse record that wears the Judah Jezreel's OpenBible
-    id (ac644e9) but sits on the northern point. Rom 16:5 "[Achaia]" links
-    to asia_108. Gen 18:1 "plains of [Mamre]" links to person mamre_1923
-    with no place tag. Acts 7:16's first "Sychem" ("carried over into
-    Sychem") links to person shechem_2588 with no place tag. Deut 34:1
-    "unto [Dan]" and Amos 8:14 "Thy god, O [Dan]" link to person dan_973
-    with no place tag. Ezek 32:26 uses the combined place meshech-tubal_789
-    (placeholder 46, 47) alongside person links. 1 Chr 5:8 "dwelt in Aroer,
-    even unto Nebo and Baal-meon" is tagged aroer_94.
+    jezreel_644, a one-verse record that shares the northern Jezreel's
+    OpenBible id (ae0bf4a). Rom 16:5 "[Achaia]" links to asia_108.
+    Gen 18:1 "plains of [Mamre]" links to person mamre_1923 with no place
+    tag. Acts 7:16's first "Sychem" ("carried over into Sychem") links to
+    person shechem_2588 with no place tag. Deut 34:1 "unto [Dan]" and
+    Amos 8:14 "Thy god, O [Dan]" link to person dan_973 with no place tag.
+    Ezek 32:26 uses the combined place meshech-tubal_789 (placeholder 46,
+    47) alongside person links. 1 Chr 5:8 "dwelt in Aroer, even unto Nebo
+    and Baal-meon" is tagged aroer_94. Gen 13:18 "plain of Mamre, which
+    is in Hebron" was untagged (DQ-0128). Gen 14:13 "plain of Mamre the
+    Amorite" has the person tag only.
   proposed: >-
     1 Sam 29:1 and 29:11 → jezreel_643 (northern). 2 Sam 4:4 → jezreel_643,
-    then retire or alias jezreel_644. Rom 16:5 → achaia_16. Gen 18:1 → add
-    place mamre_762 and point the inline link at it. Acts 7:16 → add place
-    shechem_1069 for the first "Sychem" and keep the person link on "father
-    of Sychem". Deut 34:1 and Amos 8:14 → place dan_323. Ezek 32:26 →
-    places meshech_788 and tubal_1183, then retire meshech-tubal_789 (its
-    only verse). 1 Chr 5:8 → aroer_93 (Aroer on the Arnon). Update the
-    arrays, mdText and richText together. Whether the person tags on Mamre
-    and Dan stay, under the person-tag rule, is for Robert to decide.
+    then alias jezreel_644 to jezreel_643. Rom 16:5 → achaia_16. Gen 18:1
+    and Gen 13:18 → place mamre_762 (no person tag; the verses do not name
+    the Amorite). Gen 14:13 keeps the person tag and inline on "Mamre the
+    Amorite" and adds place mamre_762 to the places array. Acts 7:16 → add
+    place shechem_1069 for the first "Sychem" and keep the person link on
+    "father of Sychem". Deut 34:1 and Amos 8:14 → place dan_323, drop the
+    person tag (the verses name the city, not the patriarch; same as
+    Gen 14:14 "unto Dan"). Ezek 32:26 → places meshech_788 and tubal_1183;
+    meshech-tubal_789 is already an alias of meshech_788 and now has no
+    verses. 1 Chr 5:8 → aroer_93 (Aroer on the Arnon). Update the arrays,
+    mdText and richText together.
   evidence: >-
     KJV: 1 Sam 28:4 and 29:1 put Israel at Gilboa and Jezreel, in the
     north; 2 Sam 4:4 "tidings came of Saul and Jonathan out of Jezreel"
     (Gilboa). Rom 16:5 KJV reads "Achaia" (the critical text reads "Asia";
-    Theographic follows the KJV). Gen 13:18 and 23:19 "Mamre… the same is
-    Hebron". Acts 7:16 "carried over into Sychem". Deut 34:1 "unto Dan"; Amos
-    8:14 swears by the calf-shrine at Dan (1 Kgs 12:29). Ezek 32:26 "There
-    is Meshech, Tubal" (two peoples; Easton has separate entries). 1 Chr 5:8
-    with Josh 13:16 (Reuben's Aroer on the Arnon). OpenBible attaches 1 Sam
-    29:1/29:11 and 2 Sam 4:4 to Jezreel 2 (north), and 1 Chr 5:8 to the
-    Arnon Aroer. The revised TIPNR moves 1 Chr 5:8 to Aroer (Arnon).
+    Theographic follows the KJV; 1 Cor 16:15 "firstfruits of Achaia" is
+    already achaia_16). Gen 13:18 "the plain of Mamre, which is in Hebron"
+    and Gen 18:1 "plains of Mamre" are locative, like Gen 23:19 "before
+    Mamre: the same is Hebron". Gen 14:13 explicitly names "Mamre the
+    Amorite, brother of Eshcol". Acts 7:16 "carried over into Sychem"
+    vs "father of Sychem". Deut 34:1 "unto Dan"; Amos 8:14 swears by the
+    calf-shrine at Dan (1 Kgs 12:29), parallel to Samaria and Beersheba.
+    Ezek 32:26 "There is Meshech, Tubal" (two peoples; sister verses
+    Ezek 27:13, 38:2, 38:3, 39:1 already use the separate place records).
+    1 Chr 5:8 with Josh 13:16 (Reuben's Aroer on the Arnon; Nebo and
+    Baal-meon are Reubenite towns). OpenBible attaches 1 Sam 29:1/29:11
+    and 2 Sam 4:4 to Jezreel 2 (north), and 1 Chr 5:8 to the Arnon Aroer.
+    The revised TIPNR moves 1 Chr 5:8 to Aroer (Arnon).
   checks:
     - { record: recVe4AjwdbTK6koK, field: places, contains: reczRCunsz83wZ1Q1 }
     - { record: recVe4AjwdbTK6koK, field: places, not_contains: recdU0shMzVelyTiU }
     - { record: recJSOzOAgymzfhjm, field: places, not_contains: recdU0shMzVelyTiU }
+    - { record: rec4n675xrRDIlg2M, field: places, contains: reczRCunsz83wZ1Q1 }
+    - { record: rec4n675xrRDIlg2M, field: places, not_contains: recbCUdlemxNGIKfQ }
     - { record: recJureQFmNCp5aXY, field: places, contains: recj2XUqaJxCKA6qs }
     - { record: recV7kxkfxB6dFB2f, field: places, contains: recQea8xEa8yZBFdt }
     - { record: recWIy6K2CPyvR0lA, field: places, contains: recUySlrBva4ffoVs }
@@ -5468,20 +5483,36 @@
     - { record: recPs5iURWMiCpwFb, field: places, contains: recwFUncFiNWPsPWN }
     - { record: reci0FnmbnpprHc9T, field: places, not_contains: recSnkixSwHw1Vdlh }
     - { record: recGzPEuXfGcFiFlE, field: places, contains: recV2VLKz20IKBZ1N }
+    - { record: receHo7jWypCwCweE, field: places, contains: recQea8xEa8yZBFdt }
+    - { record: recnwtoQVgmyzMCfa, field: places, contains: recQea8xEa8yZBFdt }
   rule: null
   found: { date: 2026-11-23, by: "Revised TIPNR cross-check (pre-publication TIPNR shared by David Instone-Brewer after STEPBible-Data #81)", sha: 95c381d }
-  fixed: { date: null, sha: null }
+  fixed: { date: 2026-11-28, sha: null }
   github: null
   affects: [theographic-web]
   notes: >-
-    How found: P6_step_vs_openbible_reallocations.csv (1,468 rows) and
-    P4/P5 verse diffs in /workspace/tipnr-revised/out/, filtered to cases
-    where OpenBible and the KJV context disagree with Theographic, then read
-    in the KJV and Easton. Deliberately left alone: 2 Sam 24:5 and Isa 17:2
-    (Aroer). The revised TIPNR moves them to the Arnon Aroer, but Easton
-    puts them at Gad's Aroer. TIPNR has the same Jezreel error (reported
-    upstream). Related: DQ-0019 (Zech 14:10 Benjamin's gate links), DQ-0028,
-    DQ-0092 (meshech_788 placeholder point). About 12 verses. Effort: Small.
+    Fixed in Airtable 28 Nov 2026 (America/Chicago). Robert authorized
+    DQ-0110 (t522u). All listed namesake errors were corrected in the
+    verse places and people arrays and, where the inline target changed,
+    in both mdText and richText. Original fields were backed up to
+    /workspace/dq0110/backup.csv and all 12 verse records were re-read
+    after the write. Person-tag rule: a person tag is valid whenever the
+    verse names the person. Under that rule, Gen 14:13 keeps person
+    mamre_1923 on "Mamre the Amorite" and also gained place mamre_762 in
+    the array (locative "plain of"); Gen 13:18 and 18:1 were tagged only
+    as place mamre_762, because they do not name the Amorite. Deut 34:1
+    and Amos 8:14 dropped person dan_973; "unto Dan" / "O Dan" name the
+    city, matching Gen 14:14, not the patriarch. Amos 8:14 already had
+    the DQ-0111 Samaria and Beer-sheba tags; those were kept. jezreel_644
+    (0 verses after the 2 Sam 4:4 move; same OpenBible URI as jezreel_643)
+    is now an alias of jezreel_643. meshech-tubal_789 was already an
+    alias of meshech_788 and now has 0 verses. 2 Sam 24:5 and Isa 17:2
+    (Aroer) were deliberately left alone, as originally noted. Josh 24:32
+    has the same first-Shechem pattern as Acts 7:16 (places array already
+    has shechem_1069, but the first inline still points at the person);
+    it was not in this list and was left unchanged. Gen 13:18 was folded
+    in from DQ-0128 and removed from that leftover. No new leftover item.
+    Effort: Small.
 
 - id: DQ-0111
   title: "45 KJV place-name mentions in 43 verses have no place tag (Bethlehem John 7:42, Galilee Luke 4:44, Jerusalem 2 Chr 32, Charran Acts 7, …)"
@@ -6743,7 +6774,7 @@
     this set of 65).
 
 - id: DQ-0128
-  title: "Four untagged place mentions left from DQ-0111 need an identification decision (1 Chr 2:54 Bethlehem, 1 Sam 14:5 Gibeah, Gen 13:18 Mamre, 1 Kgs 4:10 Sochoh)"
+  title: "Three untagged place mentions left from DQ-0111 need an identification decision (1 Chr 2:54 Bethlehem, 1 Sam 14:5 Gibeah, 1 Kgs 4:10 Sochoh)"
   status: open
   type: missing-link
   severity: low
@@ -6751,14 +6782,15 @@
   records:
     - { id: recA3vf9ZqLp4uEJ2, key: "1Chr.2.54 (Bethlehem, genealogical eponym)" }
     - { id: rec4BhPukzd0sNmFI, key: "1Sam.14.5 (Gibeah vs Geba)" }
-    - { id: receHo7jWypCwCweE, key: "Gen.13.18 (plain of Mamre, person vs place)" }
     - { id: rec1BEihgswlOmOTD, key: "1Kgs.4.10 (Sochoh with Arubboth and Hepher)" }
   field: places, mdText, richText
   current: >-
-    These four KJV place-name mentions from the DQ-0111 list are still
+    These three KJV place-name mentions from the DQ-0111 list are still
     untagged. Each has more than one plausible record, or Theographic's
     own tagging of the same formula points two ways, so they were not
-    written with the confident DQ-0111 fixes.
+    written with the confident DQ-0111 fixes. Gen 13:18 "plain of Mamre"
+    was on the original leftover list and was resolved in DQ-0110 (now
+    tagged place mamre_762; no person tag).
     1 Chr 2:54 "The sons of Salma; Bethlehem, and the Netophathites…"
     lists Bethlehem among clans; the same "father of Beth-lehem" formula
     is also untagged in 1 Chr 2:51 and 4:4, and there is no person record
@@ -6768,10 +6800,6 @@
     KJV says Gibeah, and 14:2 and 14:16 tag "Gibeah" as gibeah_466, but
     the geography and modern versions (and TIPNR) identify the southern
     crag as Geba (geba_447).
-    Gen 13:18 "the plain of Mamre, which is in Hebron" is locative, and
-    from Gen 23 on Mamre is tagged as the place mamre_762, but Gen 14:13
-    "plain of Mamre the Amorite" and Gen 18:1 "plains of Mamre" are tagged
-    as the person mamre_1923.
     1 Kgs 4:10 "Sochoh, and all the land of Hepher" is in Solomon's
     Arubboth district. Theographic has socoh_1105 (Judah Shephelah, Josh
     15:35, with alias soco_1104) and a separate hill-country socoh_1106
@@ -6779,10 +6807,12 @@
     so this may be a third Socoh with no record of its own.
   proposed: >-
     Decide each identification, then add the chosen place (or person, for
-    Mamre) to the verse arrays and the matching inline link in mdText and
-    richText. Do not invent a new Socoh record without review.
+    a genealogical eponym) to the verse arrays and the matching inline
+    link in mdText and richText. Do not invent a new Socoh record without
+    review.
   evidence: >-
-    Split from DQ-0111 on 28 Nov 2026. Source list:
+    Split from DQ-0111 on 28 Nov 2026. Gen 13:18 Mamre was resolved in
+    DQ-0110 the same day and removed from this leftover. Source list:
     /workspace/tipnr-revised/out/N3_named_places_untagged_clean.csv.
     Context is in current, from the KJV and from existing Theographic
     tags on neighboring verses.
@@ -6793,7 +6823,9 @@
   github: null
   affects: [theographic-web]
   notes: >-
-    Leftover from DQ-0111. Josh 12:16 "the king of Bethel" was on the
+    Leftover from DQ-0111. Gen 13:18 was folded into DQ-0110 (place
+    mamre_762) on 28 Nov 2026; this item stays open for the remaining
+    three mentions. Josh 12:16 "the king of Bethel" was on the
     original list but is already tagged bethel_203 (Bethel of Judah, an
     alias of bethuel_240) and is not included here; if that namesake is
     wrong it belongs with DQ-0110. Effort: Small.

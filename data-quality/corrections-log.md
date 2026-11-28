@@ -8,6 +8,20 @@ Found something that still looks wrong? [Open a data correction issue](https://g
 
 ## November 2026
 
+Fixed in Airtable on November 28, closing DQ-0110. The errors were found by a revised TIPNR place cross-check (23 Nov 2026). Robert authorized the work (t522u). The verse text, people, and places-array changes reach `json/` and `CSV/` in the next export. Gen 13:18 *Mamre*, left untagged as part of DQ-0128, was resolved here and removed from that leftover. No new leftover item was opened.
+
+- **Verses, namesake tags:** 12 records, `places`, `people`, `mdText`, and `richText`. Wrong namesake links were pointed at the correct existing record. Where the inline target changed, both `mdText` and `richText` were updated together (`mdText` keeps punctuation inside the link; `richText` keeps it outside). A person tag was kept only when the verse names the person.
+  - *Jezreel* in 1 Sam 29:1 ("a fountain which is in Jezreel") and 29:11 ("the Philistines went up to Jezreel"), in the Gilboa campaign with Shunem (1 Sam 28:4), now links to the northern city `jezreel_643`, not the Judah town `jezreel_642` of Josh 15:56 and Ahinoam the Jezreelitess.
+  - *Jezreel* in 2 Sam 4:4 ("tidings came of Saul and Jonathan out of Jezreel") now also links to `jezreel_643`, not the stray one-verse record `jezreel_644`.
+  - *Achaia* in Rom 16:5 ("the firstfruits of Achaia") now links to `achaia_16`, not `asia_108`. Theographic follows the KJV; the same phrase in 1 Cor 16:15 was already tagged `achaia_16`.
+  - *Mamre* in Gen 13:18 ("the plain of Mamre, which is in Hebron") and Gen 18:1 ("the plains of Mamre") now links to the place `mamre_762`. Those verses do not name Mamre the Amorite, so the person tag was not applied (and was removed from Gen 18:1).
+  - Gen 14:13 ("the plain of Mamre the Amorite, brother of Eshcol") keeps the person tag and inline on `mamre_1923`, and now also has place `mamre_762` in the places array.
+  - The first *Sychem* in Acts 7:16 ("carried over into Sychem") now links to the place `shechem_1069`. The second ("father of Sychem") still links to the person `shechem_2588`.
+  - *Dan* in Deut 34:1 ("unto Dan") and Amos 8:14 ("Thy god, O Dan") now links to the city `dan_323`, not the patriarch `dan_973`. Amos 8:14 already had the DQ-0111 *Samaria* and *Beer-sheba* tags, which were kept.
+  - Ezek 32:26 already had person links on *Meshech* and *Tubal*. The combined place `meshech-tubal_789` was replaced in the places array with the separate records `meshech_788` and `tubal_1183`, matching Ezek 27:13, 38:2, 38:3, and 39:1. The person inlines were left as they were.
+  - *Aroer* in 1 Chr 5:8 (Reubenite Bela, "dwelt in Aroer, even unto Nebo and Baal-meon") now links to Aroer on the Arnon (`aroer_93`), not Gad's Aroer before Rabbah (`aroer_94`). 2 Sam 24:5 and Isa 17:2 were left unchanged, as originally noted.
+- **Places:** The stray `jezreel_644` record, left with no verses after the 2 Sam 4:4 move and already sharing `jezreel_643`'s OpenBible URI, is now an alias of `jezreel_643`. `meshech-tubal_789` was already an alias of `meshech_788` and now has no verses.
+
 Fixed in Airtable on November 28, closing DQ-0111. The gaps were found by a revised TIPNR place cross-check (23 Nov 2026), kept only where the KJV verse names the place (`N3_named_places_untagged_clean.csv`). Robert authorized the work (t521u). The verse text and places-array changes reach `json/` and `CSV/` in the next export. Four identifications that were not clear were left untagged and logged as DQ-0128.
 
 - **Verses, place tags:** 38 records, `places`, `mdText`, and `richText`. 40 previously untagged KJV place-name mentions now point at an existing place record. Only the new tag and the matching inline link around the existing word were added; nothing else in the verse text was changed. `mdText` keeps punctuation inside the link and `richText` keeps it outside, matching neighboring verses.
