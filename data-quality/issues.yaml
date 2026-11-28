@@ -5512,6 +5512,9 @@
     has shechem_1069, but the first inline still points at the person);
     it was not in this list and was left unchanged. Gen 13:18 was folded
     in from DQ-0128 and removed from that leftover. No new leftover item.
+    Follow-up (DQ-0129, 28 Nov 2026): the zero-verse aliases jezreel_644
+    and meshech-tubal_789 were deleted, and Josh 24:32's first Shechem
+    inline was retargeted to shechem_1069.
     Effort: Small.
 
 - id: DQ-0111
@@ -6829,3 +6832,83 @@
     original list but is already tagged bethel_203 (Bethel of Judah, an
     alias of bethuel_240) and is not included here; if that namesake is
     wrong it belongs with DQ-0110. Effort: Small.
+
+- id: DQ-0129
+  title: "DQ-0110 follow-up: delete zero-verse duplicates jezreel_644 and meshech-tubal_789; retarget first Shechem in Josh 24:32"
+  status: fixed
+  type: duplicate-record
+  severity: low
+  table: places, verses, definitions
+  records:
+    - { id: recbCUdlemxNGIKfQ, key: "jezreel_644 (deleted; was a zero-verse alias of jezreel_643)" }
+    - { id: reczRCunsz83wZ1Q1, key: "jezreel_643 (northern Jezreel; kept; otherNames cleared)" }
+    - { id: recSnkixSwHw1Vdlh, key: "meshech-tubal_789 (deleted; was a zero-verse alias of meshech_788)" }
+    - { id: recYCmiFv6zLQJNak, key: "meshech_788 (Meshech; kept; otherNames cleared)" }
+    - { id: recznhm8EHjK2fRnq, key: "definition slug jezreel_644 (draft; deleted)" }
+    - { id: rec7HmsB5sNFrXiOo, key: "definition slug meshech-tubal_789 (draft; deleted)" }
+    - { id: recLvrzYH4qEM6p3e, key: "Josh.24.32 (first Shechem inline retargeted to shechem_1069)" }
+  field: otherNames / mdText, richText / names and links (geo/bible-places.geojson)
+  current: >-
+    After DQ-0110, jezreel_644 (recbCUdlemxNGIKfQ) and meshech-tubal_789
+    (recSnkixSwHw1Vdlh) were zero-verse aliases of jezreel_643 and
+    meshech_788. Josh 24:32 "buried they in Shechem" still had its first
+    inline pointing at person shechem_2588, while the places array already
+    had shechem_1069; the second "father of Shechem" correctly named the
+    person.
+  proposed: >-
+    Delete the two duplicate place records (DQ-0018: delete, do not
+    archive), after confirming 0 verses, 0 events, and no other incoming
+    links, and after clearing the canonical otherNames pointers. Delete
+    the draft definitions that belong only to those places, as with
+    judean_658. Remove the jezreel_644 GeoJSON feature and the
+    Meshech-Tubal toponym and seeAlso from the Meshech feature. Retarget
+    the first Josh 24:32 Shechem inline in mdText and richText to
+    /place/shechem_1069; leave the second mention and the arrays as they
+    are.
+  evidence: >-
+    Live Airtable after DQ-0110: both aliases had verseCount 0, empty
+    verses and eventsHere, and no people birth/death, events.locations,
+    easton, books.placeWritten, or other places.canonicalPlace / partOf /
+    parts / near / nearby links. The only incoming links were
+    jezreel_643.otherNames and meshech_788.otherNames, plus one draft
+    definition each (recznhm8EHjK2fRnq, rec7HmsB5sNFrXiOo). KJV Josh
+    24:32: "buried they in Shechem, in a parcel of ground which Jacob
+    bought of the sons of Hamor the father of Shechem" — first is the
+    place, second is the person, the same split used on Acts 7:16 in
+    DQ-0110. GeoJSON had a standalone Jezreel feature cited only to
+    jezreel_644 (2 Sam 4:4; OpenBible ac644e9), distinct from Jezreel of
+    Issachar (jezreel_643) and Jezreel of Judah (jezreel_642); and a
+    "Meshech-Tubal" toponym plus seeAlso on the Meshech feature.
+    Authorized t523u.
+  checks: []
+  rule: null
+  found: { date: 2026-11-28, by: "DQ-0110 follow-up (zero-verse aliases and Josh 24:32 first Shechem)", sha: baffb35 }
+  fixed: { date: 2026-11-28, sha: null }
+  github: null
+  affects: [theographic-web, geo]
+  notes: >-
+    Fixed in Airtable and in geo/bible-places.geojson on 28 Nov 2026
+    (America/Chicago). Robert authorized both follow-ups (t523u /
+    pt523u). DQ-0110 was already fixed, so this was logged as a new
+    item rather than reopening it. Full place and definition records
+    were backed up to /workspace/dq0110/deleted_places_backup.json,
+    and Josh 24:32 to /workspace/dq0110/josh2432_backup.csv, then
+    re-read after the writes. otherNames on jezreel_643 and meshech_788
+    were cleared first. The two draft definitions and then the two
+    place records were deleted (DQ-0018 delete-not-archive convention,
+    same as judean_658 in DQ-0126). After the delete, jezreel_643 still
+    has 26 verses (including 1 Sam 29:1, 29:11, and 2 Sam 4:4) and its
+    own definition recjahtktYvYhJ46n; meshech_788 still has 6 verses
+    (including Ezek 32:26) and its own definition recItxq539zHm61bl.
+    In GeoJSON, the standalone Jezreel feature for jezreel_644 was
+    removed (not merged: Issachar Jezreel already has the Theographic
+    jezreel_643 citation and OpenBible ae0bf4a; the deleted feature
+    still cited the old ac644e9 id). The invented combined toponym
+    "Meshech-Tubal" and its Theographic seeAlso were removed from the
+    Meshech feature; "Meshech-Tubal" is not a KJV place-name form
+    (the verse reads "Meshech, Tubal"). Feature count 1031 → 1030.
+    Josh 24:32 first [Shechem] now links to /place/shechem_1069; the
+    second stays /person/shechem_2588; places and people arrays were
+    unchanged. json/ and CSV/ still mention the deleted records until
+    the next Airtable export. Related: DQ-0110, DQ-0018, DQ-0126.
+    Effort: Small.

@@ -63875,86 +63875,6 @@
       ]
     },
     {
-      "@id": "https://bible.helloao.org/api/c/places/jezreel.json",
-      "properties": {
-        "title": "Jezreel",
-        "fclasses": [
-          "P"
-        ]
-      },
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.327953,
-          32.557853
-        ],
-        "certainty": "certain"
-      },
-      "when": {
-        "timespans": [
-          {
-            "start": {
-              "in": "-1047"
-            }
-          }
-        ],
-        "periods": [
-          {
-            "name": "Iron Age IB",
-            "uri": "http://n2t.net/ark:/99152/p0dkm29cb6t"
-          }
-        ],
-        "label": "earliest mention in the biblical narrative (2Sam.4.4), Theographic chronology"
-      },
-      "names": [
-        {
-          "toponym": "Jezreel",
-          "lang": "en",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/jezreel"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/jezreel_644/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac644e9"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1047"
-                },
-                "end": {
-                  "in": "-1047"
-                }
-              }
-            ]
-          }
-        }
-      ],
-      "links": [
-        {
-          "type": "seeAlso",
-          "identifier": "https://www.digitalmanna.org/encyclopedia/places/jezreel"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/jezreel_644/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://www.openbible.info/geo/ancient/ac644e9"
-        }
-      ]
-    },
-    {
       "@id": "https://bible.helloao.org/api/c/places/jezreel-of-issachar.json",
       "properties": {
         "title": "Jezreel (of Issachar)",
@@ -78349,36 +78269,6 @@
           }
         },
         {
-          "toponym": "Meshech-Tubal",
-          "lang": "en",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/meshech-tubal"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/meshech-tubal_789/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a5f9092"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-586"
-                },
-                "end": {
-                  "in": "-586"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Meshek",
           "lang": "en",
           "citations": [
@@ -78417,10 +78307,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/meshech_788/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/meshech-tubal_789/"
         },
         {
           "type": "seeAlso",
