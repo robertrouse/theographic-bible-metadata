@@ -8,6 +8,37 @@ Found something that still looks wrong? [Open a data correction issue](https://g
 
 ## November 2026
 
+Fixed in Airtable on November 28, closing DQ-0111. The gaps were found by a revised TIPNR place cross-check (23 Nov 2026), kept only where the KJV verse names the place (`N3_named_places_untagged_clean.csv`). Robert authorized the work (t521u). The verse text and places-array changes reach `json/` and `CSV/` in the next export. Four identifications that were not clear were left untagged and logged as DQ-0128.
+
+- **Verses, place tags:** 38 records, `places`, `mdText`, and `richText`. 40 previously untagged KJV place-name mentions now point at an existing place record. Only the new tag and the matching inline link around the existing word were added; nothing else in the verse text was changed. `mdText` keeps punctuation inside the link and `richText` keeps it outside, matching neighboring verses.
+  - *Addan* in Ezra 2:59 now links to `addon_25`, the same record already used for *Addon* in the parallel Neh 7:61.
+  - *Armenia* in 2 Kgs 19:37 and Isa 37:38 now links to `ararat_86`.
+  - Both mentions of *Asia* in Acts 20:4 now link to `asia_108`.
+  - *Beer-sheba* and *Samaria* in Amos 8:14 now link to `beersheba_170` and `samaria_1022`. The markdown fields already used the hyphenated spelling *Beer-sheba*.
+  - *Bethlehem* in John 7:42 ("the town of Bethlehem, where David was") now links to `bethlehem_218`.
+  - *Eden* in Gen 4:16 now links to `eden_354`.
+  - *Galilee* in Luke 4:44 and 23:6 now links to `galilee_433`.
+  - *Azzah* in Deut 2:23 now links to `gaza_446`, following the existing *Azzah* tags in 1 Kgs 4:24 and Jer 25:20, not *Ayyah* in Ephraim.
+  - *Gibeah of Benjamin* in 1 Sam 13:16 now links to `gibeah_466`, the same record used for that phrase in 13:15 and 14:16.
+  - *Sodom* and *Gomorrha* in Mark 6:11 now link to `sodom_1107` and `gomorrah_489`.
+  - *Charran* in Acts 7:2 and 7:4 now links to `haran_527`.
+  - *Jahazah* in Josh 13:18 and 21:36 now links to the alias `jahzah_618`, following Jer 48:21, not canonical `jahaz_617`.
+  - Nine verses that name *Jerusalem* (2 Chr 30:26, two mentions; 31:4; 32:2; 32:9, two mentions; 32:10; 32:12; 32:18; Jer 8:5; Luke 24:49) now link to `jerusalem_636`.
+  - *Jezreel* in 2 Kgs 10:1 (Jehu and the rulers of Ahab's Jezreel) now links to `jezreel_643`.
+  - *Kerioth* in Jer 48:41 now links to `kerioth_683`, already used in Jer 48:24 in the same Moab oracle.
+  - *Nazareth* in Mark 14:67 now links to `nazareth_878`.
+  - *Nineve* in Luke 11:32 now links to `nineveh_899`, matching the parallel Matt 12:41.
+  - *Rama* in Matt 2:18 now links to `ramah_972`, already used for the quoted Jer 31:15.
+  - Both mentions of *Shochoh* in 1 Sam 17:1 ("between Shochoh and Azekah") and *Shocho* in 2 Chr 28:18 (Shephelah towns) now link to canonical `socoh_1105`.
+  - *Tahapanes* in Jer 2:16 now links to `tahpanhes_1133`.
+  - *Thimnathah* in Josh 19:43 (Dan's list with Ekron) now links to `timnah_1164`.
+  - *Tophet* in Isa 30:33 now links to the alias `topheth_1176`, following every other Tophet/Topheth tag, not canonical `valley_of_hinnom_1207`.
+  - *Tyrus* in Hos 9:13 now links to `tyre_1184`.
+  - *Zarthan* in 1 Kgs 7:46 now links to `zarethan_1243`, already used for *Zartanah* in 1 Kgs 4:12.
+  - *Zareah* in Neh 11:29 now links to `zorah_1275`, already used for *Zorah* and *Zoreah*.
+
+Josh 12:16 was already tagged *Bethel of Judah* (`bethel_203`) and was left unchanged. Four mentions were not written and are now DQ-0128.
+
 Fixed in the export script and in `json/books.json` on November 28, closing DQ-0012. Airtable was not changed. The live `writers` rollup on 1 and 2 Samuel is already the correct three-element array `["samuel_2469", "gad_1263", "nathan_2153"]`, and that is what `json/books.json` and `CSV/Books.csv` already had from the 19 November export. The comma-joined strings recorded in the ledger (`1Sam` as `["samuel_2469", "samuel_2469, gad_1263, nathan_2153"]`, `2Sam` as `["samuel_2469, gad_1263, nathan_2153"]`) lived only in the deprecated `writersOld (delete)` field, a leftover of rolling up chapter `writer` links directly, which joins a chapter's several writers into one string. The export now omits fields whose names contain `(delete)` from JSON, so those leftover values are no longer published. The script also splits any `writers` element that still contains `", "`, as a defense if the rollup is pointed at the links again.
 
 Fixed in Airtable on November 28, closing DQ-0027. Logged in [#153](https://github.com/robertrouse/theographic-bible-metadata/pull/153) (`f7a88ba`). The broken ids were found by joining inline markdown link targets in verse `mdText` and `richText` to `people.json` `personLookup` and `places.json` `placeLookup` (markdown tag analysis, 7 Nov 2026). Robert authorized fixing Lot's daughters and checking then fixing Timna and Zoar (t519u). The verse text changes reach `json/` and `CSV/` in the next export.
