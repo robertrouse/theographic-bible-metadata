@@ -623,7 +623,7 @@
             "comment": "region",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/achaia.html",
             "dictionaryText": " the name originally of a narrow strip of territory in Greece, on the north-west of the Peloponnesus. Subsequently it was applied by the Romans to the whole Peloponnesus, now called the Morea, and the south of Greece. It was then one of the two provinces (Macedonia being the other) into which they divided the country when it fell under their dominion. It is in this latter enlarged meaning that the name is always used in the New Testament ( Acts 18:12  Acts 18:27  ;  19:21  ;  Romans 15:  :  26 ;  16:5  , etc.). It was at the time when Luke wrote the Acts of the Apostles under the proconsular form of government; hence the appropriate title given to Gallio as the \"deputy,\" i.e., proconsul, of Achaia ( Acts 18:12  ).",
-            "verseCount": 10,
+            "verseCount": 11,
             "placeID": 16,
             "hasBeenHere": "paul_2479, timotheus_2863, silas_2740, apollos_276, aquila_279, priscilla_2370, gallio_1275, crispus_961, sosthenes_2772, justus_1766",
             "verses": [
@@ -636,7 +636,8 @@
                 "rec8e8r76GhrSKyeT",
                 "recJxPMqc9ruiGM5A",
                 "reccvuWzsjzeHvVkM",
-                "rech1N6JsDjfBCcpZ"
+                "rech1N6JsDjfBCcpZ",
+                "recJureQFmNCp5aXY"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/981502",
             "recogitoStatus": "VERIFIED",
@@ -647,7 +648,7 @@
             "eastons": [
                 "recEw2X2p1JRANx0b"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Achaia",
             "esvName": "Achaia",
             "openBibleLat": "38.591577",
@@ -1012,17 +1013,18 @@
             "placeLookup": "addon_25",
             "displayTitle": "Addon",
             "precision": "Unlocated",
-            "verseCount": 1,
+            "verseCount": 2,
             "placeID": 25,
             "verses": [
-                "recbRcEEfjfMY60Wv"
+                "recbRcEEfjfMY60Wv",
+                "recvpfJ7iI3ovU6FM"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "8fd952f4-8594-4931-83df-78043c9ba763",
             "eastons": [
                 "recujwpkGBHDqDEDy"
             ],
-            "modified": "2026-11-14T17:57:51.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Addon",
             "esvName": "Addon",
             "alphaGroup": "A",
@@ -3804,11 +3806,13 @@
             "latitude": "39.70289295",
             "longitude": "44.29818047",
             "comment": "mountains (plural), not necessarily the peak of Ararat.",
-            "verseCount": 2,
+            "verseCount": 4,
             "placeID": 86,
             "verses": [
                 "reclqPJre4y9yjlHk",
-                "rec8NWCudSmtwRVd6"
+                "rec8NWCudSmtwRVd6",
+                "rec6HYQAncgLQF3St",
+                "recPgmZlWJmebbbPN"
             ],
             "recogitoUri": "http://sws.geonames.org/174991",
             "recogitoStatus": "UNVERIFIED",
@@ -3817,7 +3821,7 @@
             "eastons": [
                 "recMFZzWzwFKaiuNF"
             ],
-            "modified": "2026-11-14T17:45:01.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Ararat",
             "esvName": "Ararat",
             "openBibleLat": "39.70289295",
@@ -4149,7 +4153,7 @@
             "featureType": "City",
             "latitude": "31.4710953",
             "longitude": "35.82200332",
-            "verseCount": 9,
+            "verseCount": 10,
             "placeID": 93,
             "verses": [
                 "recLbSAJyNcaBryDG",
@@ -4160,7 +4164,8 @@
                 "recwTuJupURF5Ce4j",
                 "rec80hhcwBxpkChBU",
                 "recCgq4P5FG1yeRJg",
-                "rec89syYKRwIeCQPi"
+                "rec89syYKRwIeCQPi",
+                "recGzPEuXfGcFiFlE"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/28387",
             "recogitoStatus": "VERIFIED",
@@ -4170,7 +4175,7 @@
             "eastons": [
                 "rec4JGrmdL4ORIysM"
             ],
-            "modified": "2026-11-14T17:50:12.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Aroer",
             "esvName": "Aroer",
             "openBibleLat": "31.4710953",
@@ -4205,14 +4210,13 @@
             "latitude": "31.970160",
             "longitude": "35.871319",
             "comment": "Guess (near Rabbah)",
-            "verseCount": 6,
+            "verseCount": 5,
             "placeID": 94,
             "verses": [
                 "recvF4H6uHT4jOhr3",
                 "recPOTNWD8mmttNyQ",
                 "rec1O1KW9oJJanmc7",
                 "recXlvjyZfRS2XzdS",
-                "recGzPEuXfGcFiFlE",
                 "recPxvNd0eGnd9Erv"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
@@ -4221,7 +4225,7 @@
             "eastons": [
                 "recUkCTd0S1WkHe1H"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Aroer",
             "esvName": "Aroer",
             "openBibleLat": "31.970160",
@@ -4909,12 +4913,12 @@
                 "recUYGCWrpCPs3swU",
                 "recGa8LNNjIDFcRMe",
                 "receA9925uSi03unB",
-                "recJureQFmNCp5aXY",
                 "recUUSAEppr765aW0",
                 "recgvAzuLu1Wd4qkX",
                 "reclozmglNouv6ucZ",
                 "reczkrSRLt8qSAS10",
-                "recw6oWHVsFsaFP8L"
+                "recw6oWHVsFsaFP8L",
+                "recnGeWHBsB7nkb5D"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/837",
             "recogitoStatus": "VERIFIED",
@@ -4924,7 +4928,7 @@
             "eastons": [
                 "recp6p2m8VGuFJdJj"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Asia",
             "esvName": "Asia",
             "openBibleLat": "38.460722",
@@ -7932,7 +7936,7 @@
             "featureType": "City",
             "latitude": "31.245164",
             "longitude": "34.840797",
-            "verseCount": 32,
+            "verseCount": 33,
             "placeID": 170,
             "verses": [
                 "recfKtvnh1pMy4i3u",
@@ -7966,7 +7970,8 @@
                 "recVNdLEFtmp1zdDP",
                 "recgfxFvyvq2RKWiI",
                 "recvXO7FzZSNA0h8q",
-                "recTG6GHSUOfRtC8D"
+                "recTG6GHSUOfRtC8D",
+                "recPs5iURWMiCpwFb"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/687846",
             "recogitoStatus": "VERIFIED",
@@ -7976,7 +7981,7 @@
             "eastons": [
                 "recLeLmjTZGx7an23"
             ],
-            "modified": "2026-11-14T17:56:32.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Beersheba",
             "esvName": "Beersheba",
             "openBibleLat": "31.24495217",
@@ -10840,7 +10845,7 @@
             "featureType": "City",
             "latitude": "31.706999",
             "longitude": "35.203153",
-            "verseCount": 32,
+            "verseCount": 33,
             "placeID": 218,
             "peopleBorn": [
                 "recWzeY5izSP83047",
@@ -10880,7 +10885,8 @@
                 "recNqGE1l48tfnZIF",
                 "recw1UuDF8p03UNSO",
                 "recDpwALngocZBWI4",
-                "recRD53QJl7aUt9YD"
+                "recRD53QJl7aUt9YD",
+                "recrZ3Logptrzcets"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/28331",
             "recogitoStatus": "VERIFIED",
@@ -10890,7 +10896,7 @@
             "eastons": [
                 "rectXd7qs0zqKqfm6"
             ],
-            "modified": "2026-11-14T17:44:22.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Bethlehem",
             "esvName": "Bethlehem",
             "openBibleLat": "31.70536129",
@@ -14793,7 +14799,7 @@
             "featureType": "Region",
             "latitude": "33.24865998",
             "longitude": "35.65248345",
-            "verseCount": 20,
+            "verseCount": 22,
             "placeID": 323,
             "verses": [
                 "reczGrjO4LykexDjB",
@@ -14815,7 +14821,9 @@
                 "reclEq3lKBRKZeEUq",
                 "recVNdLEFtmp1zdDP",
                 "rec0Sj0wnDUASt13U",
-                "reckyJVLYdUjwHBeS"
+                "reckyJVLYdUjwHBeS",
+                "rec1mGV0kJpZtaAoc",
+                "recPs5iURWMiCpwFb"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/33287",
             "recogitoStatus": "VERIFIED",
@@ -14825,7 +14833,7 @@
             "eastons": [
                 "recxDlVubG4fKephU"
             ],
-            "modified": "2026-11-14T17:57:12.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Dan",
             "esvName": "Dan",
             "openBibleLat": "33.24865998",
@@ -16338,7 +16346,7 @@
             "featureType": "Region",
             "precision": "Unlocated",
             "comment": "Original location most likely unidentifiable due to the global flood",
-            "verseCount": 15,
+            "verseCount": 16,
             "placeID": 354,
             "peopleBorn": [
                 "reccpdazfRa8RGKt6",
@@ -16366,7 +16374,8 @@
                 "recHK9vjeLTvhQiPu",
                 "rec1xvXfaZmkdzEyX",
                 "recb7dkakH4aVcgXr",
-                "rect2yvhCMiZgtOvg"
+                "rect2yvhCMiZgtOvg",
+                "recRG2qrSAbGEUJS3"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoComments": "I don't think we can identify the location of Eden. It would have been wiped out by the flood.|There is some debate as to where Eden was located. Gen 2:10-14 describes four prominent rivers (including Tigris and Euphrates) that flowed from it. Some would say that the river names were used again so it may not have been in that area today, but its more likely it was than not.",
@@ -16374,7 +16383,7 @@
             "eastons": [
                 "recpdnJlUVc7AFKrV"
             ],
-            "modified": "2026-11-14T17:48:08.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Eden",
             "esvName": "Eden",
             "alphaGroup": "E",
@@ -20622,7 +20631,7 @@
             "comment": "region",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/galilee.html",
             "dictionaryText": " circuit. Solomon rewarded Hiram for certain services rendered him by the gift of an upland plain among the mountains of Naphtali. Hiram was dissatisfied with the gift, and called it \"the land of Cabul\" (q.v.). The Jews called it Galil. It continued long to be occupied by the original inhabitants, and hence came to be called \"Galilee of the Gentiles\" ( Matthew 4:15  ), and also \"Upper Galilee,\" to distinguish it from the extensive addition afterwards made to it toward the south, which was usually called \"Lower Galilee.\" In the time of our Lord, Galilee embraced more than one-third of Western Palestine, extending \"from Dan on the north, at the base of Mount Hermon, to the ridges of Carmel and Gilboa on the south, and from the Jordan valley on the east away across the splendid plains of Jezreel and Acre to the shores of the Mediterranean on the west.\" Palestine was divided into three provinces, Judea, Samaria, and Galilee, which comprehended the whole northern section of the country ( Acts 9:31  ), and was the largest of the three.    It was the scene of some of the most memorable events of Jewish history. Galilee also was the home of our Lord during at least thirty years of his life. The first three Gospels are chiefly taken up with our Lord's public ministry in this province. \"The entire province is encircled with a halo of holy associations connected with the life, works, and teachings of Jesus of Nazareth.\" \"It is noteworthy that of his thirty-two beautiful parables, no less than ninteen were spoken in Galilee. And it is no less remarkable that of his entire thirty-three great miracles, twenty-five were wrought in this province. His first miracle was wrought at the wedding in Cana of Galilee, and his last, after his resurrection, on the shore of Galilee's sea. In Galilee our Lord delivered the Sermon on The Mount, and the discourses on 'The Bread of Life,' on 'Purity,' on 'Forgiveness,' and on 'Humility.' In Galilee he called his first disciples; and there occurred the sublime scene of the Transfiguration\" (Porter's Through Samaria).   When the Sanhedrin were about to proceed with some plan for the condemnation of our Lord ( John 7:45-52  ), Nicodemus interposed in his behalf. (Compare  Deuteronomy 1:16  Deuteronomy 1:17  ;  17:8  .) They replied, \"Art thou also of Galilee?.... Out of Galilee ariseth no prophet.\" This saying of theirs was \"not historically true, for two prophets at least had arisen from Galilee, Jonah of Gath-hepher, and the greatest of all the prophets, Elijah of Thisbe, and perhaps also Nahum and Hosea. Their contempt for Galilee made them lose sight of historical accuracy\" (Alford, Com.).    The Galilean accent differed from that of Jerusalem in being broader and more guttural ( Mark 14:70  ).",
-            "verseCount": 63,
+            "verseCount": 65,
             "placeID": 433,
             "verses": [
                 "recLNKWjStOlse68J",
@@ -20687,7 +20696,9 @@
                 "rec2vQod478e84GvI",
                 "recmb6HVdRGm54Al5",
                 "recW2BYvt3nCuNReI",
-                "recTwLuKwoygAg7nw"
+                "recTwLuKwoygAg7nw",
+                "recwYewrUK7xEcEA6",
+                "recVTjtHdzXEoNby4"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoComments": "Sea is the only available reference. This entyr is for the region near the Sea.",
@@ -20695,7 +20706,7 @@
             "eastons": [
                 "rec83U8zSuj1t0LQE"
             ],
-            "modified": "2026-11-25T03:20:17.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Galilee",
             "esvName": "Galilee",
             "openBibleLat": "32.760000",
@@ -21375,7 +21386,7 @@
             "longitude": "34.451719",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/gaza.html",
             "dictionaryText": " called also Azzah, which is its Hebrew name ( Deuteronomy 2:23  ;  1 Kings 4:24  ;  Jeremiah 25:20  ), strong, a city on the Mediterranean shore, remarkable for its early importance as the chief centre of a great commercial traffic with Egypt. It is one of the oldest cities of the world ( Genesis 10:19  ;  Joshua 15:47  ). Its earliest inhabitants were the Avims, who were conquered and displaced by the Caphtorims ( Deuteronomy 2:23  ;  Joshua 13:2  Joshua 13:3  ), a Philistine tribe. In the division of the land it fell to the lot of Judah ( Joshua 15:47  ;  Judges 1:18  ). It was the southernmost of the five great Philistine cities which gave each a golden emerod as a trespass-offering unto the Lord ( 1 Samuel 6:17  ). Its gates were carried away by Samson ( Judges 16:1-3  ). Here he was afterwards a prisoner, and \"did grind in the prison house.\" Here he also pulled down the temple of Dagon, and slew \"all the lords of the Philistines,\" himself also perishing in the ruin (Judg.  16:21-30  ). The prophets denounce the judgments of God against it ( Jeremiah 25:20  ;  47:5  ;  Amos 1:6  Amos 1:7  ;  Zephaniah 2:4  ). It is referred to in  Acts 8:26  . Philip is here told to take the road from Jerusalem to Gaza (about 6 miles south-west of Jerusalem), \"which is desert\", i.e., the \"desert road,\" probably by Hebron, through the desert hills of Southern Judea. (See SAMSON  .)   It is noticed on monuments as early as B.C. 1600. Its small port is now called el-Mineh.",
-            "verseCount": 19,
+            "verseCount": 20,
             "placeID": 446,
             "hasBeenHere": "philip_2347, candace_916",
             "verses": [
@@ -21397,7 +21408,8 @@
                 "recu9XknkSCn13TPg",
                 "rec17CE5pe3vsH7TU",
                 "recyNU0wIdIrVd9gE",
-                "recyYUNVqifHzitrx"
+                "recyYUNVqifHzitrx",
+                "recjrdaBc359C23V6"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/21672",
             "recogitoStatus": "VERIFIED",
@@ -21407,7 +21419,7 @@
             "eastons": [
                 "recXpKODBKconG1x2"
             ],
-            "modified": "2026-11-14T18:06:40.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Gaza",
             "esvName": "Gaza",
             "openBibleLat": "31.5248177",
@@ -22292,7 +22304,7 @@
             "displayTitle": "Gibeah",
             "latitude": "31.82378102",
             "longitude": "35.23100936",
-            "verseCount": 41,
+            "verseCount": 42,
             "placeID": 466,
             "verses": [
                 "reczJYi6jTXkwwprm",
@@ -22335,14 +22347,15 @@
                 "recA5m8Gcp7G5NtBx",
                 "rec9F0fBqomtwlGGM",
                 "recAZD5OeAqVRbb3K",
-                "recaSf2e8zqP0GJcr"
+                "recaSf2e8zqP0GJcr",
+                "recwHWPQFICRbP5iW"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "96686fed-c7e5-494d-abcc-98f99d86ab29",
             "eastons": [
                 "recCcNooJeNyVe6MO"
             ],
-            "modified": "2026-11-14T17:44:22.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Gibeah",
             "esvName": "Gibeah",
             "openBibleLat": "31.82378102",
@@ -23389,7 +23402,7 @@
             "featureType": "City",
             "latitude": "31.208490",
             "longitude": "35.449223",
-            "verseCount": 23,
+            "verseCount": 24,
             "placeID": 489,
             "verses": [
                 "rec0uqY3XTa0M5Ff0",
@@ -23414,14 +23427,15 @@
                 "reccp3xxe79F30s0z",
                 "rec6Xxo8nzXOHrF9q",
                 "recp7GQglb4gMTXjz",
-                "recZZDSe1uPYpEzQR"
+                "recZZDSe1uPYpEzQR",
+                "recmGTzRfOSruYt4s"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "ef30eefb-4427-48f9-9f8c-5d57046213a5",
             "eastons": [
                 "recdp8t6Ud4datzYL"
             ],
-            "modified": "2026-11-25T03:20:34.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Gomorrah",
             "esvName": "Gomorrah",
             "openBibleLat": "31.208490",
@@ -24862,7 +24876,7 @@
             "featureType": "City",
             "latitude": "36.863594",
             "longitude": "39.03075",
-            "verseCount": 10,
+            "verseCount": 12,
             "placeID": 527,
             "peopleDied": [
                 "recXBYSWubfkpqNQm"
@@ -24878,7 +24892,9 @@
                 "recsbs1cuZQPBXmFX",
                 "recTYkxTbaa8phqlh",
                 "reckizLm7mFl5vkVo",
-                "recZ8WwXjHCvziWmN"
+                "recZ8WwXjHCvziWmN",
+                "rech9JoYI4KHU7c39",
+                "recBWRtrRxNDvEA2T"
             ],
             "recogitoUri": "http://sws.geonames.org/312531",
             "recogitoStatus": "VERIFIED",
@@ -24887,7 +24903,7 @@
             "eastons": [
                 "recIw5RJ9r0CmWZna"
             ],
-            "modified": "2026-11-14T17:57:51.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Haran",
             "esvName": "Haran",
             "openBibleLat": "36.86386408",
@@ -28747,15 +28763,17 @@
             "displayTitle": "Jahzah",
             "latitude": "31.588347",
             "longitude": "35.907928",
-            "verseCount": 2,
+            "verseCount": 4,
             "placeID": 618,
             "verses": [
                 "recBeaVBmfy1vZWf1",
-                "recjKylBicJnJaevH"
+                "recjKylBicJnJaevH",
+                "rec5YIFTuyU4icuBl",
+                "recDYsCfUcDFFhpEP"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "d127faa4-bced-4161-8a29-b6054be375f9",
-            "modified": "2026-11-26T03:29:25.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Jahzah",
             "esvName": "Jahzah",
             "openBibleLat": "31.588347",
@@ -29562,7 +29580,7 @@
             "longitude": "35.234978",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/jerusalem.html",
             "dictionaryText": " called also Salem, Ariel, Jebus, the \"city of God,\" the \"holy city;\" by the modern Arabs el-Khuds, meaning \"the holy;\" once \"the city of Judah\" ( 2 Chronicles 25:28  ). This name is in the original in the dual form, and means \"possession of peace,\" or \"foundation of peace.\" The dual form probably refers to the two mountains on which it was built, viz., Zion and Moriah; or, as some suppose, to the two parts of the city, the \"upper\" and the \"lower city.\" Jerusalem is a \"mountain city enthroned on a mountain fastness\" (Compare  Psalms 68:15  Psalms 68:16  ;  87:1  ;  125:2  ;  Psalms 76:1  Psalms 76:2  ;  122:3  ). It stands on the edge of one of the highest table-lands in Palestine, and is surrounded on the south-eastern, the southern, and the western sides by deep and precipitous ravines.    It is first mentioned in Scripture under the name Salem ( Genesis 14:18  ; Compare  Psalms 76:2  ). When first mentioned under the name Jerusalem, Adonizedek was its king ( Joshua 10:1  ). It is afterwards named among the cities of Benjamin ( Judges 19:10  ;  1 Chronicles 11:4  ); but in the time of David it was divided between Benjamin and Judah. After the death of Joshua the city was taken and set on fire by the men of Judah ( Judges 1:1-8  ); but the Jebusites were not wholly driven out of it. The city is not again mentioned till we are told that David brought the head of Goliath thither ( 1 Samuel 17:54  ). David afterwards led his forces against the Jebusites still residing within its walls, and drove them out, fixing his own dwelling on Zion, which he called \"the city of David\" ( 2 Samuel 5:5-9  ;  1 Chronicles 11:4-8  ). Here he built an altar to the Lord on the threshing-floor of Araunah the Jebusite ( 2 Samuel 24:15-25  ), and thither he brought up the ark of the covenant and placed it in the new tabernacle which he had prepared for it. Jerusalem now became the capital of the kingdom.    After the death of David, Solomon built the temple, a house for the name of the Lord, on Mount Moriah (B.C. 1010). He also greatly strengthened and adorned the city, and it became the great centre of all the civil and religious affairs of the nation ( Deuteronomy 12:5  ; comp  12:14  ;  14:23  ;  16:11-16  ;  Psalms 122  ).    After the disruption of the kingdom on the accession to the throne of Rehoboam, the son of Solomon, Jerusalem became the capital of the kingdom of the two tribes. It was subsequently often taken and retaken by the Egyptians, the Assyrians, and by the kings of Israel ( 2 Kings 14:13  2 Kings 14:14  ;  2 Kings 18:15  2 Kings 18:16  ;  23:33-35  ;  24:14  ;  2  Chr  12:9  ;   26:9  ;   2 Kings 27:3   2 Kings 27:4  ;   29:3  ;   32:30  ;   33:11  ), till finally, for the abounding iniquities of the nation, after a siege of three years, it was taken and utterly destroyed, its walls razed to the ground, and its temple and palaces consumed by fire, by Nebuchadnezzar, the king of Babylon ( 2 Kings 25  ;  2  Chr.   36  ;  Jeremiah 39  ), B.C. 588. The desolation of the city and the land was completed by the retreat of the principal Jews into Egypt (  Jeremiah 4044  -44), and by the final carrying captive into Babylon of all that still remained in the land ( 52:3  ), so that it was left without an inhabitant (B.C. 582). Compare the predictions,  Deuteronomy 28  ;  Leviticus 26:14-39  .    But the streets and walls of Jerusalem were again to be built, in troublous times ( Daniel 9:16  Daniel 9:19  Daniel 9:25  ), after a captivity of seventy years. This restoration was begun B.C. 536, \"in the first year of Cyrus\" ( Ezra 1:2  Ezra 1:3  Ezra 1:5-11  ). The Books of Ezra and Nehemiah contain the history of the re-building of the city and temple, and the restoration of the kingdom of the Jews, consisting of a portion of all the tribes. The kingdom thus constituted was for two centuries under the dominion of Persia, till B.C. 331; and thereafter, for about a century and a half, under the rulers of the Greek empire in Asia, till B.C. 167. For a century the Jews maintained their independence under native rulers, the Asmonean princes. At the close of this period they fell under the rule of Herod and of members of his family, but practically under Rome, till the time of the destruction of Jerusalem, A.D. 70. The city was then laid in ruins.    The modern Jerusalem by-and-by began to be built over the immense beds of rubbish resulting from the overthrow of the ancient city; and whilst it occupies certainly the same site, there are no evidences that even the lines of its streets are now what they were in the ancient city. Till A.D. 131 the Jews who still lingered about Jerusalem quietly submitted to the Roman sway. But in that year the emperor (Hadrian), in order to hold them in subjection, rebuilt and fortified the city. The Jews, however, took possession of it, having risen under the leadership of one Bar-Chohaba (i.e., \"the son of the star\") in revolt against the Romans. Some four years afterwards (A.D. 135), however, they were driven out of it with great slaughter, and the city was again destroyed; and over its ruins was built a Roman city called Aelia Capitolina, a name which it retained till it fell under the dominion of the Mohammedans, when it was called el-Khuds, i.e., \"the holy.\"    In A.D. 326 Helena, mother of the emperor Constantine, made a pilgrimage to Jerusalem with the view of discovering the places mentioned in the life of our Lord. She caused a church to be built on what was then supposed to be the place of the nativity at Bethlehem. Constantine, animated by her example, searched for the holy sepulchre, and built over the supposed site a magnificent church, which was completed and dedicated A.D. 335. He relaxed the laws against the Jews till this time in force, and permitted them once a year to visit the city and wail over the desolation of \"the holy and beautiful house.\"    In A.D. 614 the Persians, after defeating the Roman forces of the emperor Heraclius, took Jerusalem by storm, and retained it till A.D. 637, when it was taken by the Arabians under the Khalif Omar. It remained in their possession till it passed, in A.D. 960, under the dominion of the Fatimite khalifs of Egypt, and in A.D. 1073 under the Turcomans. In A.D. 1099 the crusader Godfrey of Bouillon took the city from the Moslems with great slaughter, and was elected king of Jerusalem. He converted the Mosque of Omar into a Christian cathedral. During the eighty-eight years which followed, many churches and convents were erected in the holy city. The Church of the Holy Sepulchre was rebuilt during this period, and it alone remains to this day. In A.D. 1187 the sultan Saladin wrested the city from the Christians. From that time to the present day, with few intervals, Jerusalem has remained in the hands of the Moslems. It has, however, during that period been again and again taken and retaken, demolished in great part and rebuilt, no city in the world having passed through so many vicissitudes.    In the year 1850 the Greek and Latin monks residing in Jerusalem had a fierce dispute about the guardianship of what are called the \"holy places.\" In this dispute the emperor Nicholas of Russia sided with the Greeks, and Louis Napoleon, the emperor of the French, with the Latins. This led the Turkish authorities to settle the question in a way unsatisfactory to Russia. Out of this there sprang the Crimean War, which was protracted and sanguinary, but which had important consequences in the way of breaking down the barriers of Turkish exclusiveness.    Modern Jerusalem \"lies near the summit of a broad mountain-ridge, which extends without interruption from the plain of Esdraelon to a line drawn between the southern end of the Dead Sea and the southeastern corner of the Mediterranean.\" This high, uneven table-land is everywhere from 20 to 25 geographical miles in breadth. It was anciently known as the mountains of Ephraim and Judah.    \"Jerusalem is a city of contrasts, and differs widely from Damascus, not merely because it is a stone town in mountains, whilst the latter is a mud city in a plain, but because while in Damascus Moslem religion and Oriental custom are unmixed with any foreign element, in Jerusalem every form of religion, every nationality of East and West, is represented at one time.\"   Jerusalem is first mentioned under that name in the Book of Joshua, and the Tell-el-Amarna collection of tablets includes six letters from its Amorite king to Egypt, recording the attack of the Abiri about B.C. 1480. The name is there spelt Uru-Salim (\"city of peace\"). Another monumental record in which the Holy City is named is that of Sennacherib's attack in B.C. 702. The \"camp of the Assyrians\" was still shown about A.D. 70, on the flat ground to the north-west, included in the new quarter of the city.    The city of David included both the upper city and Millo, and was surrounded by a wall built by David and Solomon, who appear to have restored the original Jebusite fortifications. The name Zion (or Sion) appears to have been, like Ariel (\"the hearth of God\"), a poetical term for Jerusalem, but in the Greek age was more specially used of the Temple hill. The priests' quarter grew up on Ophel, south of the Temple, where also was Solomon's Palace outside the original city of David. The walls of the city were extended by Jotham and Manasseh to include this suburb and the Temple ( 2 Chronicles 27:3  ;  33:14  ).    Jerusalem is now a town of some 50,000 inhabitants, with ancient mediaeval walls, partly on the old lines, but extending less far to the south. The traditional sites, as a rule, were first shown in the 4th and later centuries A.D., and have no authority. The results of excavation have, however, settled most of the disputed questions, the limits of the Temple area, and the course of the old walls having been traced. ",
-            "verseCount": 754,
+            "verseCount": 763,
             "placeID": 636,
             "peopleBorn": [
                 "recEg9i0J2MgmkZr8",
@@ -30398,7 +30416,16 @@
                 "receue01QMfzgM01E",
                 "rec2bAL4oCMAvUTb4",
                 "recm6X4ZaWQJwY8re",
-                "recMbSXmnOw1ZxfU5"
+                "recMbSXmnOw1ZxfU5",
+                "reclrpZdaUkPAxx2m",
+                "recLjnVp9fcn0kH4T",
+                "recNGnU7U8n4Pbz08",
+                "reczHM59XWLpIEUT1",
+                "rec4uyT9HH3PADaVP",
+                "recHqUU7kBjso1IGC",
+                "recA6xDL89x5UzAkZ",
+                "recitzaJw1G8lCM3H",
+                "recvzioQaUo5RZqqO"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/15896",
             "recogitoStatus": "VERIFIED",
@@ -30408,7 +30435,7 @@
             "eastons": [
                 "recFoDoSDqAKkMCtw"
             ],
-            "modified": "2026-11-16T21:55:48.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Jerusalem",
             "esvName": "Jerusalem",
             "openBibleLat": "31.777444",
@@ -30809,14 +30836,12 @@
             "precision": "Rough",
             "latitude": "31.447778",
             "longitude": "35.090000",
-            "verseCount": 8,
+            "verseCount": 6,
             "placeID": 642,
             "verses": [
                 "recZVpFDHTbhkodZc",
                 "recYYb7J67C6Xeus9",
                 "rec0QKdTxCyVm4eAT",
-                "recVe4AjwdbTK6koK",
-                "recJSOzOAgymzfhjm",
                 "recre86imZCgqsOsA",
                 "rec5p9F5X0v8AotFy",
                 "recn9jxCxNvJe7TXz"
@@ -30830,7 +30855,7 @@
             "eastons": [
                 "recXAVoZwBAsJMRlu"
             ],
-            "modified": "2026-11-25T03:20:34.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Jezreel",
             "esvName": "Jezreel",
             "openBibleLat": "31.447778",
@@ -30862,7 +30887,7 @@
             "displayTitle": "Jezreel",
             "latitude": "32.558928",
             "longitude": "35.332945",
-            "verseCount": 22,
+            "verseCount": 26,
             "placeID": 643,
             "verses": [
                 "recWZGkOHlq15C2PD",
@@ -30886,7 +30911,11 @@
                 "recU4P5SfBO686Bpt",
                 "recVwcdjad7NMVjNe",
                 "recLIUvtNr11q4mZT",
-                "recG29HZlr9kUGSgn"
+                "recG29HZlr9kUGSgn",
+                "recaFVPAEw83g70aK",
+                "recVe4AjwdbTK6koK",
+                "recJSOzOAgymzfhjm",
+                "rec4n675xrRDIlg2M"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/678378",
             "recogitoStatus": "VERIFIED",
@@ -30897,7 +30926,7 @@
             "eastons": [
                 "rec4uCUbiOmjSnDJC"
             ],
-            "modified": "2026-11-14T17:57:51.000Z",
+            "modified": "2026-11-28T20:26:10.000Z",
             "kjvName": "Jezreel",
             "esvName": "Jezreel",
             "openBibleLat": "32.55596314",
@@ -30925,43 +30954,6 @@
             "openBibleUri": "https://www.openbible.info/geo/ancient/ae0bf4a",
             "sourceLat": "32.558928",
             "sourceLon": "35.332945"
-        }
-    },
-    {
-        "id": "recbCUdlemxNGIKfQ",
-        "createdTime": "2017-09-19T23:40:41.000Z",
-        "fields": {
-            "placeLookup": "jezreel_644",
-            "displayTitle": "Jezreel",
-            "precision": "Rough",
-            "latitude": "32.557853",
-            "longitude": "35.327953",
-            "verseCount": 1,
-            "placeID": 644,
-            "verses": [
-                "rec4n675xrRDIlg2M"
-            ],
-            "recogitoUri": "http://pleiades.stoa.org/places/678378",
-            "recogitoStatus": "UNVERIFIED",
-            "recogitoType": "amphitheatre,theatre,settlement",
-            "recogitoLabel": "Scythopolis/Nysa|Baithsan/Scythopolis/Nysa, Beit She'an",
-            "recogitoUID": "eb0601db-5aa9-43b7-9c19-7154905680cf",
-            "modified": "2026-11-24T21:26:35.000Z",
-            "kjvName": "Jezreel",
-            "esvName": "Jezreel",
-            "openBibleLat": "32.557853",
-            "openBibleLong": "35.327953",
-            "recogitoLat": "32.502074",
-            "recogitoLon": "35.50196",
-            "alphaGroup": "J",
-            "slug": "jezreel_644",
-            "ambiguous": true,
-            "definitions": [
-                "recznhm8EHjK2fRnq"
-            ],
-            "openBibleUri": "https://www.openbible.info/geo/ancient/ae0bf4a",
-            "sourceLat": "32.557853",
-            "sourceLon": "35.327953"
         }
     },
     {
@@ -33050,18 +33042,19 @@
             "featureType": "City",
             "latitude": "31.540556",
             "longitude": "35.686111",
-            "verseCount": 2,
+            "verseCount": 3,
             "placeID": 683,
             "verses": [
                 "recBRlvTAe2VzUQnp",
-                "recGu3z42cyiF4CBJ"
+                "recGu3z42cyiF4CBJ",
+                "rec39m4K0V7wpvAhU"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "c569d64a-765e-41fb-8547-5d34d61d3563",
             "eastons": [
                 "recQsNSOKAPjezWrN"
             ],
-            "modified": "2026-11-24T21:26:35.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Kerioth",
             "esvName": "Kerioth",
             "openBibleLat": "31.540556",
@@ -36361,7 +36354,7 @@
             "displayTitle": "Mamre",
             "latitude": "31.556536",
             "longitude": "35.105336",
-            "verseCount": 6,
+            "verseCount": 9,
             "placeID": 762,
             "peopleDied": [
                 "recqIoG1fkaNWJ1y0"
@@ -36372,14 +36365,17 @@
                 "rec4UNf1YyzBuC4Z0",
                 "recJxTWLBjFxqFULi",
                 "rec7PhLlznC2mFaoK",
-                "rec0dbGy8lDPHAeuF"
+                "rec0dbGy8lDPHAeuF",
+                "recV7kxkfxB6dFB2f",
+                "receHo7jWypCwCweE",
+                "recnwtoQVgmyzMCfa"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "f75a284e-42f1-4571-a43c-eb77e5f92371",
             "eastons": [
                 "recOx15mPVlu9SCCB"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Mamre",
             "esvName": "Mamre",
             "openBibleLat": "31.556536",
@@ -37558,21 +37554,22 @@
             "precision": "Related-Surrounding",
             "latitude": "39.655",
             "longitude": "31.994167",
-            "verseCount": 5,
+            "verseCount": 6,
             "placeID": 788,
             "verses": [
                 "recOq1hWCVTcyGL8Y",
                 "recemf35Y1LjpmyRm",
                 "rec12RovwvAhyrIU9",
                 "recld31Fhl7AkN8pZ",
-                "recXmvqutnyNBmBCG"
+                "recXmvqutnyNBmBCG",
+                "reci0FnmbnpprHc9T"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "531b855d-1565-4abf-b0c3-a2f81a80bffc",
             "eastons": [
                 "recKYFCByiZXl1qwf"
             ],
-            "modified": "2026-11-24T20:54:35.000Z",
+            "modified": "2026-11-28T20:26:10.000Z",
             "kjvName": "Meshech",
             "esvName": "Meshech",
             "openBibleLat": "39.655",
@@ -37582,51 +37579,12 @@
             "dictText": [
                 "Drawing out, the sixth son of Japheth ([Gen. 10:2](/gen#Gen.10.2)), the founder of a tribe ([1 Chr. 1:5](/1chr#1Chr.1.5); [Ezek. 27:13](/ezek#Ezek.27.13); [38:2](/ezek#Ezek.38.2), [3](/ezek#Ezek.38.3)). They were in all probability the Moschi, a people inhabiting the Moschian Mountains, between the Black and the Caspian Seas. In [Ps. 120:5](/ps#Ps.120.5) the name occurs as simply a synonym for foreigners or barbarians. \u201cDuring the ascendency of the Babylonians and Persians in Western Asia, the Moschi were subdued; but it seems probable that a large number of them crossed the Caucasus range and spread over the northern steppes, mingling with the Scythians. There they became known as Muscovs, and gave that name to the Russian nation and its ancient capital by which they are still generally known throughout the East\u201d"
             ],
-            "otherNames": [
-                "recSnkixSwHw1Vdlh"
-            ],
             "definitions": [
                 "recItxq539zHm61bl"
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/a5f9092",
             "sourceLat": "39.655",
             "sourceLon": "31.994167"
-        }
-    },
-    {
-        "id": "recSnkixSwHw1Vdlh",
-        "createdTime": "2017-09-19T23:40:41.000Z",
-        "fields": {
-            "placeLookup": "meshech-tubal_789",
-            "displayTitle": "Meshech-Tubal",
-            "precision": "Related-Surrounding",
-            "latitude": "39.655",
-            "longitude": "31.994167",
-            "verseCount": 1,
-            "placeID": 789,
-            "verses": [
-                "reci0FnmbnpprHc9T"
-            ],
-            "recogitoStatus": "UNVERIFIED",
-            "recogitoUID": "f0363d22-2ddf-43ee-8f90-189360e6a428",
-            "modified": "2026-11-26T03:29:25.000Z",
-            "kjvName": "Meshech-Tubal",
-            "esvName": "Meshech-Tubal",
-            "openBibleLat": "39.655",
-            "openBibleLong": "31.994167",
-            "alphaGroup": "M",
-            "slug": "meshech-tubal_789",
-            "canonicalPlace": [
-                "recYCmiFv6zLQJNak"
-            ],
-            "definitions": [
-                "rec7HmsB5sNFrXiOo"
-            ],
-            "openBibleUri": "https://www.openbible.info/geo/ancient/a5f9092",
-            "sourceLat": "39.655",
-            "sourceLon": "31.994167",
-            "canonicalLat": "39.655",
-            "canonicalLon": "31.994167"
         }
     },
     {
@@ -41623,7 +41581,7 @@
             "longitude": "35.300148",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/nazareth.html",
             "dictionaryText": " separated, generally supposed to be the Greek form of the Hebrew <i> netser</i> , a \"shoot\" or \"sprout.\" Some, however, think that the name of the city must be connected with the name of the hill behind it, from which one of the finest prospects in Palestine is obtained, and accordingly they derive it from the Hebrew <i> notserah</i> , i.e., one guarding or watching, thus designating the hill which overlooks and thus guards an extensive region.   This city is not mentioned in the Old Testament. It was the home of Joseph and Mary ( Luke 2:39  ), and here the angel announced to the Virgin the birth of the Messiah ( 1:26-28  ). Here Jesus grew up from his infancy to manhood ( 4:16  ); and here he began his public ministry in the synagogue ( Matthew 13:54  ), at which the people were so offended that they sought to cast him down from the precipice whereon their city was built ( Luke 4:29  ). Twice they expelled him from their borders ( 4:16-29  ;  Matthew 13:54-58  ); and he finally retired from the city, where he did not many mighty works because of their unbelief ( Matthew 13:58  ), and took up his residence in Capernaum.    Nazareth is situated among the southern ridges of Lebanon, on the steep slope of a hill, about 14 miles from the Sea of Galilee and about 6 west from Mount Tabor. It is identified with the modern village en-Nazirah, of six or ten thousand inhabitants. It lies \"as in a hollow cup\" lower down upon the hill than the ancient city. The main road for traffic between Egypt and the interior of Asia passed by Nazareth near the foot of Tabor, and thence northward to Damascus.    It is supposed from the words of Nathanael in  John 1:46   that the city of Nazareth was held in great disrepute, either because, it is said, the people of Galilee were a rude and less cultivated class, and were largely influenced by the Gentiles who mingled with them, or because of their lower type of moral and religious character. But there seems to be no sufficient reason for these suppositions. The Jews believed that, according to  Micah 5:2  , the birth of the Messiah would take place at Bethlehem, and nowhere else. Nathanael held the same opinion as his countrymen, and believed that the great \"good\" which they were all expecting could not come from Nazareth. This is probably what Nathanael meant. Moreover, there does not seem to be any evidence that the inhabitants of Galilee were in any respect inferior, or that a Galilean was held in contempt, in the time of our Lord. (See Dr. Merrill's Galilee in the Time of Christ.)    The population of this city (now about 10,000) in the time of Christ probably amounted to 15,000 or 20,000 souls.    \"The so-called 'Holy House' is a cave under the Latin church, which appears to have been originally a tank. The 'brow of the hill', site of the attempted precipitation, is probably the northern cliff: the traditional site has been shown since the middle ages at some distance to the south. None of the traditional sites are traceable very early, and they have no authority. The name Nazareth perhaps means 'a watch tower' (now en-Nasrah), but is connected in the New Testament with Netzer, 'a branch' ( Isaiah 4:2  ;  Jeremiah 23:5  ;  Zechariah 3:8  ;  6:12  ;  Matthew 2:23  ), Nazarene being quite a different word from Nazarite.\"",
-            "verseCount": 28,
+            "verseCount": 29,
             "placeID": 878,
             "verses": [
                 "recCewA8ByPj2pq2X",
@@ -41653,7 +41611,8 @@
                 "recTy7kkr7gGm07jE",
                 "recI4yuXLnsWPndfJ",
                 "recgd060b8gwf9TPR",
-                "recrxMSqVz4Qjg05u"
+                "recrxMSqVz4Qjg05u",
+                "recBnGrfekopTD7N8"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/22899",
             "recogitoStatus": "VERIFIED",
@@ -41663,7 +41622,7 @@
             "eastons": [
                 "recIblkI6GS90sPa8"
             ],
-            "modified": "2026-11-14T17:54:35.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Nazareth",
             "esvName": "Nazareth",
             "openBibleLat": "32.70674542",
@@ -42598,7 +42557,7 @@
             "latitude": "36.360762",
             "longitude": "43.159937",
             "comment": "Nineveh in KML",
-            "verseCount": 18,
+            "verseCount": 19,
             "placeID": 899,
             "hasBeenHere": "asshur_349",
             "verses": [
@@ -42619,7 +42578,8 @@
                 "recSsz7qqu3zQUXjO",
                 "recX8JrMHxtAaRWTz",
                 "recRQVcaEAnUPfSuW",
-                "recRhRHZg2hIeWjhR"
+                "recRhRHZg2hIeWjhR",
+                "recBXneL1HpCyYuw4"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/874621",
             "recogitoStatus": "VERIFIED",
@@ -42629,7 +42589,7 @@
             "eastons": [
                 "recdz09xGZFllAjk5"
             ],
-            "modified": "2026-11-14T17:43:08.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Nineveh",
             "esvName": "Nineveh",
             "openBibleLat": "36.35941",
@@ -46163,7 +46123,7 @@
             "featureType": "City",
             "latitude": "31.854340",
             "longitude": "35.231610",
-            "verseCount": 17,
+            "verseCount": 18,
             "placeID": 972,
             "verses": [
                 "recOzVSuMmaENBu0R",
@@ -46182,7 +46142,8 @@
                 "recA5m8Gcp7G5NtBx",
                 "recTg8oVXFEABo2Fs",
                 "recFlRyzKOXO3OwMh",
-                "rec9F0fBqomtwlGGM"
+                "rec9F0fBqomtwlGGM",
+                "recMkmxvL38RFJKKw"
             ],
             "recogitoUri": "http://sws.geonames.org/282239",
             "recogitoStatus": "VERIFIED",
@@ -46191,7 +46152,7 @@
             "eastons": [
                 "recGifUWYZSboqmdc"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Ramah",
             "esvName": "Ramah",
             "openBibleLat": "31.854340",
@@ -48730,7 +48691,7 @@
             "comment": "Acts 8:5 \"city\" of Samaria",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/samaria.html",
             "dictionaryText": " a watch-mountain or a watch-tower. In the heart of the mountains of Israel, a few miles north-west of Shechem, stands the \"hill of Shomeron,\" a solitary mountain, a great \"mamelon.\" It is an oblong hill, with steep but not inaccessible sides, and a long flat top. Omri, the king of Israel, purchased this hill from Shemer its owner for two talents of silver, and built on its broad summit the city to which he gave the name of \"Shomeron\", i.e., Samaria, as the new capital of his kingdom instead of Tirzah ( 1 Kings 16:24  ). As such it possessed many advantages. Here Omri resided during the last six years of his reign. As the result of an unsuccessful war with Syria, he appears to have been obliged to grant to the Syrians the right to \"make streets in Samaria\", i.e., probably permission to the Syrian merchants to carry on their trade in the Israelite capital. This would imply the existence of a considerable Syrian population. \"It was the only great city of Palestine created by the sovereign. All the others had been already consecrated by patriarchal tradition or previous possession. But Samaria was the choice of Omri alone. He, indeed, gave to the city which he had built the name of its former owner, but its especial connection with himself as its founder is proved by the designation which it seems Samaria bears in Assyrian inscriptions, Beth-khumri ('the house or palace of Omri').\", Stanley.    Samaria was frequently besieged. In the days of Ahab, Benhadad II. came up against it with thirty-two vassal kings, but was defeated with a great slaughter ( 1 Kings 20:1-21  ). A second time, next year, he assailed it; but was again utterly routed, and was compelled to surrender to Ahab ( 20:28-34  ), whose army, as compared with that of Benhadad, was no more than \"two little flocks of kids.\"    In the days of Jehoram this Benhadad again laid siege to Samaria, during which the city was reduced to the direst extremities. But just when success seemed to be within their reach, they suddenly broke up the seige, alarmed by a mysterious noise of chariots and horses and a great army, and fled, leaving their camp with all its contents behind them. The famishing inhabitants of the city were soon relieved with the abundance of the spoil of the Syrian camp; and it came to pass, according to the word of Elisha, that \"a measure of fine flour was sold for a shekel, and two measures of barely for a shekel, in the gates of Samaria\" ( 2 Kings 7:1-20  ).    Shalmaneser invaded Israel in the days of Hoshea, and reduced it to vassalage. He laid siege to Samaria (B.C. 723), which held out for three years, and was at length captured by Sargon, who completed the conquest Shalmaneser had begun ( 2 Kings 18:9-12  ;  17:3  ), and removed vast numbers of the tribes into captivity. (See SARGON  .)   This city, after passing through various vicissitudes, was given by the emperor Augustus to Herod the Great, who rebuilt it, and called it Sebaste (Gr. form of Augustus) in honour of the emperor. In the New Testament the only mention of it is in  Acts 8:5-14  , where it is recorded that Philip went down to the city of Samaria and preached there.    It is now represented by the hamlet of Sebustieh, containing about three hundred inhabitants. The ruins of the ancient town are all scattered over the hill, down the sides of which they have rolled. The shafts of about one hundred of what must have been grand Corinthian columns are still standing, and attract much attention, although nothing definite is known regarding them. (Compare  Micah 1:6  .)    In the time of Christ, Western Palestine was divided into three provinces, Judea, Samaria, and Galilee. Samaria occupied the centre of Palestine ( John 4:4  ). It is called in the Talmud the \"land of the Cuthim,\" and is not regarded as a part of the Holy Land at all.    It may be noticed that the distance between Samaria and Jerusalem, the respective capitals of the two kingdoms, is only 35 miles in a direct line.",
-            "verseCount": 114,
+            "verseCount": 115,
             "placeID": 1022,
             "hasBeenHere": "peter_2745, john_1677, philip_2347, simon_2752",
             "verses": [
@@ -48847,7 +48808,8 @@
                 "recMTYGvK77bQvISv",
                 "recmb6HVdRGm54Al5",
                 "recbwCWEyNhIfenQK",
-                "rec6pzuH6mFWWD59J"
+                "rec6pzuH6mFWWD59J",
+                "recPs5iURWMiCpwFb"
             ],
             "recogitoUri": "http://pleiades.stoa.org/places/678369",
             "recogitoStatus": "VERIFIED",
@@ -48857,7 +48819,7 @@
             "eastons": [
                 "recAcJM6ieEAi4YsQ"
             ],
-            "modified": "2026-11-14T17:45:36.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Samaria",
             "esvName": "Samaria",
             "openBibleLat": "32.280231",
@@ -50845,7 +50807,7 @@
             "featureType": "City",
             "latitude": "32.213528",
             "longitude": "35.282111",
-            "verseCount": 40,
+            "verseCount": 41,
             "placeID": 1069,
             "verses": [
                 "rec6vFAsuvlVQxP6u",
@@ -50887,7 +50849,8 @@
                 "recqG4LMl50GTkwrw",
                 "recaAgMfzFTXTNisT",
                 "recKzNHbyvIGmymCI",
-                "recbYTd4ZlfAheO8f"
+                "recbYTd4ZlfAheO8f",
+                "recWIy6K2CPyvR0lA"
             ],
             "recogitoUri": "http://sws.geonames.org/282615",
             "recogitoStatus": "VERIFIED",
@@ -50896,7 +50859,7 @@
             "eastons": [
                 "recLrEOyGPYK5n7fi"
             ],
-            "modified": "2026-11-14T17:50:12.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Shechem",
             "esvName": "Shechem",
             "openBibleLat": "32.21369123",
@@ -52658,14 +52621,16 @@
             "displayTitle": "Socoh",
             "latitude": "31.682491",
             "longitude": "34.973815",
-            "verseCount": 1,
+            "verseCount": 3,
             "placeID": 1105,
             "verses": [
-                "recSrBbiIk9qTMujZ"
+                "recSrBbiIk9qTMujZ",
+                "recpUFtPJpeGDPQiO",
+                "recifABbGjPjsatOV"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "15439321-77c0-40fe-9e68-194810eb0fdc",
-            "modified": "2026-11-14T17:56:32.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Socoh",
             "esvName": "Socoh",
             "openBibleLat": "31.68123465",
@@ -52734,7 +52699,7 @@
             "featureType": "City",
             "latitude": "31.208490",
             "longitude": "35.449223",
-            "verseCount": 47,
+            "verseCount": 48,
             "placeID": 1107,
             "verses": [
                 "rec0uqY3XTa0M5Ff0",
@@ -52783,14 +52748,15 @@
                 "rec6Xxo8nzXOHrF9q",
                 "recp7GQglb4gMTXjz",
                 "recZZDSe1uPYpEzQR",
-                "receBWpIHEDpnXpN1"
+                "receBWpIHEDpnXpN1",
+                "recmGTzRfOSruYt4s"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "87147107-b0cd-40de-998f-029e9c89bfc3",
             "eastons": [
                 "recwiHxPWqq9eVp0D"
             ],
-            "modified": "2026-11-25T03:20:34.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "kjvName": "Sodom",
             "esvName": "Sodom",
             "openBibleLat": "31.208490",
@@ -53970,18 +53936,19 @@
             "latitude": "30.860022",
             "longitude": "32.173485",
             "comment": "http://en.wikipedia.org/wiki/Tahpanhes",
-            "verseCount": 5,
+            "verseCount": 6,
             "placeID": 1133,
             "verses": [
                 "recnMnOWZeH7FdZNx",
                 "recGBsHLHi63eNpIh",
                 "recNJffnonNiZ94CQ",
                 "recAqEZip9rFhBoos",
-                "rec24Q73MLB13jGbD"
+                "rec24Q73MLB13jGbD",
+                "recZyJcPCjFFDQUha"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "0ad97013-b929-4569-af5e-c1efa8a7c43c",
-            "modified": "2026-11-16T21:55:48.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Tahpanhes",
             "esvName": "Tahpanhes",
             "openBibleLat": "30.860556",
@@ -55212,7 +55179,7 @@
             "latitude": "31.785337",
             "longitude": "34.911583",
             "comment": "now Tel Batash",
-            "verseCount": 8,
+            "verseCount": 9,
             "placeID": 1164,
             "verses": [
                 "recR6taflpwZFvtRG",
@@ -55222,14 +55189,15 @@
                 "recw5ficFAdxKVl0L",
                 "rec7QHP8qWpnMh2Vp",
                 "recmvYIFSCqxQ51eG",
-                "recifABbGjPjsatOV"
+                "recifABbGjPjsatOV",
+                "recFZ9W6PVNN6vntK"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "5083b100-2a0a-42b7-8606-062ee70317ff",
             "eastons": [
                 "recahPslp7DdFEsem"
             ],
-            "modified": "2026-11-14T17:57:12.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Timnah",
             "esvName": "Timnah",
             "openBibleLat": "31.784368",
@@ -55727,7 +55695,7 @@
             "displayTitle": "Topheth",
             "latitude": "31.769079",
             "longitude": "35.227994",
-            "verseCount": 8,
+            "verseCount": 9,
             "placeID": 1176,
             "verses": [
                 "recbiddBM7jlVmsO4",
@@ -55737,11 +55705,12 @@
                 "recCG0eYeRx1haHs4",
                 "recduUc5vIsyfVuIG",
                 "recZasJvDqpLMvLL0",
-                "recKRiq8HBQ2mytKD"
+                "recKRiq8HBQ2mytKD",
+                "rechfIAUHadyMw87E"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "a28c0954-02da-40ed-b96f-d622719ac49e",
-            "modified": "2026-11-24T21:26:46.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Topheth",
             "esvName": "Topheth",
             "openBibleLat": "31.769167",
@@ -56065,18 +56034,19 @@
             "latitude": "37.295556",
             "longitude": "36.253611",
             "comment": "region",
-            "verseCount": 5,
+            "verseCount": 6,
             "placeID": 1183,
             "verses": [
                 "recaCmVOmxrLRNmkz",
                 "recemf35Y1LjpmyRm",
                 "rec12RovwvAhyrIU9",
                 "recld31Fhl7AkN8pZ",
-                "recXmvqutnyNBmBCG"
+                "recXmvqutnyNBmBCG",
+                "reci0FnmbnpprHc9T"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "6f832053-7de2-410f-93f3-47973ca9ad9c",
-            "modified": "2026-11-24T20:54:44.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "kjvName": "Tubal",
             "esvName": "Tubal",
             "openBibleLat": "37.295556",
@@ -56102,7 +56072,7 @@
             "longitude": "35.201829",
             "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/tyre.html",
             "dictionaryText": " a rock, now es-Sur; an ancient Phoenician city, about 23 miles, in a direct line, north of Acre, and 20 south of Sidon. Sidon was the oldest Phoenician city, but Tyre had a longer and more illustrious history. The commerce of the whole world was gathered into the warehouses of Tyre. \"Tyrian merchants were the first who ventured to navigate the Mediterranean waters; and they founded their colonies on the coasts and neighbouring islands of the AEgean Sea, in Greece, on the northern coast of Africa, at Carthage and other places, in Sicily and Corsica, in Spain at Tartessus, and even beyond the pillars of Hercules at Gadeira (Cadiz)\" (Driver's Isaiah). In the time of David a friendly alliance was entered into between the Hebrews and the Tyrians, who were long ruled over by their native kings ( 2 Samuel 5:11  ;  1 Kings 5:1  ;  2  Chr  2:3  ).    Tyre consisted of two distinct parts, a rocky fortress on the mainland, called \"Old Tyre,\" and the city, built on a small, rocky island about half-a-mile distant from the shore. It was a place of great strength. It was besieged by Shalmaneser, who was assisted by the Phoenicians of the mainland, for five years, and by Nebuchadnezzar (B.C. 586-573) for thirteen years, apparently without success. It afterwards fell under the power of Alexander the Great, after a siege of seven months, but continued to maintain much of its commercial importance till the Christian era. It is referred to in  Matthew 11:21   and  Acts 12:20  . In A.D. 1291 it was taken by the Saracens, and has remained a desolate ruin ever since.    \"The purple dye of Tyre had a worldwide celebrity on account of the durability of its beautiful tints, and its manufacture proved a source of abundant wealth to the inhabitants of that city.\"   Both Tyre and Sidon \"were crowded with glass-shops, dyeing and weaving establishments; and among their cunning workmen not the least important class were those who were celebrated for the engraving of precious stones.\" ( 2 Chronicles 2:7  2 Chronicles 2:14  ).    The wickedness and idolatry of this city are frequently denounced by the prophets, and its final destruction predicted ( Isaiah 23:1  ;  Jeremiah 25:22  ; Ezek. 26;  28:1-19  ;  Amos 1:9  Amos 1:10  ;  Zechariah 9:2-4  ).    Here a church was founded soon after the death of Stephen, and Paul, on his return from his third missionary journey spent a week in intercourse with the disciples there ( Acts 21:4  ). Here the scene at Miletus was repeated on his leaving them. They all, with their wives and children, accompanied him to the sea-shore. The sea-voyage of the apostle terminated at Ptolemais, about 38 miles from Tyre. Thence he proceeded to Caesarea ( Acts 21:5-8  ).    \"It is noticed on monuments as early as B.C. 1500, and claiming, according to Herodotus, to have been founded about B.C. 2700. It had two ports still existing, and was of commercial importance in all ages, with colonies at Carthage (about B.C. 850) and all over the Mediterranean. It was often attacked by Egypt and Assyria, and taken by Alexander the Great after a terrible siege in B.C. 332. It is now a town of 3,000 inhabitants, with ancient tombs and a ruined cathedral. A short Phoenician text of the fourth century B.C. is the only monument yet recovered.\"",
-            "verseCount": 52,
+            "verseCount": 53,
             "placeID": 1184,
             "hasBeenHere": "paul_2479, philip_2347, agabus_107, mnason_2102",
             "verses": [
@@ -56157,7 +56127,8 @@
                 "recaBdrNwwrCstjpK",
                 "recUB547QFWyel971",
                 "recmTBPSYfvaemcYa",
-                "rec2ae0u6jILZ84wv"
+                "rec2ae0u6jILZ84wv",
+                "recmrGfsA7Cm7P7Om"
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/21116",
             "recogitoStatus": "VERIFIED",
@@ -56167,7 +56138,7 @@
             "eastons": [
                 "recjAb0vQR17Yk2Tg"
             ],
-            "modified": "2026-11-14T17:55:14.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Tyre",
             "esvName": "Tyre",
             "openBibleLat": "33.27582782",
@@ -58357,18 +58328,19 @@
             "latitude": "32.267821",
             "longitude": "35.576613",
             "comment": "now Tell es Saidiyeh; from harper",
-            "verseCount": 2,
+            "verseCount": 3,
             "placeID": 1243,
             "verses": [
                 "recc4IMPVLCxstXxE",
-                "recxGR1Z6QoRST7u1"
+                "recxGR1Z6QoRST7u1",
+                "recM64z1Ics4LWMCZ"
             ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "67268d34-bc72-44f2-939c-fe80c356047a",
             "eastons": [
                 "recy0yLgjR1uQ7phc"
             ],
-            "modified": "2026-11-14T17:50:12.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Zarethan",
             "esvName": "Zarethan",
             "openBibleLat": "32.267821",
@@ -59918,7 +59890,7 @@
             "featureType": "City",
             "latitude": "31.773992",
             "longitude": "34.985289",
-            "verseCount": 9,
+            "verseCount": 10,
             "placeID": 1275,
             "verses": [
                 "recU53YASSQNrB0bX",
@@ -59929,14 +59901,15 @@
                 "recRuEzU4jBnEtUAQ",
                 "recKmaVZThx3ROgQA",
                 "recUuTOmKRUDsPKqS",
-                "recSEckmbD7HZei1Q"
+                "recSEckmbD7HZei1Q",
+                "recleizcDEd40xh10"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
             "recogitoUID": "b27cfdc5-930b-4c5f-be39-048160547fe7",
             "eastons": [
                 "recAZB6QkL7qO8pH7"
             ],
-            "modified": "2026-11-25T03:05:06.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "kjvName": "Zorah",
             "esvName": "Zorah",
             "openBibleLat": "31.773992",
