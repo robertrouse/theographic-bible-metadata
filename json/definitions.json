@@ -65497,28 +65497,6 @@
         }
     },
     {
-        "id": "recznhm8EHjK2fRnq",
-        "createdTime": "2026-10-23T04:47:31.000Z",
-        "fields": {
-            "slug": "jezreel_644",
-            "place": [
-                "recbCUdlemxNGIKfQ"
-            ],
-            "text": "Jezreel is the place from which news of the deaths of Saul and Jonathan reached Saul's household, according to 2 Sam 4:4. When the report arrived, the nurse of Jonathan's five-year-old son Mephibosheth fled with him, and in her haste he fell and became lame. The verse refers to the area where Saul's army had camped before the battle on Mount Gilboa. By inference from 1 Sam 29:1, which places the Israelite camp by a spring in Jezreel, this was the town and valley of Jezreel in the north, between Mount Gilboa and the hills of Galilee. The location shown here follows that identification, probably at modern Tel Jezreel (Zer'in), overlooking the Jezreel Valley. Several places in the Bible share this name, including a town in the hill country of Judah (Josh 15:56), so which Jezreel a passage means depends on its context.",
-            "citations": [
-                "rec4n675xrRDIlg2M"
-            ],
-            "status": "draft",
-            "confidence": "medium",
-            "model": "claude-opus-5-5",
-            "generatedAt": "2026-10-23",
-            "batchId": "msgbatch_013kqCrVdfspKcQQtBnWUCjc",
-            "sources": [
-                "TIPNR"
-            ]
-        }
-    },
-    {
         "id": "rec7LCB7b79o48A9u",
         "createdTime": "2026-10-23T04:47:31.000Z",
         "fields": {
@@ -81470,28 +81448,6 @@
                 "Easton",
                 "TIPNR",
                 "Hitchcock"
-            ]
-        }
-    },
-    {
-        "id": "rec7HmsB5sNFrXiOo",
-        "createdTime": "2026-10-23T04:48:03.000Z",
-        "fields": {
-            "slug": "meshech-tubal_789",
-            "place": [
-                "recSnkixSwHw1Vdlh"
-            ],
-            "text": "Meshech-Tubal is the pairing of Meshech and Tubal, two peoples named together in Ezekiel's lament over Egypt. In Ezek 32:26 they appear among the fallen nations in the underworld, lying in their graves with the uncircumcised, killed by the sword, though they once spread terror in the land of the living. Elsewhere the two are listed as sons of Japheth (Gen 10:2), as traders in slaves and bronze with Tyre (Ezek 27:13), and as peoples ruled by Gog (Ezek 38:2). They are commonly identified with the Mushku and Tabal known from Assyrian records in eastern Anatolia, though some place them farther north toward the Black Sea and Caucasus. Their exact homeland is uncertain, and the location shown here is an approximate regional placement north of the Caucasus.",
-            "citations": [
-                "reci0FnmbnpprHc9T"
-            ],
-            "status": "draft",
-            "confidence": "medium",
-            "model": "claude-opus-5-5",
-            "generatedAt": "2026-10-23",
-            "batchId": "msgbatch_013kqCrVdfspKcQQtBnWUCjc",
-            "sources": [
-                "TIPNR"
             ]
         }
     },

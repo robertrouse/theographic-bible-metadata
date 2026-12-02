@@ -2833,20 +2833,21 @@
             ],
             "verseNum": "16",
             "verseText": "And Cain went out from the presence of the LORD, and dwelt in the land of Nod, on the east of Eden.",
-            "mdText": "And [Cain](/person/cain_533) went out from the presence of the [LORD,](/person/god_1324) and dwelt in the land of Nod, on the east of Eden.",
+            "mdText": "And [Cain](/person/cain_533) went out from the presence of the [LORD,](/person/god_1324) and dwelt in the land of Nod, on the east of [Eden.](/place/eden_354)",
             "people": [
                 "recYqSnSPlrNvnE1m",
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 2,
             "places": [
-                "recdQjZKTnAnIH91s"
+                "recdQjZKTnAnIH91s",
+                "recLIUK6VRKNjnGo6"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -4002,
-            "richText": "And [Cain](/person/cain_533) went out from the presence of the [LORD](/person/god_1324), and dwelt in the land of Nod, on the east of Eden.\n",
+            "richText": "And [Cain](/person/cain_533) went out from the presence of the [LORD](/person/god_1324), and dwelt in the land of Nod, on the east of [Eden](/place/eden_354).\n",
             "verseID": "01004016",
-            "modified": "2026-11-17T23:59:18.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recl4Bcpg9yzJsEqI"
             ],
@@ -10547,20 +10548,21 @@
             ],
             "verseNum": "18",
             "verseText": "Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the LORD.",
-            "mdText": "Then [Abram](/person/abraham_58) removed _his_ tent, and came and dwelt in the plain of Mamre, which _is_ in [Hebron,](/place/hebron_551) and built there an altar unto the [LORD.](/person/god_1324)",
+            "mdText": "Then [Abram](/person/abraham_58) removed _his_ tent, and came and dwelt in the plain of [Mamre,](/place/mamre_762) which _is_ in [Hebron,](/place/hebron_551) and built there an altar unto the [LORD.](/person/god_1324)",
             "people": [
                 "reccdFYIq50NyxNej",
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 2,
             "places": [
-                "recJSfVnIcPibY6aX"
+                "recJSfVnIcPibY6aX",
+                "recQea8xEa8yZBFdt"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -1916,
-            "richText": "Then [Abram](/person/abraham_58) removed _his_ tent, and came and dwelt in the plain of Mamre, which _is_ in [Hebron](/place/hebron_551), and built there an altar unto the [LORD](/person/god_1324).\n",
+            "richText": "Then [Abram](/person/abraham_58) removed _his_ tent, and came and dwelt in the plain of [Mamre](/place/mamre_762), which _is_ in [Hebron](/place/hebron_551), and built there an altar unto the [LORD](/person/god_1324).\n",
             "verseID": "01013018",
-            "modified": "2026-11-18T00:01:48.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "recG5DZ6bn0BDuYH9"
             ],
@@ -11017,11 +11019,14 @@
                 "recrX6dsP8y3Jqib0"
             ],
             "peopleCount": 4,
-            "placesCount": 0,
+            "places": [
+                "recQea8xEa8yZBFdt"
+            ],
+            "placesCount": 1,
             "yearNum": -1912,
             "richText": "And there came one that had escaped, and told [Abram](/person/abraham_58) the Hebrew; for he dwelt in the plain of [Mamre](/person/mamre_1923) the Amorite, brother of [Eshcol](/person/eshcol_1218), and brother of [Aner](/person/aner_266): and these _were_ confederate with [Abram](/person/abraham_58).\n",
             "verseID": "01014013",
-            "modified": "2026-11-18T00:03:43.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "definitions": [
                 "recIeUZjVQvJEYWaR",
                 "recA0nRPxBKbSSK8w",
@@ -13059,17 +13064,19 @@
             ],
             "verseNum": "1",
             "verseText": "And the LORD appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day;",
-            "mdText": "And the [LORD](/person/god_1324) appeared unto him in the plains of [Mamre:](/person/mamre_1923) and he sat in the tent door in the heat of the day;",
+            "mdText": "And the [LORD](/person/god_1324) appeared unto him in the plains of [Mamre:](/place/mamre_762) and he sat in the tent door in the heat of the day;",
             "people": [
-                "recjSwiGiy5p8CTUI",
                 "reccZB8SVU5bEMcgo"
             ],
-            "peopleCount": 2,
-            "placesCount": 0,
+            "peopleCount": 1,
+            "places": [
+                "recQea8xEa8yZBFdt"
+            ],
+            "placesCount": 1,
             "yearNum": -1896,
-            "richText": "And the [LORD](/person/god_1324) appeared unto him in the plains of [Mamre](/person/mamre_1923): and he sat in the tent door in the heat of the day;\n",
+            "richText": "And the [LORD](/person/god_1324) appeared unto him in the plains of [Mamre](/place/mamre_762): and he sat in the tent door in the heat of the day;\n",
             "verseID": "01018001",
-            "modified": "2026-11-18T00:00:03.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "definitions": [
                 "recvlHMF6XJ6Q0xbh"
             ]
@@ -132451,16 +132458,17 @@
             ],
             "verseNum": "23",
             "verseText": "And the Avims which dwelt in Hazerim, even unto Azzah, the Caphtorims, which came forth out of Caphtor, destroyed them, and dwelt in their stead.)",
-            "mdText": "And the Avims which dwelt in Hazerim, _even_ unto Azzah, the Caphtorims, which came forth out of [Caphtor,](/place/caphtor_275) destroyed them, and dwelt in their stead.)",
+            "mdText": "And the Avims which dwelt in Hazerim, _even_ unto [Azzah,](/place/gaza_446) the Caphtorims, which came forth out of [Caphtor,](/place/caphtor_275) destroyed them, and dwelt in their stead.)",
             "peopleCount": 0,
             "places": [
-                "reci1kkPbg8LSQStj"
+                "reci1kkPbg8LSQStj",
+                "recNzNKGhPz5qS3Kc"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -1452,
-            "richText": "And the Avims which dwelt in Hazerim, _even_ unto Azzah, the Caphtorims, which came forth out of [Caphtor](/place/caphtor_275), destroyed them, and dwelt in their stead).\n",
+            "richText": "And the Avims which dwelt in Hazerim, _even_ unto [Azzah](/place/gaza_446), the Caphtorims, which came forth out of [Caphtor](/place/caphtor_275), destroyed them, and dwelt in their stead).\n",
             "verseID": "05002023",
-            "modified": "2026-10-23T04:46:11.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "definitions": [
                 "rec6q3hHktrpH51kk"
             ]
@@ -153946,26 +153954,26 @@
             ],
             "verseNum": "1",
             "verseText": "And Moses went up from the plains of Moab unto the mountain of Nebo, to the top of Pisgah, that is over against Jericho. And the LORD shewed him all the land of Gilead, unto Dan,",
-            "mdText": "And [Moses](/person/moses_2108) went up from the plains of [Moab](/person/moab_2103) unto the mountain of [Nebo,](/place/mount_nebo_849) to the top of [Pisgah,](/place/pisgah_950) that _is_ over against [Jericho.](/place/jericho_634) And the [LORD](/person/god_1324) shewed him all the land of [Gilead,](/place/gilead_475) unto [Dan,](/person/dan_973)",
+            "mdText": "And [Moses](/person/moses_2108) went up from the plains of [Moab](/person/moab_2103) unto the mountain of [Nebo,](/place/mount_nebo_849) to the top of [Pisgah,](/place/pisgah_950) that _is_ over against [Jericho.](/place/jericho_634) And the [LORD](/person/god_1324) shewed him all the land of [Gilead,](/place/gilead_475) unto [Dan,](/place/dan_323)",
             "people": [
                 "recjNRR60PAuFtjha",
                 "rec3qiPi8JN2h86Mj",
-                "recwqzXQjpmdyyW9y",
                 "reccZB8SVU5bEMcgo"
             ],
-            "peopleCount": 4,
+            "peopleCount": 3,
             "places": [
                 "recdMHFSmu222VnJG",
                 "recUn6eVJDoG4xI0j",
                 "recPoImnA7S93jcHx",
                 "recUMD4PyAqIzCkc0",
-                "rec0YWbwVkA7RQKBw"
+                "rec0YWbwVkA7RQKBw",
+                "recwFUncFiNWPsPWN"
             ],
-            "placesCount": 5,
+            "placesCount": 6,
             "yearNum": -1450,
-            "richText": "And [Moses](/person/moses_2108) went up from the plains of [Moab](/person/moab_2103) unto the mountain of [Nebo](/place/mount_nebo_849), to the top of [Pisgah](/place/pisgah_950), that _is_ over against [Jericho](/place/jericho_634). And the [LORD](/person/god_1324) shewed him all the land of [Gilead](/place/gilead_475), unto [Dan](/person/dan_973),\n",
+            "richText": "And [Moses](/person/moses_2108) went up from the plains of [Moab](/person/moab_2103) unto the mountain of [Nebo](/place/mount_nebo_849), to the top of [Pisgah](/place/pisgah_950), that _is_ over against [Jericho](/place/jericho_634). And the [LORD](/person/god_1324) shewed him all the land of [Gilead](/place/gilead_475), unto [Dan](/place/dan_323),\n",
             "verseID": "05034001",
-            "modified": "2026-11-17T23:54:14.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "recxj71m6XPSaqIg2"
             ],
@@ -164323,18 +164331,19 @@
             ],
             "verseNum": "18",
             "verseText": "And Jahazah, and Kedemoth, and Mephaath,",
-            "mdText": "And Jahazah, and [Kedemoth,](/place/kedemoth_675) and [Mephaath,](/place/mephaath_780)",
+            "mdText": "And [Jahazah,](/place/jahzah_618) and [Kedemoth,](/place/kedemoth_675) and [Mephaath,](/place/mephaath_780)",
             "peopleCount": 0,
             "places": [
                 "recek1GiER70Le7qh",
                 "rec73VSeOz3XtX2ph",
-                "recdpEhvQtHoNcRZQ"
+                "recdpEhvQtHoNcRZQ",
+                "reck9NQJ79h9wVCBA"
             ],
-            "placesCount": 3,
+            "placesCount": 4,
             "yearNum": -1443,
-            "richText": "And Jahazah, and [Kedemoth](/place/kedemoth_675), and [Mephaath](/place/mephaath_780),\n",
+            "richText": "And [Jahazah](/place/jahzah_618), and [Kedemoth](/place/kedemoth_675), and [Mephaath](/place/mephaath_780),\n",
             "verseID": "06013018",
-            "modified": "2026-10-23T04:48:02.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "rec91XeIAmvH5rhav"
             ],
@@ -170758,18 +170767,19 @@
             ],
             "verseNum": "43",
             "verseText": "And Elon, and Thimnathah, and Ekron,",
-            "mdText": "And [Elon,](/place/elon_373) and Thimnathah, and [Ekron,](/place/ekron_364)",
+            "mdText": "And [Elon,](/place/elon_373) and [Thimnathah,](/place/timnah_1164) and [Ekron,](/place/ekron_364)",
             "peopleCount": 0,
             "places": [
                 "rec3gWYVMktOUkAzZ",
                 "recZhFEpFG9CKHMou",
-                "recxPIN14tjKQONpD"
+                "recxPIN14tjKQONpD",
+                "recw2errRDhNUlkXl"
             ],
-            "placesCount": 3,
+            "placesCount": 4,
             "yearNum": -1442,
-            "richText": "And [Elon](/place/elon_373), and Thimnathah, and [Ekron](/place/ekron_364),\n",
+            "richText": "And [Elon](/place/elon_373), and [Thimnathah](/place/timnah_1164), and [Ekron](/place/ekron_364),\n",
             "verseID": "06019043",
-            "modified": "2026-10-23T04:46:36.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "definitions": [
                 "recFpEKc3YpiH1STu",
                 "rec7CDylV720PBYko",
@@ -172358,20 +172368,21 @@
             ],
             "verseNum": "36",
             "verseText": "And out of the tribe of Reuben, Bezer with her suburbs, and Jahazah with her suburbs,",
-            "mdText": "And out of the tribe of [Reuben,](/person/reuben_2429) [Bezer](/place/bezer_247) with her suburbs, and Jahazah with her suburbs,",
+            "mdText": "And out of the tribe of [Reuben,](/person/reuben_2429) [Bezer](/place/bezer_247) with her suburbs, and [Jahazah](/place/jahzah_618) with her suburbs,",
             "people": [
                 "recto9z3tEOnLjVOi"
             ],
             "peopleCount": 1,
             "places": [
                 "recwBsc9ohHXV6b60",
-                "recdpEhvQtHoNcRZQ"
+                "recdpEhvQtHoNcRZQ",
+                "reck9NQJ79h9wVCBA"
             ],
-            "placesCount": 2,
+            "placesCount": 3,
             "yearNum": -1442,
-            "richText": "And out of the tribe of [Reuben](/person/reuben_2429), [Bezer](/place/bezer_247) with her suburbs, and Jahazah with her suburbs,\n",
+            "richText": "And out of the tribe of [Reuben](/person/reuben_2429), [Bezer](/place/bezer_247) with her suburbs, and [Jahazah](/place/jahzah_618) with her suburbs,\n",
             "verseID": "06021036",
-            "modified": "2026-11-17T23:56:43.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "definitions": [
                 "recrCu0i9v1quczea",
                 "recmTXs9PcCTRUPOc"
@@ -174874,7 +174885,7 @@
             ],
             "verseNum": "32",
             "verseText": "And the bones of Joseph, which the children of Israel brought up out of Egypt, buried they in Shechem, in a parcel of ground which Jacob bought of the sons of Hamor the father of Shechem for an hundred pieces of silver: and it became the inheritance of the children of Joseph.",
-            "mdText": "And the bones of [Joseph,](/person/joseph_1710) which the children of [Israel](/person/israel_682) brought up out of [Egypt,](/place/egypt_362) buried they in [Shechem,](/person/shechem_2588) in a parcel of ground which [Jacob](/person/israel_682) bought of the sons of [Hamor](/person/hamor_1365) the father of [Shechem](/person/shechem_2588) for an hundred pieces of silver: and it became the inheritance of the children of [Joseph.](/person/joseph_1710)",
+            "mdText": "And the bones of [Joseph,](/person/joseph_1710) which the children of [Israel](/person/israel_682) brought up out of [Egypt,](/place/egypt_362) buried they in [Shechem,](/place/shechem_1069) in a parcel of ground which [Jacob](/person/israel_682) bought of the sons of [Hamor](/person/hamor_1365) the father of [Shechem](/person/shechem_2588) for an hundred pieces of silver: and it became the inheritance of the children of [Joseph.](/person/joseph_1710)",
             "people": [
                 "rechuDYJoK32gmrME",
                 "recsU2ZSdzBvDqzgI",
@@ -174888,9 +174899,9 @@
             ],
             "placesCount": 2,
             "yearNum": -1426,
-            "richText": "And the bones of [Joseph](/person/joseph_1710), which the children of [Israel](/person/israel_682) brought up out of [Egypt](/place/egypt_362), buried they in [Shechem](/person/shechem_2588), in a parcel of ground which [Jacob](/person/israel_682) bought of the sons of [Hamor](/person/hamor_1365) the father of [Shechem](/person/shechem_2588) for an hundred pieces of silver: and it became the inheritance of the children of [Joseph](/person/joseph_1710).\n",
+            "richText": "And the bones of [Joseph](/person/joseph_1710), which the children of [Israel](/person/israel_682) brought up out of [Egypt](/place/egypt_362), buried they in [Shechem](/place/shechem_1069), in a parcel of ground which [Jacob](/person/israel_682) bought of the sons of [Hamor](/person/hamor_1365) the father of [Shechem](/person/shechem_2588) for an hundred pieces of silver: and it became the inheritance of the children of [Joseph](/person/joseph_1710).\n",
             "verseID": "06024032",
-            "modified": "2026-11-17T23:58:18.000Z",
+            "modified": "2026-11-28T20:26:13.000Z",
             "definitions": [
                 "recxd7sWuKrPYVFP3",
                 "rec0p0WIPrdGQveyP",
@@ -203539,7 +203550,7 @@
             ],
             "verseNum": "16",
             "verseText": "And Saul, and Jonathan his son, and the people that were present with them, abode in Gibeah of Benjamin: but the Philistines encamped in Michmash.",
-            "mdText": "And [Saul,](/person/saul_2478) and [Jonathan](/person/jonathan_1692) his son, and the people _that_ _were_ present with them, abode in Gibeah of [Benjamin:](/person/benjamin_463) but the Philistines encamped in [Michmash.](/place/michmash_793)",
+            "mdText": "And [Saul,](/person/saul_2478) and [Jonathan](/person/jonathan_1692) his son, and the people _that_ _were_ present with them, abode in [Gibeah](/place/gibeah_466) of [Benjamin:](/person/benjamin_463) but the Philistines encamped in [Michmash.](/place/michmash_793)",
             "people": [
                 "recjMT68aIzFLh6cQ",
                 "recFPPmYLHmfePYj9",
@@ -203547,13 +203558,14 @@
             ],
             "peopleCount": 3,
             "places": [
-                "recHdRjsxQjhsjW3i"
+                "recHdRjsxQjhsjW3i",
+                "recADz5cMmoTWAEzV"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -1092,
-            "richText": "And [Saul](/person/saul_2478), and [Jonathan](/person/jonathan_1692) his son, and the people _that_ _were_ present with them, abode in Gibeah of [Benjamin](/person/benjamin_463): but the Philistines encamped in [Michmash](/place/michmash_793).\n",
+            "richText": "And [Saul](/person/saul_2478), and [Jonathan](/person/jonathan_1692) his son, and the people _that_ _were_ present with them, abode in [Gibeah](/place/gibeah_466) of [Benjamin](/person/benjamin_463): but the Philistines encamped in [Michmash](/place/michmash_793).\n",
             "verseID": "09013016",
-            "modified": "2026-11-18T00:05:16.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recKRsEFLaEueJvei"
             ],
@@ -207150,20 +207162,21 @@
             ],
             "verseNum": "1",
             "verseText": "Now the Philistines gathered together their armies to battle, and were gathered together at Shochoh, which belongeth to Judah, and pitched between Shochoh and Azekah, in Ephesdammim.",
-            "mdText": "Now the Philistines gathered together their armies to battle, and were gathered together at Shochoh, which _belongeth_ to [Judah,](/person/judah_1751) and pitched between Shochoh and [Azekah,](/place/azekah_128) in [Ephes-dammim.](/place/ephes-dammim_399)",
+            "mdText": "Now the Philistines gathered together their armies to battle, and were gathered together at [Shochoh,](/place/socoh_1105) which _belongeth_ to [Judah,](/person/judah_1751) and pitched between [Shochoh](/place/socoh_1105) and [Azekah,](/place/azekah_128) in [Ephes-dammim.](/place/ephes-dammim_399)",
             "people": [
                 "rec0rm6yYA4YUQrkh"
             ],
             "peopleCount": 1,
             "places": [
                 "rec3RF6Fb7wZUoamW",
-                "rec3w84nsjQvkJEE3"
+                "rec3w84nsjQvkJEE3",
+                "recsVeoJRPG9LxKBN"
             ],
-            "placesCount": 2,
+            "placesCount": 3,
             "yearNum": -1062,
-            "richText": "Now the Philistines gathered together their armies to battle, and were gathered together at Shochoh, which _belongeth_ to [Judah](/person/judah_1751), and pitched between Shochoh and [Azekah](/place/azekah_128), in [Ephes-dammim](/place/ephes-dammim_399).\n",
+            "richText": "Now the Philistines gathered together their armies to battle, and were gathered together at [Shochoh](/place/socoh_1105), which _belongeth_ to [Judah](/person/judah_1751), and pitched between [Shochoh](/place/socoh_1105) and [Azekah](/place/azekah_128), in [Ephes-dammim](/place/ephes-dammim_399).\n",
             "verseID": "09017001",
-            "modified": "2026-11-18T00:04:03.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recKRsEFLaEueJvei",
                 "rec9JB5FY6jMOyEY3"
@@ -217819,17 +217832,17 @@
             ],
             "verseNum": "1",
             "verseText": "Now the Philistines gathered together all their armies to Aphek: and the Israelites pitched by a fountain which is in Jezreel.",
-            "mdText": "Now the Philistines gathered together all their armies to [Aphek:](/place/aphek_72) and the Israelites pitched by a fountain which _is_ in [Jezreel.](/place/jezreel_642)",
+            "mdText": "Now the Philistines gathered together all their armies to [Aphek:](/place/aphek_72) and the Israelites pitched by a fountain which _is_ in [Jezreel.](/place/jezreel_643)",
             "peopleCount": 0,
             "places": [
                 "recUGTpxTrOA7MPkd",
-                "recdU0shMzVelyTiU"
+                "reczRCunsz83wZ1Q1"
             ],
             "placesCount": 2,
             "yearNum": -1055,
-            "richText": "Now the Philistines gathered together all their armies to [Aphek](/place/aphek_72): and the Israelites pitched by a fountain which _is_ in [Jezreel](/place/jezreel_642).\n",
+            "richText": "Now the Philistines gathered together all their armies to [Aphek](/place/aphek_72): and the Israelites pitched by a fountain which _is_ in [Jezreel](/place/jezreel_643).\n",
             "verseID": "09029001",
-            "modified": "2026-10-23T04:47:31.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "recKRsEFLaEueJvei"
             ],
@@ -218110,19 +218123,19 @@
             ],
             "verseNum": "11",
             "verseText": "So David and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to Jezreel.",
-            "mdText": "So [David](/person/david_994) and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to [Jezreel.](/place/jezreel_642)",
+            "mdText": "So [David](/person/david_994) and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to [Jezreel.](/place/jezreel_643)",
             "people": [
                 "rec1ZMFtfbEvoGC73"
             ],
             "peopleCount": 1,
             "places": [
-                "recdU0shMzVelyTiU"
+                "reczRCunsz83wZ1Q1"
             ],
             "placesCount": 1,
             "yearNum": -1055,
-            "richText": "So [David](/person/david_994) and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to [Jezreel](/place/jezreel_642).\n",
+            "richText": "So [David](/person/david_994) and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to [Jezreel](/place/jezreel_643).\n",
             "verseID": "09029011",
-            "modified": "2026-11-17T23:57:49.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "recKRsEFLaEueJvei"
             ],
@@ -222650,7 +222663,7 @@
             ],
             "verseNum": "4",
             "verseText": "And Jonathan, Saul\u2019s son, had a son that was lame of his feet. He was five years old when the tidings came of Saul and Jonathan out of Jezreel, and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name was Mephibosheth.",
-            "mdText": "And [Jonathan,](/person/jonathan_1692) [Saul\u2019s](/person/saul_2478) son, had a son _that_ _was_ lame of _his_ feet. He was five years old when the tidings came of Saul and [Jonathan](/person/jonathan_1692) out of [Jezreel,](/place/jezreel_644) and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name _was_ [Mephibosheth.](/person/mephibosheth_1999)",
+            "mdText": "And [Jonathan,](/person/jonathan_1692) [Saul\u2019s](/person/saul_2478) son, had a son _that_ _was_ lame of _his_ feet. He was five years old when the tidings came of Saul and [Jonathan](/person/jonathan_1692) out of [Jezreel,](/place/jezreel_643) and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name _was_ [Mephibosheth.](/person/mephibosheth_1999)",
             "people": [
                 "recFPPmYLHmfePYj9",
                 "recjMT68aIzFLh6cQ",
@@ -222658,18 +222671,17 @@
             ],
             "peopleCount": 3,
             "places": [
-                "recbCUdlemxNGIKfQ"
+                "reczRCunsz83wZ1Q1"
             ],
             "placesCount": 1,
             "yearNum": -1047,
-            "richText": "And [Jonathan](/person/jonathan_1692), [Saul\u2019s](/person/saul_2478) son, had a son _that_ _was_ lame of _his_ feet. He was five years old when the tidings came of Saul and [Jonathan](/person/jonathan_1692) out of [Jezreel](/place/jezreel_644), and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name _was_ [Mephibosheth](/person/mephibosheth_1999).\n",
+            "richText": "And [Jonathan](/person/jonathan_1692), [Saul\u2019s](/person/saul_2478) son, had a son _that_ _was_ lame of _his_ feet. He was five years old when the tidings came of Saul and [Jonathan](/person/jonathan_1692) out of [Jezreel](/place/jezreel_643), and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name _was_ [Mephibosheth](/person/mephibosheth_1999).\n",
             "verseID": "10004004",
-            "modified": "2026-11-17T23:54:58.000Z",
+            "modified": "2026-11-28T20:26:18.000Z",
             "event": [
                 "reczzYTmzPPDcP3qv"
             ],
             "definitions": [
-                "recznhm8EHjK2fRnq",
                 "recBbcu9GZzeqKErt",
                 "recK7WjyRut7yfcO9"
             ]
@@ -248575,16 +248587,17 @@
             ],
             "verseNum": "46",
             "verseText": "In the plain of Jordan did the king cast them, in the clay ground between Succoth and Zarthan.",
-            "mdText": "In the plain of [Jordan](/place/jordan_653) did the king cast them, in the clay ground between [Succoth](/place/succoth_1113) and Zarthan.",
+            "mdText": "In the plain of [Jordan](/place/jordan_653) did the king cast them, in the clay ground between [Succoth](/place/succoth_1113) and [Zarthan.](/place/zarethan_1243)",
             "peopleCount": 0,
             "places": [
                 "rec5dSSsOutWlH2fW",
-                "recFcRV7goLrcQm17"
+                "recFcRV7goLrcQm17",
+                "recUlW6Qk0RBmMe07"
             ],
-            "placesCount": 2,
-            "richText": "In the plain of [Jordan](/place/jordan_653) did the king cast them, in the clay ground between [Succoth](/place/succoth_1113) and Zarthan.\n",
+            "placesCount": 3,
+            "richText": "In the plain of [Jordan](/place/jordan_653) did the king cast them, in the clay ground between [Succoth](/place/succoth_1113) and [Zarthan](/place/zarethan_1243).\n",
             "verseID": "11007046",
-            "modified": "2026-10-23T04:49:12.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recYlpu8OdsUJoG8g",
                 "recKTbnO8VY7lXLeX"
@@ -272873,19 +272886,20 @@
             ],
             "verseNum": "1",
             "verseText": "And Ahab had seventy sons in Samaria. And Jehu wrote letters, and sent to Samaria, unto the rulers of Jezreel, to the elders, and to them that brought up Ahab\u2019s children, saying,",
-            "mdText": "And [Ahab](/person/ahab_113) had seventy sons in [Samaria.](/place/samaria_1022) And [Jehu](/person/jehu_817) wrote letters, and sent to [Samaria,](/place/samaria_1022) unto the rulers of Jezreel, to the elders, and to them that brought up [Ahab\u2019s](/person/ahab_113) _children,_ saying,",
+            "mdText": "And [Ahab](/person/ahab_113) had seventy sons in [Samaria.](/place/samaria_1022) And [Jehu](/person/jehu_817) wrote letters, and sent to [Samaria,](/place/samaria_1022) unto the rulers of [Jezreel,](/place/jezreel_643) to the elders, and to them that brought up [Ahab\u2019s](/person/ahab_113) _children,_ saying,",
             "people": [
                 "rec91wntVnuliHv7E",
                 "receyzziW4sDhoPTk"
             ],
             "peopleCount": 2,
             "places": [
-                "recEP3QZ3HUmIkv4Q"
+                "recEP3QZ3HUmIkv4Q",
+                "reczRCunsz83wZ1Q1"
             ],
-            "placesCount": 1,
-            "richText": "And [Ahab](/person/ahab_113) had seventy sons in [Samaria](/place/samaria_1022). And [Jehu](/person/jehu_817) wrote letters, and sent to [Samaria](/place/samaria_1022), unto the rulers of Jezreel, to the elders, and to them that brought up [Ahab\u2019s](/person/ahab_113) _children_, saying,\n",
+            "placesCount": 2,
+            "richText": "And [Ahab](/person/ahab_113) had seventy sons in [Samaria](/place/samaria_1022). And [Jehu](/person/jehu_817) wrote letters, and sent to [Samaria](/place/samaria_1022), unto the rulers of [Jezreel](/place/jezreel_643), to the elders, and to them that brought up [Ahab\u2019s](/person/ahab_113) _children_, saying,\n",
             "verseID": "12010001",
-            "modified": "2026-11-18T00:01:01.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "reck6rXD9hZiDk0Kz"
             ]
@@ -282503,18 +282517,21 @@
             ],
             "verseNum": "37",
             "verseText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword: and they escaped into the land of Armenia. And Esarhaddon his son reigned in his stead.",
-            "mdText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword: and they escaped into the land of Armenia. And [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.",
+            "mdText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword: and they escaped into the land of [Armenia.](/place/ararat_86) And [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.",
             "people": [
                 "recABuWPq8eOLUHqI",
                 "recibew2LuKVxgRy3",
                 "recsh9hpgxj5TEej4"
             ],
             "peopleCount": 3,
-            "placesCount": 0,
+            "places": [
+                "recCn3rjVhgRbVWqk"
+            ],
+            "placesCount": 1,
             "yearNum": -709,
-            "richText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword: and they escaped into the land of Armenia. And [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.\n",
+            "richText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword: and they escaped into the land of [Armenia](/place/ararat_86). And [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.\n",
             "verseID": "12019037",
-            "modified": "2026-11-17T23:55:14.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recRusMYR5At9TlEV"
             ],
@@ -293792,7 +293809,7 @@
             ],
             "verseNum": "8",
             "verseText": "And Bela the son of Azaz, the son of Shema, the son of Joel, who dwelt in Aroer, even unto Nebo and Baalmeon:",
-            "mdText": "And [Bela](/person/bela_435) the son of [Azaz,](/person/azaz_546) the son of [Shema,](/person/shema_2615) the son of [Joel,](/person/joel_1650) who dwelt in [Aroer,](/place/aroer_94) even unto [Nebo](/place/nebo_883) and [Baal-meon:](/place/baal-meon_144)",
+            "mdText": "And [Bela](/person/bela_435) the son of [Azaz,](/person/azaz_546) the son of [Shema,](/person/shema_2615) the son of [Joel,](/person/joel_1650) who dwelt in [Aroer,](/place/aroer_93) even unto [Nebo](/place/nebo_883) and [Baal-meon:](/place/baal-meon_144)",
             "people": [
                 "reczeN6uoQZjyxyuI",
                 "recinU9Saf4v9iNlL",
@@ -293803,13 +293820,13 @@
             "places": [
                 "recMNg0pz95anDnCU",
                 "recUga1ulf3rDvMru",
-                "recX7O8Nba9reBG0k"
+                "recV2VLKz20IKBZ1N"
             ],
             "placesCount": 3,
             "yearNum": -1709,
-            "richText": "And [Bela](/person/bela_435) the son of [Azaz](/person/azaz_546), the son of [Shema](/person/shema_2615), the son of [Joel](/person/joel_1650), who dwelt in [Aroer](/place/aroer_94), even unto [Nebo](/place/nebo_883) and [Baal-meon](/place/baal-meon_144):\n",
+            "richText": "And [Bela](/person/bela_435) the son of [Azaz](/person/azaz_546), the son of [Shema](/person/shema_2615), the son of [Joel](/person/joel_1650), who dwelt in [Aroer](/place/aroer_93), even unto [Nebo](/place/nebo_883) and [Baal-meon](/place/baal-meon_144):\n",
             "verseID": "13005008",
-            "modified": "2026-11-17T23:57:19.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "definitions": [
                 "rec4Y3zPxZjGzKQPG",
                 "reciksulcaIxV0q0I",
@@ -331912,7 +331929,7 @@
             ],
             "verseNum": "18",
             "verseText": "The Philistines also had invaded the cities of the low country, and of the south of Judah, and had taken Bethshemesh, and Ajalon, and Gederoth, and Shocho with the villages thereof, and Timnah with the villages thereof, Gimzo also and the villages thereof: and they dwelt there.",
-            "mdText": "The Philistines also had invaded the cities of the low [country,](/place/shephelah_1074) and of the [south](/place/negeb_885) of Judah, and had taken [Beth-shemesh,](/place/beth-shemesh_234) and [Ajalon,](/place/aijalon_40) and [Gederoth,](/place/gederoth_453) and Shocho with the villages thereof, and [Timnah](/place/timnah_1164) with the villages thereof, [Gimzo](/place/gimzo_480) also and the villages thereof: and they dwelt there.",
+            "mdText": "The Philistines also had invaded the cities of the low [country,](/place/shephelah_1074) and of the [south](/place/negeb_885) of Judah, and had taken [Beth-shemesh,](/place/beth-shemesh_234) and [Ajalon,](/place/aijalon_40) and [Gederoth,](/place/gederoth_453) and [Shocho](/place/socoh_1105) with the villages thereof, and [Timnah](/place/timnah_1164) with the villages thereof, [Gimzo](/place/gimzo_480) also and the villages thereof: and they dwelt there.",
             "peopleCount": 0,
             "places": [
                 "recrFG4qB1JRyXGSu",
@@ -331921,13 +331938,14 @@
                 "reclDeMC2ZcL7FsyA",
                 "recsX4et9ux7g07Zg",
                 "recw2errRDhNUlkXl",
-                "recocNih6Mr5ISN1d"
+                "recocNih6Mr5ISN1d",
+                "recsVeoJRPG9LxKBN"
             ],
-            "placesCount": 7,
+            "placesCount": 8,
             "yearNum": -741,
-            "richText": "The Philistines also had invaded the cities of the low [country](/place/shephelah_1074), and of the [south](/place/negeb_885) of Judah, and had taken [Beth-shemesh](/place/beth-shemesh_234), and [Ajalon](/place/aijalon_40), and [Gederoth](/place/gederoth_453), and Shocho with the villages thereof, and [Timnah](/place/timnah_1164) with the villages thereof, [Gimzo](/place/gimzo_480) also and the villages thereof: and they dwelt there.\n",
+            "richText": "The Philistines also had invaded the cities of the low [country](/place/shephelah_1074), and of the [south](/place/negeb_885) of Judah, and had taken [Beth-shemesh](/place/beth-shemesh_234), and [Ajalon](/place/aijalon_40), and [Gederoth](/place/gederoth_453), and [Shocho](/place/socoh_1105) with the villages thereof, and [Timnah](/place/timnah_1164) with the villages thereof, [Gimzo](/place/gimzo_480) also and the villages thereof: and they dwelt there.\n",
             "verseID": "14028018",
-            "modified": "2026-10-23T04:49:20.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "definitions": [
                 "recitQt7US6riaVS0",
                 "recrMaoLQ8YANp0Lu",
@@ -333837,17 +333855,20 @@
             ],
             "verseNum": "26",
             "verseText": "So there was great joy in Jerusalem: for since the time of Solomon the son of David king of Israel there was not the like in Jerusalem.",
-            "mdText": "So there was great joy in Jerusalem: for since the time of [Solomon](/person/solomon_2762) the son of [David](/person/david_994) king of Israel _there_ _was_ not the like in Jerusalem.",
+            "mdText": "So there was great joy in [Jerusalem:](/place/jerusalem_636) for since the time of [Solomon](/person/solomon_2762) the son of [David](/person/david_994) king of Israel _there_ _was_ not the like in [Jerusalem.](/place/jerusalem_636)",
             "people": [
                 "rec0BAacWSGBXZ0zI",
                 "rec1ZMFtfbEvoGC73"
             ],
             "peopleCount": 2,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": -725,
-            "richText": "So there was great joy in Jerusalem: for since the time of [Solomon](/person/solomon_2762) the son of [David](/person/david_994) king of Israel _there_ _was_ not the like in Jerusalem.\n",
+            "richText": "So there was great joy in [Jerusalem](/place/jerusalem_636): for since the time of [Solomon](/person/solomon_2762) the son of [David](/person/david_994) king of Israel _there_ _was_ not the like in [Jerusalem](/place/jerusalem_636).\n",
             "verseID": "14030026",
-            "modified": "2026-11-18T00:03:18.000Z"
+            "modified": "2026-11-28T19:29:33.000Z"
         }
     },
     {
@@ -333964,16 +333985,19 @@
             ],
             "verseNum": "4",
             "verseText": "Moreover he commanded the people that dwelt in Jerusalem to give the portion of the priests and the Levites, that they might be encouraged in the law of the LORD.",
-            "mdText": "Moreover he commanded the people that dwelt in Jerusalem to give the portion of the priests and the Levites, that they might be encouraged in the law of the [LORD.](/person/god_1324)",
+            "mdText": "Moreover he commanded the people that dwelt in [Jerusalem](/place/jerusalem_636) to give the portion of the priests and the Levites, that they might be encouraged in the law of the [LORD.](/person/god_1324)",
             "people": [
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": -725,
-            "richText": "Moreover he commanded the people that dwelt in Jerusalem to give the portion of the priests and the Levites, that they might be encouraged in the law of the [LORD](/person/god_1324).\n",
+            "richText": "Moreover he commanded the people that dwelt in [Jerusalem](/place/jerusalem_636) to give the portion of the priests and the Levites, that they might be encouraged in the law of the [LORD](/person/god_1324).\n",
             "verseID": "14031004",
-            "modified": "2026-11-17T23:58:15.000Z"
+            "modified": "2026-11-28T19:29:33.000Z"
         }
     },
     {
@@ -334495,16 +334519,19 @@
             ],
             "verseNum": "2",
             "verseText": "And when Hezekiah saw that Sennacherib was come, and that he was purposed to fight against Jerusalem,",
-            "mdText": "And when [Hezekiah](/person/hezekiah_1512) saw that [Sennacherib](/person/sennacherib_2489) was come, and that he was purposed to fight against Jerusalem,",
+            "mdText": "And when [Hezekiah](/person/hezekiah_1512) saw that [Sennacherib](/person/sennacherib_2489) was come, and that he was purposed to fight against [Jerusalem,](/place/jerusalem_636)",
             "people": [
                 "recNlVijtEIdQhAIm",
                 "reczabgSpj7QAzpHQ"
             ],
             "peopleCount": 2,
-            "placesCount": 0,
-            "richText": "And when [Hezekiah](/person/hezekiah_1512) saw that [Sennacherib](/person/sennacherib_2489) was come, and that he was purposed to fight against Jerusalem,\n",
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
+            "richText": "And when [Hezekiah](/person/hezekiah_1512) saw that [Sennacherib](/person/sennacherib_2489) was come, and that he was purposed to fight against [Jerusalem](/place/jerusalem_636),\n",
             "verseID": "14032002",
-            "modified": "2026-11-17T23:57:32.000Z"
+            "modified": "2026-11-28T19:29:39.000Z"
         }
     },
     {
@@ -334665,7 +334692,7 @@
             ],
             "verseNum": "9",
             "verseText": "After this did Sennacherib king of Assyria send his servants to Jerusalem, (but he himself laid siege against Lachish, and all his power with him,) unto Hezekiah king of Judah, and unto all Judah that were at Jerusalem, saying,",
-            "mdText": "After this did [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111) send his servants to Jerusalem, (but he _himself_ _laid_ _siege_ against [Lachish,](/place/lachish_711) and all his power with him,) unto [Hezekiah](/person/hezekiah_1512) king of Judah, and unto all Judah that _were_ at Jerusalem, saying,",
+            "mdText": "After this did [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111) send his servants to [Jerusalem,](/place/jerusalem_636) (but he _himself_ _laid_ _siege_ against [Lachish,](/place/lachish_711) and all his power with him,) unto [Hezekiah](/person/hezekiah_1512) king of Judah, and unto all Judah that _were_ at [Jerusalem,](/place/jerusalem_636) saying,",
             "people": [
                 "reczabgSpj7QAzpHQ",
                 "recNlVijtEIdQhAIm"
@@ -334673,13 +334700,14 @@
             "peopleCount": 2,
             "places": [
                 "recH30EhVzvnkXBTl",
-                "recIJFRcqI6KbKgXb"
+                "recIJFRcqI6KbKgXb",
+                "recL1WV82pXaRBQ59"
             ],
-            "placesCount": 2,
+            "placesCount": 3,
             "yearNum": -709,
-            "richText": "After this did [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111) send his servants to Jerusalem, (but he _himself_ _laid_ _siege_ against [Lachish](/place/lachish_711), and all his power with him), unto [Hezekiah](/person/hezekiah_1512) king of Judah, and unto all Judah that _were_ at Jerusalem, saying,\n",
+            "richText": "After this did [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111) send his servants to [Jerusalem](/place/jerusalem_636), (but he _himself_ _laid_ _siege_ against [Lachish](/place/lachish_711), and all his power with him), unto [Hezekiah](/person/hezekiah_1512) king of Judah, and unto all Judah that _were_ at [Jerusalem](/place/jerusalem_636), saying,\n",
             "verseID": "14032009",
-            "modified": "2026-11-17T23:56:02.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "definitions": [
                 "reccSjRwACzY85Ghf",
                 "recPMWWFccrBuuprU"
@@ -334699,19 +334727,20 @@
             ],
             "verseNum": "10",
             "verseText": "Thus saith Sennacherib king of Assyria, Whereon do ye trust, that ye abide in the siege in Jerusalem?",
-            "mdText": "Thus saith [Sennacherib](/person/sennacherib_2489) king of [Assyria,](/place/assyria_111) Whereon do ye trust, that ye abide in the siege in Jerusalem?",
+            "mdText": "Thus saith [Sennacherib](/person/sennacherib_2489) king of [Assyria,](/place/assyria_111) Whereon do ye trust, that ye abide in the siege in [Jerusalem?](/place/jerusalem_636)",
             "people": [
                 "reczabgSpj7QAzpHQ"
             ],
             "peopleCount": 1,
             "places": [
-                "recIJFRcqI6KbKgXb"
+                "recIJFRcqI6KbKgXb",
+                "recL1WV82pXaRBQ59"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -709,
-            "richText": "Thus saith [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111), Whereon do ye trust, that ye abide in the siege in Jerusalem?\n",
+            "richText": "Thus saith [Sennacherib](/person/sennacherib_2489) king of [Assyria](/place/assyria_111), Whereon do ye trust, that ye abide in the siege in [Jerusalem](/place/jerusalem_636)?\n",
             "verseID": "14032010",
-            "modified": "2026-11-17T23:58:33.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "definitions": [
                 "recPMWWFccrBuuprU"
             ]
@@ -334759,16 +334788,19 @@
             ],
             "verseNum": "12",
             "verseText": "Hath not the same Hezekiah taken away his high places and his altars, and commanded Judah and Jerusalem, saying, Ye shall worship before one altar, and burn incense upon it?",
-            "mdText": "Hath not the same [Hezekiah](/person/hezekiah_1512) taken away his high places and his altars, and commanded Judah and Jerusalem, saying, Ye shall worship before one altar, and burn incense upon it?",
+            "mdText": "Hath not the same [Hezekiah](/person/hezekiah_1512) taken away his high places and his altars, and commanded Judah and [Jerusalem,](/place/jerusalem_636) saying, Ye shall worship before one altar, and burn incense upon it?",
             "people": [
                 "recNlVijtEIdQhAIm"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": -709,
-            "richText": "Hath not the same [Hezekiah](/person/hezekiah_1512) taken away his high places and his altars, and commanded Judah and Jerusalem, saying, Ye shall worship before one altar, and burn incense upon it?\n",
+            "richText": "Hath not the same [Hezekiah](/person/hezekiah_1512) taken away his high places and his altars, and commanded Judah and [Jerusalem](/place/jerusalem_636), saying, Ye shall worship before one altar, and burn incense upon it?\n",
             "verseID": "14032012",
-            "modified": "2026-11-18T00:05:56.000Z"
+            "modified": "2026-11-28T19:29:39.000Z"
         }
     },
     {
@@ -334909,13 +334941,16 @@
             ],
             "verseNum": "18",
             "verseText": "Then they cried with a loud voice in the Jews\u2019 speech unto the people of Jerusalem that were on the wall, to affright them, and to trouble them; that they might take the city.",
-            "mdText": "Then they cried with a loud voice in the Jews\u2019 speech unto the people of Jerusalem that _were_ on the wall, to affright them, and to trouble them; that they might take the city.",
+            "mdText": "Then they cried with a loud voice in the Jews\u2019 speech unto the people of [Jerusalem](/place/jerusalem_636) that _were_ on the wall, to affright them, and to trouble them; that they might take the city.",
             "peopleCount": 0,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": -709,
-            "richText": "Then they cried with a loud voice in the Jews\u2019 speech unto the people of Jerusalem that _were_ on the wall, to affright them, and to trouble them; that they might take the city.\n",
+            "richText": "Then they cried with a loud voice in the Jews\u2019 speech unto the people of [Jerusalem](/place/jerusalem_636) that _were_ on the wall, to affright them, and to trouble them; that they might take the city.\n",
             "verseID": "14032018",
-            "modified": "2026-10-13T03:30:05.000Z"
+            "modified": "2026-11-28T19:29:39.000Z"
         }
     },
     {
@@ -340589,18 +340624,19 @@
             ],
             "verseNum": "59",
             "verseText": "And these were they which went up from Telmelah, Telharsa, Cherub, Addan, and Immer: but they could not shew their father\u2019s house, and their seed, whether they were of Israel:",
-            "mdText": "And these _were_ they which went up from [Tel-melah,](/place/tel-melah_1148) [Tel-harsa,](/place/tel-harsha_1147) [Cherub,](/place/cherub_287) Addan, _and_ [Immer:](/place/immer_596) but they could not shew their father\u2019s house, and their seed, whether they _were_ of Israel:",
+            "mdText": "And these _were_ they which went up from [Tel-melah,](/place/tel-melah_1148) [Tel-harsa,](/place/tel-harsha_1147) [Cherub,](/place/cherub_287) [Addan,](/place/addon_25) _and_ [Immer:](/place/immer_596) but they could not shew their father\u2019s house, and their seed, whether they _were_ of Israel:",
             "peopleCount": 0,
             "places": [
                 "recJW9SAwTJ9dnLeJ",
                 "recMDo1B27Zp8sbBs",
                 "recP4pruL0bFAEipt",
-                "recjyykH1XegxAjRz"
+                "recjyykH1XegxAjRz",
+                "reczHqVVeyk0FqeXR"
             ],
-            "placesCount": 4,
-            "richText": "And these _were_ they which went up from [Tel-melah](/place/tel-melah_1148), [Tel-harsa](/place/tel-harsha_1147), [Cherub](/place/cherub_287), Addan, _and_ [Immer](/place/immer_596): but they could not shew their father\u2019s house, and their seed, whether they _were_ of Israel:\n",
+            "placesCount": 5,
+            "richText": "And these _were_ they which went up from [Tel-melah](/place/tel-melah_1148), [Tel-harsa](/place/tel-harsha_1147), [Cherub](/place/cherub_287), [Addan](/place/addon_25), _and_ [Immer](/place/immer_596): but they could not shew their father\u2019s house, and their seed, whether they _were_ of Israel:\n",
             "verseID": "15002059",
-            "modified": "2026-11-14T19:54:24.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recOybRzX2OkVjb7v"
             ],
@@ -357412,17 +357448,18 @@
             ],
             "verseNum": "29",
             "verseText": "And at Enrimmon, and at Zareah, and at Jarmuth,",
-            "mdText": "And at [En-rimmon,](/place/en-rimmon_394) and at Zareah, and at [Jarmuth,](/place/jarmuth_624)",
+            "mdText": "And at [En-rimmon,](/place/en-rimmon_394) and at [Zareah,](/place/zorah_1275) and at [Jarmuth,](/place/jarmuth_624)",
             "peopleCount": 0,
             "places": [
                 "recDMTimTdm1RBxd5",
-                "recYdVr4FVGjduAvu"
+                "recYdVr4FVGjduAvu",
+                "recTzP6VykOhwetgm"
             ],
-            "placesCount": 2,
+            "placesCount": 3,
             "yearNum": -444,
-            "richText": "And at [En-rimmon](/place/en-rimmon_394), and at Zareah, and at [Jarmuth](/place/jarmuth_624),\n",
+            "richText": "And at [En-rimmon](/place/en-rimmon_394), and at [Zareah](/place/zorah_1275), and at [Jarmuth](/place/jarmuth_624),\n",
             "verseID": "16011029",
-            "modified": "2026-10-23T04:47:19.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "definitions": [
                 "rec51Yz0BXRTV0Rrb",
                 "recMz4AtmjPlpF50B"
@@ -493917,16 +493954,19 @@
             ],
             "verseNum": "33",
             "verseText": "For Tophet is ordained of old; yea, for the king it is prepared; he hath made it deep and large: the pile thereof is fire and much wood; the breath of the LORD, like a stream of brimstone, doth kindle it.",
-            "mdText": "For Tophet _is_ ordained of old; yea, for the king it is prepared; he hath made _it_ deep _and_ large: the pile thereof _is_ fire and much wood; the breath of the [LORD,](/person/god_1324) like a stream of brimstone, doth kindle it.",
+            "mdText": "For [Tophet](/place/topheth_1176) _is_ ordained of old; yea, for the king it is prepared; he hath made _it_ deep _and_ large: the pile thereof _is_ fire and much wood; the breath of the [LORD,](/person/god_1324) like a stream of brimstone, doth kindle it.",
             "people": [
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "rec4usYdsZVP42UId"
+            ],
+            "placesCount": 1,
             "yearNum": -712,
-            "richText": "For Tophet _is_ ordained of old; yea, for the king it is prepared; he hath made _it_ deep _and_ large: the pile thereof _is_ fire and much wood; the breath of the [LORD](/person/god_1324), like a stream of brimstone, doth kindle it.\n",
+            "richText": "For [Tophet](/place/topheth_1176) _is_ ordained of old; yea, for the king it is prepared; he hath made _it_ deep _and_ large: the pile thereof _is_ fire and much wood; the breath of the [LORD](/person/god_1324), like a stream of brimstone, doth kindle it.\n",
             "verseID": "23030033",
-            "modified": "2026-11-18T00:02:27.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recQ1bj3p4Lj5MYY6"
             ]
@@ -497873,18 +497913,21 @@
             ],
             "verseNum": "38",
             "verseText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword; and they escaped into the land of Armenia: and Esarhaddon his son reigned in his stead.",
-            "mdText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword; and they escaped into the land of Armenia: and [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.",
+            "mdText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword; and they escaped into the land of [Armenia:](/place/ararat_86) and [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.",
             "people": [
                 "recABuWPq8eOLUHqI",
                 "recibew2LuKVxgRy3",
                 "recsh9hpgxj5TEej4"
             ],
             "peopleCount": 3,
-            "placesCount": 0,
+            "places": [
+                "recCn3rjVhgRbVWqk"
+            ],
+            "placesCount": 1,
             "yearNum": -709,
-            "richText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword; and they escaped into the land of Armenia: and [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.\n",
+            "richText": "And it came to pass, as he was worshipping in the house of Nisroch his god, that [Adrammelech](/person/adrammelech_104) and [Sharezer](/person/sharezer_2559) his sons smote him with the sword; and they escaped into the land of [Armenia](/place/ararat_86): and [Esar-haddon](/person/esar-haddon_1215) his son reigned in his stead.\n",
             "verseID": "23037038",
-            "modified": "2026-11-17T23:59:00.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recQ1bj3p4Lj5MYY6"
             ],
@@ -513840,16 +513883,17 @@
             ],
             "verseNum": "16",
             "verseText": "Also the children of Noph and Tahapanes have broken the crown of thy head.",
-            "mdText": "Also the children of [Noph](/place/memphis_779) and Tahapanes have broken the crown of thy head.",
+            "mdText": "Also the children of [Noph](/place/memphis_779) and [Tahapanes](/place/tahpanhes_1133) have broken the crown of thy head.",
             "peopleCount": 0,
             "places": [
-                "recHAv7LzOUc4wj2r"
+                "recHAv7LzOUc4wj2r",
+                "rec7RMIt09whPuuSU"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -628,
-            "richText": "Also the children of [Noph](/place/memphis_779) and Tahapanes have broken the crown of thy head.\n",
+            "richText": "Also the children of [Noph](/place/memphis_779) and [Tahapanes](/place/tahpanhes_1133) have broken the crown of thy head.\n",
             "verseID": "24002016",
-            "modified": "2026-10-23T04:48:01.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "rec5pDuWtEaOK7ehk"
             ],
@@ -518631,13 +518675,16 @@
             ],
             "verseNum": "5",
             "verseText": "Why then is this people of Jerusalem slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return.",
-            "mdText": "Why _then_ is this people of Jerusalem slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return.",
+            "mdText": "Why _then_ is this people of [Jerusalem](/place/jerusalem_636) slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return.",
             "peopleCount": 0,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": -609,
-            "richText": "Why _then_ is this people of Jerusalem slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return.\n",
+            "richText": "Why _then_ is this people of [Jerusalem](/place/jerusalem_636) slidden back by a perpetual backsliding? they hold fast deceit, they refuse to return.\n",
             "verseID": "24008005",
-            "modified": "2026-10-13T03:44:37.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "rec5pDuWtEaOK7ehk"
             ]
@@ -546978,19 +547025,20 @@
             ],
             "verseNum": "41",
             "verseText": "Kerioth is taken, and the strong holds are surprised, and the mighty men\u2019s hearts in Moab at that day shall be as the heart of a woman in her pangs.",
-            "mdText": "Kerioth is taken, and the strong holds are surprised, and the mighty men\u2019s hearts in [Moab](/person/moab_2103) at that day shall be as the heart of a woman in her pangs.",
+            "mdText": "[Kerioth](/place/kerioth_683) is taken, and the strong holds are surprised, and the mighty men\u2019s hearts in [Moab](/person/moab_2103) at that day shall be as the heart of a woman in her pangs.",
             "people": [
                 "rec3qiPi8JN2h86Mj"
             ],
             "peopleCount": 1,
             "places": [
-                "recUn6eVJDoG4xI0j"
+                "recUn6eVJDoG4xI0j",
+                "recj5Vo2Mp3zHCXA6"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -583,
-            "richText": "Kerioth is taken, and the strong holds are surprised, and the mighty men\u2019s hearts in [Moab](/person/moab_2103) at that day shall be as the heart of a woman in her pangs.\n",
+            "richText": "[Kerioth](/place/kerioth_683) is taken, and the strong holds are surprised, and the mighty men\u2019s hearts in [Moab](/person/moab_2103) at that day shall be as the heart of a woman in her pangs.\n",
             "verseID": "24048041",
-            "modified": "2026-11-17T23:54:33.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "rec5pDuWtEaOK7ehk"
             ]
@@ -578435,19 +578483,19 @@
             ],
             "peopleCount": 2,
             "places": [
-                "recSnkixSwHw1Vdlh"
+                "recYCmiFv6zLQJNak",
+                "recqcq8eIh3EAz3DG"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": -586,
             "richText": "There _is_ [Meshech](/person/meshech_2012), [Tubal](/person/tubal_2883), and all her multitude: her graves _are_ round about him: all of them uncircumcised, slain by the sword, though they caused their terror in the land of the living.\n",
             "verseID": "26032026",
-            "modified": "2026-11-18T00:02:31.000Z",
+            "modified": "2026-11-28T20:26:18.000Z",
             "event": [
                 "recGUuZfUbylFAytG"
             ],
             "definitions": [
                 "recHgLmuAsPte3iy6",
-                "rec7HmsB5sNFrXiOo",
                 "recBlalQMkZIHwJGP"
             ]
         }
@@ -604525,16 +604573,19 @@
             ],
             "verseNum": "13",
             "verseText": "Ephraim, as I saw Tyrus, is planted in a pleasant place: but Ephraim shall bring forth his children to the murderer.",
-            "mdText": "[Ephraim,](/person/ephraim_1206) as I saw Tyrus, _is_ planted in a pleasant place: but [Ephraim](/person/ephraim_1206) shall bring forth his children to the murderer.",
+            "mdText": "[Ephraim,](/person/ephraim_1206) as I saw [Tyrus,](/place/tyre_1184) _is_ planted in a pleasant place: but [Ephraim](/person/ephraim_1206) shall bring forth his children to the murderer.",
             "people": [
                 "recEtv9ql7Hh4XAW4"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "reco9Wc4YyNXZq43z"
+            ],
+            "placesCount": 1,
             "yearNum": -759,
-            "richText": "[Ephraim](/person/ephraim_1206), as I saw Tyrus, _is_ planted in a pleasant place: but [Ephraim](/person/ephraim_1206) shall bring forth his children to the murderer.\n",
+            "richText": "[Ephraim](/person/ephraim_1206), as I saw [Tyrus](/place/tyre_1184), _is_ planted in a pleasant place: but [Ephraim](/person/ephraim_1206) shall bring forth his children to the murderer.\n",
             "verseID": "28009013",
-            "modified": "2026-11-18T00:03:27.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recekTocE5mIkvDEk"
             ]
@@ -612337,16 +612388,18 @@
             ],
             "verseNum": "14",
             "verseText": "They that swear by the sin of Samaria, and say, Thy god, O Dan, liveth; and, The manner of Beersheba liveth; even they shall fall, and never rise up again.",
-            "mdText": "They that swear by the sin of Samaria, and say, Thy god, O [Dan,](/person/dan_973) liveth; and, The manner of Beer-sheba liveth; even they shall fall, and never rise up again.",
-            "people": [
-                "recwqzXQjpmdyyW9y"
+            "mdText": "They that swear by the sin of [Samaria,](/place/samaria_1022) and say, Thy god, O [Dan,](/place/dan_323) liveth; and, The manner of [Beer-sheba](/place/beersheba_170) liveth; even they shall fall, and never rise up again.",
+            "peopleCount": 0,
+            "places": [
+                "rectrAkGtrZH5LMp8",
+                "recEP3QZ3HUmIkv4Q",
+                "recwFUncFiNWPsPWN"
             ],
-            "peopleCount": 1,
-            "placesCount": 0,
+            "placesCount": 3,
             "yearNum": -786,
-            "richText": "They that swear by the sin of Samaria, and say, Thy god, O [Dan](/person/dan_973), liveth; and, The manner of Beer-sheba liveth; even they shall fall, and never rise up again.\n",
+            "richText": "They that swear by the sin of [Samaria](/place/samaria_1022), and say, Thy god, O [Dan](/place/dan_323), liveth; and, The manner of [Beer-sheba](/place/beersheba_170) liveth; even they shall fall, and never rise up again.\n",
             "verseID": "30008014",
-            "modified": "2026-11-17T23:59:02.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "rec0MJooZFfHsxW1N"
             ],
@@ -632301,16 +632354,19 @@
             ],
             "verseNum": "18",
             "verseText": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not.",
-            "mdText": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, [Rachel](/person/rachel_2386) weeping _for_ her children, and would not be comforted, because they are not.",
+            "mdText": "In [Rama](/place/ramah_972) was there a voice heard, lamentation, and weeping, and great mourning, [Rachel](/person/rachel_2386) weeping _for_ her children, and would not be comforted, because they are not.",
             "people": [
                 "recT2Tm2K5XORGnbx"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "rectFOmd9oBb0DoQ1"
+            ],
+            "placesCount": 1,
             "yearNum": -3,
-            "richText": "In Rama was there a voice heard, lamentation, and weeping, and great mourning, [Rachel](/person/rachel_2386) weeping _for_ her children, and would not be comforted, because they are not.\n",
+            "richText": "In [Rama](/place/ramah_972) was there a voice heard, lamentation, and weeping, and great mourning, [Rachel](/person/rachel_2386) weeping _for_ her children, and would not be comforted, because they are not.\n",
             "verseID": "40002018",
-            "modified": "2026-11-17T23:58:24.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "rec78vW2GDruKkctf"
             ],
@@ -666738,12 +666794,16 @@
             ],
             "verseNum": "11",
             "verseText": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for Sodom and Gomorrha in the day of judgment, than for that city.",
-            "mdText": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for Sodom and Gomorrha in the day of judgment, than for that city.",
+            "mdText": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for [Sodom](/place/sodom_1107) and [Gomorrha](/place/gomorrah_489) in the day of judgment, than for that city.",
             "peopleCount": 0,
-            "placesCount": 0,
-            "richText": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for Sodom and Gomorrha in the day of judgment, than for that city.\n",
+            "places": [
+                "rec34nlC2Rt0dlYyu",
+                "recEwQ7ucCWe9yVvi"
+            ],
+            "placesCount": 2,
+            "richText": "And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for [Sodom](/place/sodom_1107) and [Gomorrha](/place/gomorrah_489) in the day of judgment, than for that city.\n",
             "verseID": "41006011",
-            "modified": "2022-03-15T21:23:02.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "rec6tRRdOlOUY9UNN"
             ]
@@ -678040,17 +678100,20 @@
             ],
             "verseNum": "67",
             "verseText": "And when she saw Peter warming himself, she looked upon him, and said, And thou also wast with Jesus of Nazareth.",
-            "mdText": "And when she saw [Peter](/person/peter_2745) warming himself, she looked upon him, and said, And thou also wast with [Jesus](/person/jesus_905) of Nazareth.",
+            "mdText": "And when she saw [Peter](/person/peter_2745) warming himself, she looked upon him, and said, And thou also wast with [Jesus](/person/jesus_905) of [Nazareth.](/place/nazareth_878)",
             "people": [
                 "recX9MMADoVI2CSP1",
                 "recgkFqZovgbr3pAi"
             ],
             "peopleCount": 2,
-            "placesCount": 0,
+            "places": [
+                "recmRfnw4XzPBH9jc"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "And when she saw [Peter](/person/peter_2745) warming himself, she looked upon him, and said, And thou also wast with [Jesus](/person/jesus_905) of Nazareth.\n",
+            "richText": "And when she saw [Peter](/person/peter_2745) warming himself, she looked upon him, and said, And thou also wast with [Jesus](/person/jesus_905) of [Nazareth](/place/nazareth_878).\n",
             "verseID": "41014067",
-            "modified": "2026-11-17T23:56:22.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recP6WhPl8eV4tavO",
                 "recmXmhZt51doQu7o"
@@ -686581,13 +686644,16 @@
             ],
             "verseNum": "44",
             "verseText": "And he preached in the synagogues of Galilee.",
-            "mdText": "And he preached in the synagogues of Galilee.",
+            "mdText": "And he preached in the synagogues of [Galilee.](/place/galilee_433)",
             "peopleCount": 0,
-            "placesCount": 0,
+            "places": [
+                "recmL1lWBqWP3mAq3"
+            ],
+            "placesCount": 1,
             "yearNum": 27,
-            "richText": "And he preached in the synagogues of Galilee.\n",
+            "richText": "And he preached in the synagogues of [Galilee](/place/galilee_433).\n",
             "verseID": "42004044",
-            "modified": "2026-10-23T04:47:29.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "rechbRJbRUie1YGOk"
             ],
@@ -695828,16 +695894,19 @@
             ],
             "verseNum": "32",
             "verseText": "The men of Nineve shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of Jonas; and, behold, a greater than Jonas is here.",
-            "mdText": "The men of Nineve shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of [Jonas;](/person/jonah_1689) and, behold, a greater than [Jonas](/person/jonah_1689) _is_ here.",
+            "mdText": "The men of [Nineve](/place/nineveh_899) shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of [Jonas;](/person/jonah_1689) and, behold, a greater than [Jonas](/person/jonah_1689) _is_ here.",
             "people": [
                 "recDDzG65U8UNAY4h"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "rec5WK4QGcKa48pA6"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "The men of Nineve shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of [Jonas](/person/jonah_1689); and, behold, a greater than [Jonas](/person/jonah_1689) _is_ here.\n",
+            "richText": "The men of [Nineve](/place/nineveh_899) shall rise up in the judgment with this generation, and shall condemn it: for they repented at the preaching of [Jonas](/person/jonah_1689); and, behold, a greater than [Jonas](/person/jonah_1689) _is_ here.\n",
             "verseID": "42011032",
-            "modified": "2026-11-17T23:56:15.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recqkOAX88FDIN0ee"
             ]
@@ -709599,16 +709668,19 @@
             ],
             "verseNum": "6",
             "verseText": "When Pilate heard of Galilee, he asked whether the man were a Galilaean.",
-            "mdText": "When [Pilate](/person/pilate_2365) heard of Galilee, he asked whether the man were a Galilaean.",
+            "mdText": "When [Pilate](/person/pilate_2365) heard of [Galilee,](/place/galilee_433) he asked whether the man were a Galilaean.",
             "people": [
                 "reczuS92gSUORr83E"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "recmL1lWBqWP3mAq3"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "When [Pilate](/person/pilate_2365) heard of Galilee, he asked whether the man were a Galilaean.\n",
+            "richText": "When [Pilate](/person/pilate_2365) heard of [Galilee](/place/galilee_433), he asked whether the man were a Galilaean.\n",
             "verseID": "42023006",
-            "modified": "2026-11-18T00:05:20.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recUlD55WynUKdHAo",
                 "recmXmhZt51doQu7o"
@@ -712417,16 +712489,19 @@
             ],
             "verseNum": "49",
             "verseText": "And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.",
-            "mdText": "And, behold, I send the promise of my [Father](/person/god_1324) upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.",
+            "mdText": "And, behold, I send the promise of my [Father](/person/god_1324) upon you: but tarry ye in the city of [Jerusalem,](/place/jerusalem_636) until ye be endued with power from on high.",
             "people": [
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 1,
-            "placesCount": 0,
+            "places": [
+                "recL1WV82pXaRBQ59"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "And, behold, I send the promise of my [Father](/person/god_1324) upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.\n",
+            "richText": "And, behold, I send the promise of my [Father](/person/god_1324) upon you: but tarry ye in the city of [Jerusalem](/place/jerusalem_636), until ye be endued with power from on high.\n",
             "verseID": "42024049",
-            "modified": "2026-11-18T00:05:14.000Z",
+            "modified": "2026-11-28T19:29:39.000Z",
             "event": [
                 "recwQXXtK8ZbnYuIJ",
                 "recmXmhZt51doQu7o"
@@ -721927,17 +722002,20 @@
             ],
             "verseNum": "42",
             "verseText": "Hath not the scripture said, That Christ cometh of the seed of David, and out of the town of Bethlehem, where David was?",
-            "mdText": "Hath not the scripture said, That [Christ](/person/jesus_905) cometh of the seed of [David,](/person/david_994) and out of the town of Bethlehem, where [David](/person/david_994) was?",
+            "mdText": "Hath not the scripture said, That [Christ](/person/jesus_905) cometh of the seed of [David,](/person/david_994) and out of the town of [Bethlehem,](/place/bethlehem_218) where [David](/person/david_994) was?",
             "people": [
                 "rec1ZMFtfbEvoGC73",
                 "recgkFqZovgbr3pAi"
             ],
             "peopleCount": 2,
-            "placesCount": 0,
+            "places": [
+                "rec81f3wE4gATsRRE"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "Hath not the scripture said, That [Christ](/person/jesus_905) cometh of the seed of [David](/person/david_994), and out of the town of Bethlehem, where [David](/person/david_994) was?\n",
+            "richText": "Hath not the scripture said, That [Christ](/person/jesus_905) cometh of the seed of [David](/person/david_994), and out of the town of [Bethlehem](/place/bethlehem_218), where [David](/person/david_994) was?\n",
             "verseID": "43007042",
-            "modified": "2026-11-18T00:04:26.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recZcjp3TlQQqapTX"
             ]
@@ -743515,20 +743593,21 @@
             ],
             "verseNum": "2",
             "verseText": "And he said, Men, brethren, and fathers, hearken; The God of glory appeared unto our father Abraham, when he was in Mesopotamia, before he dwelt in Charran,",
-            "mdText": "And he said, Men, brethren, and fathers, hearken; The [God](/person/god_1324) of glory appeared unto our father [Abraham,](/person/abraham_58) when he was in [Mesopotamia,](/place/mesopotamia_790) before he dwelt in Charran,",
+            "mdText": "And he said, Men, brethren, and fathers, hearken; The [God](/person/god_1324) of glory appeared unto our father [Abraham,](/person/abraham_58) when he was in [Mesopotamia,](/place/mesopotamia_790) before he dwelt in [Charran,](/place/haran_527)",
             "people": [
                 "reccdFYIq50NyxNej",
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 2,
             "places": [
-                "rec8Dy0OPNtiTqsoS"
+                "rec8Dy0OPNtiTqsoS",
+                "recyuzIRhPm1IFEu0"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": 33,
-            "richText": "And he said, Men, brethren, and fathers, hearken; The [God](/person/god_1324) of glory appeared unto our father [Abraham](/person/abraham_58), when he was in [Mesopotamia](/place/mesopotamia_790), before he dwelt in Charran,\n",
+            "richText": "And he said, Men, brethren, and fathers, hearken; The [God](/person/god_1324) of glory appeared unto our father [Abraham](/person/abraham_58), when he was in [Mesopotamia](/place/mesopotamia_790), before he dwelt in [Charran](/place/haran_527),\n",
             "verseID": "44007002",
-            "modified": "2026-11-18T00:02:19.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recNZVX1qwBc7F9AU"
             ],
@@ -743576,13 +743655,16 @@
             ],
             "verseNum": "4",
             "verseText": "Then came he out of the land of the Chaldaeans, and dwelt in Charran: and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.",
-            "mdText": "Then came he out of the land of the Chaldaeans, and dwelt in Charran: and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.",
+            "mdText": "Then came he out of the land of the Chaldaeans, and dwelt in [Charran:](/place/haran_527) and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.",
             "peopleCount": 0,
-            "placesCount": 0,
+            "places": [
+                "recyuzIRhPm1IFEu0"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "Then came he out of the land of the Chaldaeans, and dwelt in Charran: and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.\n",
+            "richText": "Then came he out of the land of the Chaldaeans, and dwelt in [Charran](/place/haran_527): and from thence, when his father was dead, he removed him into this land, wherein ye now dwell.\n",
             "verseID": "44007004",
-            "modified": "2020-08-27T01:34:36.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recNZVX1qwBc7F9AU"
             ]
@@ -743935,18 +744017,21 @@
             ],
             "verseNum": "16",
             "verseText": "And were carried over into Sychem, and laid in the sepulchre that Abraham bought for a sum of money of the sons of Emmor the father of Sychem.",
-            "mdText": "And were carried over into [Sychem,](/person/shechem_2588) and laid in the sepulchre that [Abraham](/person/abraham_58) bought for a sum of money of the sons of [Emmor](/person/hamor_1365) _the_ _father_ of [Sychem.](/person/shechem_2588)",
+            "mdText": "And were carried over into [Sychem,](/place/shechem_1069) and laid in the sepulchre that [Abraham](/person/abraham_58) bought for a sum of money of the sons of [Emmor](/person/hamor_1365) _the_ _father_ of [Sychem.](/person/shechem_2588)",
             "people": [
                 "recfDNqHzhyepDV2z",
                 "reccdFYIq50NyxNej",
                 "rec695igxX8mX64XC"
             ],
             "peopleCount": 3,
-            "placesCount": 0,
+            "places": [
+                "recUySlrBva4ffoVs"
+            ],
+            "placesCount": 1,
             "yearNum": 33,
-            "richText": "And were carried over into [Sychem](/person/shechem_2588), and laid in the sepulchre that [Abraham](/person/abraham_58) bought for a sum of money of the sons of [Emmor](/person/hamor_1365) _the_ _father_ of [Sychem](/person/shechem_2588).\n",
+            "richText": "And were carried over into [Sychem](/place/shechem_1069), and laid in the sepulchre that [Abraham](/person/abraham_58) bought for a sum of money of the sons of [Emmor](/person/hamor_1365) _the_ _father_ of [Sychem](/person/shechem_2588).\n",
             "verseID": "44007016",
-            "modified": "2026-11-18T00:00:17.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "event": [
                 "recNZVX1qwBc7F9AU"
             ],
@@ -759764,7 +759849,7 @@
             ],
             "verseNum": "4",
             "verseText": "And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus.",
-            "mdText": "And there accompanied him into Asia [Sopater](/person/sopater_2770) of Berea; and of the Thessalonians, [Aristarchus](/person/aristarchus_306) and [Secundus;](/person/secundus_2482) and [Gaius](/person/gaius_1270) of [Derbe,](/place/derbe_330) and [Timotheus;](/person/timotheus_2863) and of Asia, [Tychicus](/person/tychicus_2885) and [Trophimus.](/person/trophimus_2880)",
+            "mdText": "And there accompanied him into [Asia](/place/asia_108) [Sopater](/person/sopater_2770) of Berea; and of the Thessalonians, [Aristarchus](/person/aristarchus_306) and [Secundus;](/person/secundus_2482) and [Gaius](/person/gaius_1270) of [Derbe,](/place/derbe_330) and [Timotheus;](/person/timotheus_2863) and of [Asia,](/place/asia_108) [Tychicus](/person/tychicus_2885) and [Trophimus.](/person/trophimus_2880)",
             "people": [
                 "recgcmzon0jqDT74V",
                 "recFAk8M3Dk8tn9Xo",
@@ -759776,13 +759861,14 @@
             ],
             "peopleCount": 7,
             "places": [
-                "recMQPFxBneofA9nV"
+                "recMQPFxBneofA9nV",
+                "recpCMN0bRpzByjaR"
             ],
-            "placesCount": 1,
+            "placesCount": 2,
             "yearNum": 60,
-            "richText": "And there accompanied him into Asia [Sopater](/person/sopater_2770) of Berea; and of the Thessalonians, [Aristarchus](/person/aristarchus_306) and [Secundus](/person/secundus_2482); and [Gaius](/person/gaius_1270) of [Derbe](/place/derbe_330), and [Timotheus](/person/timotheus_2863); and of Asia, [Tychicus](/person/tychicus_2885) and [Trophimus](/person/trophimus_2880).\n",
+            "richText": "And there accompanied him into [Asia](/place/asia_108) [Sopater](/person/sopater_2770) of Berea; and of the Thessalonians, [Aristarchus](/person/aristarchus_306) and [Secundus](/person/secundus_2482); and [Gaius](/person/gaius_1270) of [Derbe](/place/derbe_330), and [Timotheus](/person/timotheus_2863); and of [Asia](/place/asia_108), [Tychicus](/person/tychicus_2885) and [Trophimus](/person/trophimus_2880).\n",
             "verseID": "44020004",
-            "modified": "2026-11-18T00:03:37.000Z",
+            "modified": "2026-11-28T19:29:33.000Z",
             "event": [
                 "recGXoNtdiKu28Wff",
                 "rec4bAiAcAOo9mPwO"
@@ -778736,20 +778822,20 @@
             ],
             "verseNum": "5",
             "verseText": "Likewise greet the church that is in their house. Salute my wellbeloved Epaenetus, who is the firstfruits of Achaia unto Christ.",
-            "mdText": "Likewise _greet_ the church that is in their house. Salute my wellbeloved [Epaenetus,](/person/epaenetus_1194) who is the firstfruits of [Achaia](/place/asia_108) unto [Christ.](/person/jesus_905)",
+            "mdText": "Likewise _greet_ the church that is in their house. Salute my wellbeloved [Epaenetus,](/person/epaenetus_1194) who is the firstfruits of [Achaia](/place/achaia_16) unto [Christ.](/person/jesus_905)",
             "people": [
                 "rece8Ss613KiPaO9N",
                 "recgkFqZovgbr3pAi"
             ],
             "peopleCount": 2,
             "places": [
-                "recpCMN0bRpzByjaR"
+                "recj2XUqaJxCKA6qs"
             ],
             "placesCount": 1,
             "yearNum": 60,
-            "richText": "Likewise _greet_ the church that is in their house. Salute my wellbeloved [Epaenetus](/person/epaenetus_1194), who is the firstfruits of [Achaia](/place/asia_108) unto [Christ](/person/jesus_905).\n",
+            "richText": "Likewise _greet_ the church that is in their house. Salute my wellbeloved [Epaenetus](/person/epaenetus_1194), who is the firstfruits of [Achaia](/place/achaia_16) unto [Christ](/person/jesus_905).\n",
             "verseID": "45016005",
-            "modified": "2026-11-17T23:57:54.000Z",
+            "modified": "2026-11-28T20:18:11.000Z",
             "definitions": [
                 "recaPiLywHDolMR7I"
             ]
