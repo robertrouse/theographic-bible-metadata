@@ -387,7 +387,7 @@
     - { record: recMYdxLC2GjLRomD, field: writers, not_matches: ", " }
   rule: null
   found: { date: 2026-09-15, by: "theographic-web CP-01 normalizer", sha: cfb1c48 }
-  fixed: { date: 2026-11-28, sha: null }
+  fixed: { date: 2026-11-28, sha: 83de125 }
   github: 49
   affects: [theographic-web]
   notes: >-
@@ -936,7 +936,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-07, by: "geo consistency check (Airtable vs geo/bible-places.geojson)", sha: 4af2272ffcc5c77621e3877c7567b742adb0824f }
-  fixed: { date: 2026-11-24, sha: null }
+  fixed: { date: 2026-11-24, sha: 83de125 }
   github: null
   affects: [geo]
   notes: >-
@@ -2854,7 +2854,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-14, by: "DQ-0064 post-switch GeoJSON comparison", sha: 014222a }
-  fixed: { date: 2026-11-24, sha: null }
+  fixed: { date: 2026-11-24, sha: 83de125 }
   github: null
   affects: [geo]
   notes: >-
@@ -3536,7 +3536,7 @@
     - { record: recZ1bQRi7RutQSYV, field: pleiadesUri, not_contains: "727117" }
   rule: null
   found: { date: 2026-11-20, by: "GitHub issue #121 (Christian Pure, bible-places v1.2.0), verified", sha: 317e1c2 }
-  fixed: { date: 2026-11-20, sha: null }
+  fixed: { date: 2026-11-20, sha: 83de125 }
   github: 121
   affects: [theographic-web]
   notes: >-
@@ -3758,7 +3758,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-20, by: "GitHub issue #121 (Christian Pure, bible-places v1.2.0), verified", sha: 317e1c2 }
-  fixed: { date: 2026-11-25, sha: null }
+  fixed: { date: 2026-11-25, sha: 83de125 }
   github: 121
   affects: [theographic-web, geo]
   notes: >-
@@ -4282,7 +4282,7 @@
     - { record: rectD6CkMVptyimaA, field: mother, contains: reci8SZXukI5B2duF }
   rule: null
   found: { date: 2026-11-21, by: "TIPNR people cross-check (STEPBible TIPNR, 24 Oct 2026 file)", sha: a8a7a94 }
-  fixed: { date: 2026-11-28, sha: null }
+  fixed: { date: 2026-11-28, sha: 83de125 }
   github: null
   affects: [theographic-web]
   notes: >-
@@ -5032,7 +5032,7 @@
     - { record: recIfDBpgcDqrLwwu, field: openBibleUri, matches: "aba3717$" }
   rule: openbible-id-matches-verses (proposed)
   found: { date: 2026-11-23, by: "Revised TIPNR cross-check (pre-publication TIPNR shared by David Instone-Brewer after STEPBible-Data #81)", sha: 95c381d }
-  fixed: { date: 2026-11-24, sha: null }
+  fixed: { date: 2026-11-24, sha: 83de125 }
   github: null
   affects: [theographic-web, geo]
   notes: >-
@@ -5487,7 +5487,7 @@
     - { record: recnwtoQVgmyzMCfa, field: places, contains: recQea8xEa8yZBFdt }
   rule: null
   found: { date: 2026-11-23, by: "Revised TIPNR cross-check (pre-publication TIPNR shared by David Instone-Brewer after STEPBible-Data #81)", sha: 95c381d }
-  fixed: { date: 2026-11-28, sha: null }
+  fixed: { date: 2026-11-28, sha: 74e78a2 }
   github: null
   affects: [theographic-web]
   notes: >-
@@ -5595,7 +5595,7 @@
     - { record: recPs5iURWMiCpwFb, field: mdText, matches: "/place/beersheba_170" }
   rule: kjv-place-name-untagged (proposed)
   found: { date: 2026-11-23, by: "Revised TIPNR cross-check (pre-publication TIPNR shared by David Instone-Brewer after STEPBible-Data #81)", sha: 95c381d }
-  fixed: { date: 2026-11-28, sha: null }
+  fixed: { date: 2026-11-28, sha: 74e78a2 }
   github: null
   affects: [theographic-web]
   notes: >-
@@ -6482,7 +6482,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-25, by: "History Globe", sha: a22047fe }
-  fixed: { date: 2026-11-25, sha: null }
+  fixed: { date: 2026-11-25, sha: 83de125 }
   github: null
   affects: [theographic-web, geo]
   notes: >-
@@ -6617,7 +6617,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-25, by: "WH-8 follow-up from the Jerusalem default inventory", sha: abfae1d }
-  fixed: { date: 2026-11-25, sha: null }
+  fixed: { date: 2026-11-25, sha: 83de125 }
   github: null
   affects: [theographic-web, geo]
   notes: >-
@@ -6681,7 +6681,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-25, by: "WH-9 follow-up: whether judean_658 should be a place at all", sha: ef966fc }
-  fixed: { date: 2026-11-25, sha: null }
+  fixed: { date: 2026-11-25, sha: 83de125 }
   github: null
   affects: [theographic-web, geo]
   notes: >-
@@ -6745,7 +6745,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-25, by: "WH-9 alias-vs-canonical audit", sha: ef966fc }
-  fixed: { date: 2026-11-25, sha: null }
+  fixed: { date: 2026-11-25, sha: 83de125 }
   github: null
   affects: [theographic-web]
   notes: >-
@@ -6883,7 +6883,7 @@
   checks: []
   rule: null
   found: { date: 2026-11-28, by: "DQ-0110 follow-up (zero-verse aliases and Josh 24:32 first Shechem)", sha: baffb35 }
-  fixed: { date: 2026-11-28, sha: null }
+  fixed: { date: 2026-11-28, sha: 74e78a2 }
   github: null
   affects: [theographic-web, geo]
   notes: >-
@@ -6946,7 +6946,7 @@
     - { record: rec0rm6yYA4YUQrkh, field: verses, contains: recrY5j3W5NyR8pbB }
   rule: null
   found: { date: 2026-12-30, by: "External report of KJV \"Judas\" for Judah being left unlinked in Matt 1:2, forwarded by Robert; detected by the reporter's AI coding agent and verified in Airtable", sha: 4886c5a }
-  fixed: { date: 2026-12-30, sha: null }
+  fixed: { date: 2026-12-30, sha: 74e78a2 }
   github: null
   affects: [theographic-web]
   notes: >-
