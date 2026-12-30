@@ -6912,3 +6912,61 @@
     unchanged. json/ and CSV/ still mention the deleted records until
     the next Airtable export. Related: DQ-0110, DQ-0018, DQ-0126.
     Effort: Small.
+- id: DQ-0130
+  title: "Matt 1:2 \"Judas\" (KJV for Judah) is not tagged to Judah the patriarch (judah_1751)"
+  status: fixed
+  type: missing-link
+  severity: medium
+  table: verses
+  records:
+    - { id: recrY5j3W5NyR8pbB, key: "Matt.1.2 (Judas → judah_1751)" }
+  field: people, mdText, richText
+  current:
+    people: ["reccdFYIq50NyxNej", "recqIoG1fkaNWJ1y0", "recsU2ZSdzBvDqzgI"]
+    mdText: "[Abraham](/person/abraham_58) begat [Isaac;](/person/isaac_616) and [Isaac](/person/isaac_616) begat [Jacob;](/person/israel_682) and [Jacob](/person/israel_682) begat Judas and his brethren;"
+    richText: "[Abraham](/person/abraham_58) begat [Isaac](/person/isaac_616); and [Isaac](/person/isaac_616) begat [Jacob](/person/israel_682); and [Jacob](/person/israel_682) begat Judas and his brethren;\n"
+  proposed:
+    people: ["reccdFYIq50NyxNej", "recqIoG1fkaNWJ1y0", "recsU2ZSdzBvDqzgI", "rec0rm6yYA4YUQrkh"]
+    mdText: "[Abraham](/person/abraham_58) begat [Isaac;](/person/isaac_616) and [Isaac](/person/isaac_616) begat [Jacob;](/person/israel_682) and [Jacob](/person/israel_682) begat [Judas](/person/judah_1751) and his brethren;"
+    richText: "[Abraham](/person/abraham_58) begat [Isaac](/person/isaac_616); and [Isaac](/person/isaac_616) begat [Jacob](/person/israel_682); and [Jacob](/person/israel_682) begat [Judas](/person/judah_1751) and his brethren;\n"
+  evidence: >-
+    KJV Matt 1:2: "Abraham begat Isaac; and Isaac begat Jacob; and Jacob
+    begat Judas and his brethren;" "Judas" is the KJV New Testament
+    rendering of Judah here; Gen 29:35, 1 Chr 2:1, and the following
+    Matt 1:3 (Judah as father of Phares and Zara) identify him as
+    Jacob's son. Airtable rec0rm6yYA4YUQrkh is personLookup judah_1751,
+    "Judah (patriarch)", whose father is israel_682 (Jacob). The
+    existing tags are reccdFYIq50NyxNej (abraham_58), recqIoG1fkaNWJ1y0
+    (isaac_616), and recsU2ZSdzBvDqzgI (israel_682, Jacob). A person tag
+    is valid whenever the verse names the person.
+  checks:
+    - { record: recrY5j3W5NyR8pbB, field: people, contains: rec0rm6yYA4YUQrkh }
+    - { record: recrY5j3W5NyR8pbB, field: mdText, contains: "[Judas](/person/judah_1751)" }
+    - { record: recrY5j3W5NyR8pbB, field: richText, contains: "[Judas](/person/judah_1751)" }
+    - { record: rec0rm6yYA4YUQrkh, field: verses, contains: recrY5j3W5NyR8pbB }
+  rule: null
+  found: { date: 2026-12-30, by: "External report of KJV \"Judas\" for Judah being left unlinked in Matt 1:2, forwarded by Robert; detected by the reporter's AI coding agent and verified in Airtable", sha: 4886c5a }
+  fixed: { date: 2026-12-30, sha: null }
+  github: null
+  affects: [theographic-web]
+  notes: >-
+    Fixed in Airtable on 30 Dec 2026. Robert authorized this one verse
+    only (t533u). The three existing people were kept and judah_1751 was
+    appended. Re-reading Airtable confirmed people, mdText, and
+    richText; verseText was unchanged. The reverse link on judah_1751
+    updated automatically through the linked field (verseCount 245 to
+    246, now including Matt 1:2). Original values were backed up to
+    /workspace/dq0130/before.json. The change reaches json/ and CSV/ in
+    the next export. Priority: High, because Judah the patriarch was
+    referenced in 245 verses, 11th among 3,068 people in the last
+    export. The reporter says their AI agent found 124–127 more
+    instances where names were not linked and offered to open a single
+    issue for the rest. That wider list was not received or verified; a
+    read-only look at live Matt 1 and Luke 3 also showed unlinked
+    "Judas" in Matt 1:3 and unlinked "Juda" in Luke 3:33, both referring
+    to Judah the patriarch, while most other KJV Greek forms in those
+    genealogies are linked. This entry covers only Matt 1:2. No other
+    verses were changed, and Robert will decide whether the remaining
+    cases become a separate DQ item. Possibly related existing item:
+    DQ-0024 (untagged collective uses of Israel and Judah). Effort:
+    Small.
