@@ -7668,7 +7668,7 @@
             ],
             "slug": "2chr_30",
             "peopleCount": 19,
-            "placesCount": 9,
+            "placesCount": 10,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -7713,7 +7713,7 @@
             ],
             "slug": "2chr_31",
             "peopleCount": 18,
-            "placesCount": 0,
+            "placesCount": 1,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -7770,7 +7770,7 @@
             ],
             "slug": "2chr_32",
             "peopleCount": 26,
-            "placesCount": 16,
+            "placesCount": 19,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -9601,7 +9601,7 @@
             ],
             "slug": "2kgs_19",
             "peopleCount": 25,
-            "placesCount": 15,
+            "placesCount": 16,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -12156,7 +12156,7 @@
             ],
             "slug": "acts_7",
             "peopleCount": 38,
-            "placesCount": 15,
+            "placesCount": 17,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -13736,8 +13736,8 @@
                 "recPs5iURWMiCpwFb"
             ],
             "slug": "amos_8",
-            "peopleCount": 8,
-            "placesCount": 1,
+            "peopleCount": 7,
+            "placesCount": 2,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -23711,7 +23711,7 @@
             ],
             "slug": "gen_14",
             "peopleCount": 17,
-            "placesCount": 17,
+            "placesCount": 18,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -23904,7 +23904,7 @@
             ],
             "slug": "gen_18",
             "peopleCount": 24,
-            "placesCount": 4,
+            "placesCount": 5,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -26923,7 +26923,7 @@
             ],
             "slug": "hos_9",
             "peopleCount": 11,
-            "placesCount": 5,
+            "placesCount": 6,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -28425,7 +28425,7 @@
             ],
             "slug": "isa_30",
             "peopleCount": 16,
-            "placesCount": 6,
+            "placesCount": 7,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -28733,7 +28733,7 @@
             ],
             "slug": "isa_37",
             "peopleCount": 26,
-            "placesCount": 15,
+            "placesCount": 16,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -30634,7 +30634,7 @@
             ],
             "slug": "jer_8",
             "peopleCount": 12,
-            "placesCount": 4,
+            "placesCount": 5,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -35553,7 +35553,7 @@
             ],
             "slug": "john_7",
             "peopleCount": 19,
-            "placesCount": 6,
+            "placesCount": 7,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -41071,7 +41071,7 @@
             ],
             "slug": "luke_4",
             "peopleCount": 19,
-            "placesCount": 8,
+            "placesCount": 9,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -41591,7 +41591,7 @@
             ],
             "slug": "luke_11",
             "peopleCount": 16,
-            "placesCount": 2,
+            "placesCount": 3,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -42411,7 +42411,7 @@
             ],
             "slug": "luke_23",
             "peopleCount": 28,
-            "placesCount": 7,
+            "placesCount": 8,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -42488,7 +42488,7 @@
             ],
             "slug": "luke_24",
             "peopleCount": 15,
-            "placesCount": 8,
+            "placesCount": 9,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -43031,7 +43031,7 @@
             ],
             "slug": "mark_6",
             "peopleCount": 15,
-            "placesCount": 3,
+            "placesCount": 4,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -43586,7 +43586,7 @@
             ],
             "slug": "mark_14",
             "peopleCount": 27,
-            "placesCount": 4,
+            "placesCount": 5,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
@@ -43797,7 +43797,7 @@
             ],
             "slug": "matt_2",
             "peopleCount": 13,
-            "placesCount": 12,
+            "placesCount": 13,
             "modified": "2019-08-08T01:43:21.000Z",
             "writer count": 1,
             "writerLookup": [
