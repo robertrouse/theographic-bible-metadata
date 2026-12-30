@@ -6,6 +6,13 @@ Each month's notes are written from the [ledger](issues.yaml) entries fixed that
 
 Found something that still looks wrong? [Open a data correction issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).
 
+## December 2026
+
+Fixed in Airtable on December 30, closing DQ-0130. Found through an external report that KJV "Judas" for Judah was left unlinked in Matt 1:2. Robert authorized this one verse (t533u). The change reaches `json/` and `CSV/` in the next export.
+
+- **Verses:** Matt 1:2 (`recrY5j3W5NyR8pbB`) people changed from `abraham_58`, `isaac_616`, and `israel_682` to those three plus `judah_1751` (Judah the patriarch, `rec0rm6yYA4YUQrkh`). "Judas" now links to `/person/judah_1751` in both `mdText` and `richText`.
+- **People:** The reverse link on `judah_1751` updated automatically. Its verses went from 245 to 246 and now include Matt 1:2.
+
 ## November 2026
 
 Fixed in Airtable and in `geo/bible-places.geojson` on November 28, closing DQ-0129, a follow-up to DQ-0110 (already closed). Robert authorized deleting the two zero-verse duplicate places and retargeting the first Shechem in Josh 24:32 (t523u). The Airtable changes reach `json/` and `CSV/` in the next export. The GeoJSON change is in this commit.
